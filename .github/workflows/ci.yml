@@ -1,0 +1,55 @@
+name: CI
+
+# Runs on every pull request and on pushes to main: typecheck, bundled plan
+# data validation, the fixture-independent unit suites, and an Android prebuild
+# sanity check. The signed release build lives in release.yml (tag pushes).
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Typecheck, plan data, tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install JS dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Validate bundled plan data
+        run: npm run check:plan
+
+      - name: Unit tests (fixture-independent suites)
+        # These five suites read the golden fixtures — the NIV MyBible module and
+        # the six EGW EPUBs — which are copyrighted and not stored in the repo.
+        # They still run on any machine that has the fixture files locally.
+        run: >-
+          npx vitest run
+          --exclude "tests/{bible-golden,sop-golden,sop-db-golden,sop-import,epub-zip}.test.ts"
+
+      - name: Android prebuild sanity check
+        # Catches broken app.json / config-plugin changes without a full Gradle build.
+        run: npx expo prebuild --platform android --no-install

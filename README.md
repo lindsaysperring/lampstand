@@ -160,6 +160,8 @@ Dependency versions: `react-native-reanimated@4.7.1` and `react-native-worklets@
 
 ## GitHub Actions — build + release
 
+- `.github/workflows/ci.yml` runs on **pull requests** and pushes to `main`: `npm ci`, typecheck, `check:plan`, the fixture-independent vitest suites (`--exclude` list in the workflow — the 5 golden-fixture suites need the NIV/EPUB files), and an `expo prebuild` sanity check.
+
 `.github/workflows/release.yml` builds the signed release APK on GitHub's runners:
 
 - **Push a version tag** → builds, then creates the GitHub Release named after the tag with `lampstand-vX.Y.Z-release.apk` + `lampstand-vX.Y.Z-release.apk.sha256` attached.
