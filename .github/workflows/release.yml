@@ -1,0 +1,150 @@
+name: Release APK
+
+# Builds the signed release APK. When a version tag (v*) is pushed it also
+# creates the GitHub Release with the APK and its SHA-256 attached; a manual
+# "Run workflow" only builds the APK and uploads it as a workflow artifact.
+#
+# Required repository secrets (Settings -> Secrets and variables -> Actions):
+#   LAMPSTAND_KEYSTORE_BASE64    base64 of the release keystore (.jks)
+#   LAMPSTAND_KEYSTORE_PASSWORD  keystore password
+#   LAMPSTAND_KEY_ALIAS          key alias
+#   LAMPSTAND_KEY_PASSWORD       key password
+# (The same variables are read by plugins/withReleaseSigning.js at build time.)
+#
+# Cut a release: bump expo.version + expo.android.versionCode in app.json,
+# commit, then:
+#   git tag vX.Y.Z && git push origin vX.Y.Z
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-apk-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build release APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install JS dependencies
+        run: npm ci
+
+      - name: Typecheck and validate bundled plan data
+        # The vitest suites also cover the golden fixtures (the NIV MyBible
+        # module + six EGW EPUBs), which are not in this repo; those run on the
+        # build host where the fixture files live.
+        run: |
+          npm run typecheck
+          npm run check:plan
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install Android SDK packages
+        run: |
+          SDK="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMGR="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKMGR" ]; then SDKMGR="$(command -v sdkmanager)"; fi
+          yes | "$SDKMGR" --licenses > /dev/null || true
+          "$SDKMGR" --install "platforms;android-37.0" "build-tools;37.0.0" "platform-tools" "ndk;27.1.12297006" "cmake;3.22.1"
+
+      - name: Decode release keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.LAMPSTAND_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::error::LAMPSTAND_KEYSTORE_BASE64 secret is not set"
+            exit 1
+          fi
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/lampstand-release.jks"
+          chmod 600 "$RUNNER_TEMP/lampstand-release.jks"
+          echo "LAMPSTAND_KEYSTORE_PATH=$RUNNER_TEMP/lampstand-release.jks" >> "$GITHUB_ENV"
+
+      - name: Expo prebuild (android)
+        run: npx expo prebuild --platform android --no-install
+
+      - name: Build release APK
+        env:
+          LAMPSTAND_KEYSTORE_PASSWORD: ${{ secrets.LAMPSTAND_KEYSTORE_PASSWORD }}
+          LAMPSTAND_KEY_ALIAS: ${{ secrets.LAMPSTAND_KEY_ALIAS }}
+          LAMPSTAND_KEY_PASSWORD: ${{ secrets.LAMPSTAND_KEY_PASSWORD }}
+          CMAKE_BUILD_PARALLEL_LEVEL: 3
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: |
+          cd android
+          ./gradlew :app:assembleRelease --no-daemon --max-workers=1 -PreactNativeArchitectures=arm64-v8a
+
+      - name: Package APK + checksum
+        id: package
+        run: |
+          VERSION="$(node -p "require('./app.json').expo.version")"
+          mkdir -p dist
+          APK="dist/lampstand-v${VERSION}-release.apk"
+          cp android/app/build/outputs/apk/release/app-release.apk "$APK"
+          (cd dist && sha256sum "lampstand-v${VERSION}-release.apk" > "lampstand-v${VERSION}-release.apk.sha256")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          cat "dist/lampstand-v${VERSION}-release.apk.sha256"
+
+      - name: Assert APK manifest (no INTERNET, allowBackup=false)
+        run: |
+          BT="${ANDROID_HOME:-/usr/local/lib/android/sdk}/build-tools/37.0.0"
+          APK="dist/lampstand-v${{ steps.package.outputs.version }}-release.apk"
+          "$BT/aapt2" dump badging "$APK" | grep -E "^(package|minSdkVersion|targetSdkVersion)"
+          PERMS="$("$BT/aapt2" dump permissions "$APK")"
+          echo "$PERMS"
+          if echo "$PERMS" | grep -q 'android.permission.INTERNET'; then
+            echo "::error::APK has the INTERNET permission"; exit 1
+          fi
+          if ! "$BT/aapt2" dump xmltree "$APK" --file AndroidManifest.xml | grep -q 'allowBackup([^)]*)=false'; then
+            echo "::error::allowBackup is not false"; exit 1
+          fi
+          "$BT/apksigner" verify --print-certs "$APK" | grep -E "SHA-256 digest"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lampstand-v${{ steps.package.outputs.version }}-release
+          path: |
+            dist/lampstand-v${{ steps.package.outputs.version }}-release.apk
+            dist/lampstand-v${{ steps.package.outputs.version }}-release.apk.sha256
+
+      - name: Create GitHub Release (tag pushes only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER="${{ steps.package.outputs.version }}"
+          APK="dist/lampstand-v${VER}-release.apk"
+          TAG="${GITHUB_REF_NAME}"
+          if [ "$TAG" != "v${VER}" ]; then
+            echo "::warning::Tag ${TAG} does not match app.json version ${VER}"
+          fi
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK" "${APK}.sha256" --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$TAG" "$APK" "${APK}.sha256" \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "Lampstand ${TAG}" \
+              --generate-notes
+          fi

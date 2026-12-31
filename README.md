@@ -158,6 +158,31 @@ What is reproducible from the repo (no manual edits to `android/`):
 
 Dependency versions: `react-native-reanimated@4.7.1` and `react-native-worklets@0.13.3` are pinned to the Expo SDK 58 bundled versions (their native C++ must match `expo-modules-core`); `fflate@0.8.4` and `fast-xml-parser@5.12.2` are exact pins. The remaining Expo packages keep the `~` ranges that `npx expo install` writes and are locked by `package-lock.json` (`expo-doctor` 20/20).
 
+## GitHub Actions — build + release
+
+`.github/workflows/release.yml` builds the signed release APK on GitHub's runners:
+
+- **Push a version tag** → builds, then creates the GitHub Release named after the tag with `lampstand-vX.Y.Z-release.apk` + `lampstand-vX.Y.Z-release.apk.sha256` attached.
+- **Run workflow** (manual dispatch) → builds and uploads the APK as a workflow artifact only.
+
+```bash
+# cut a release
+# 1. bump expo.version + expo.android.versionCode in app.json (and "version" in package.json)
+git commit -am "Lampstand vX.Y.Z"
+git tag vX.Y.Z && git push origin vX.Y.Z
+```
+
+Repository secrets required (Settings → Secrets and variables → Actions):
+
+| Secret | Value |
+|---|---|
+| `LAMPSTAND_KEYSTORE_BASE64` | `base64 -w0 lampstand-release.jks` |
+| `LAMPSTAND_KEYSTORE_PASSWORD` | keystore password |
+| `LAMPSTAND_KEY_ALIAS` | key alias |
+| `LAMPSTAND_KEY_PASSWORD` | key password |
+
+The workflow installs `platforms;android-37.0`, `build-tools;37.0.0`, `ndk;27.1.12297006` and `cmake;3.22.1`, runs `npm ci`, typecheck + `check:plan` (the fixture-dependent vitest suites need the NIV module + EPUBs, which are not in the repo), `expo prebuild`, Gradle `assembleRelease`, then asserts the APK has no INTERNET permission and `allowBackup=false` and verifies the signature before uploading/publishing.
+
 ## Verification commands (for the built APK)
 
 ```bash
