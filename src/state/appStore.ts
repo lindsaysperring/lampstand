@@ -9,6 +9,10 @@ interface AppState {
   setActiveSection: (section: SectionNumber) => void;
   progressRevision: number;
   bumpProgressRevision: () => void;
+  bibleRevision: number;
+  bumpBibleRevision: () => void;
+  sopRevision: number;
+  bumpSopRevision: () => void;
 }
 
 export const useAppStore = create<AppState>((set) => ({
@@ -16,6 +20,10 @@ export const useAppStore = create<AppState>((set) => ({
   setActiveSection: (section) => set({ activeSection: section }),
   progressRevision: 0,
   bumpProgressRevision: () => set((state) => ({ progressRevision: state.progressRevision + 1 })),
+  bibleRevision: 0,
+  bumpBibleRevision: () => set((state) => ({ bibleRevision: state.bibleRevision + 1 })),
+  sopRevision: 0,
+  bumpSopRevision: () => set((state) => ({ sopRevision: state.sopRevision + 1 })),
 }));
 
 export const SECTION_LABELS: Record<SectionNumber, string> = {

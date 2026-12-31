@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   FlatList,
@@ -12,7 +12,10 @@ import { SectionSelector } from '../../src/components/SectionSelector';
 import { StatusDot, statusLabel } from '../../src/components/StatusBadge';
 import { useDb } from '../../src/state/dbProvider';
 import { useAppStore, type SectionNumber } from '../../src/state/appStore';
-import { listDaysWithStatus } from '../../src/repositories/planRepository';
+import {
+  getNextIncompleteDay,
+  listDaysWithStatus,
+} from '../../src/repositories/planRepository';
 import { setMeta } from '../../src/repositories/metaRepository';
 import type { DayWithStatus } from '../../src/domain/types';
 import { colors, radius, spacing } from '../../src/theme';
@@ -30,12 +33,28 @@ export default function PlanScreen() {
 
   const [days, setDays] = useState<DayWithStatus[] | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [pendingScrollDay, setPendingScrollDay] = useState<number | null>(null);
+  const listRef = useRef<FlatList<DayWithStatus>>(null);
+  const autoScrollPendingRef = useRef(false);
 
   const load = useCallback(async () => {
     try {
       const rows = await listDaysWithStatus(db, section);
       setDays(rows);
       setError(null);
+      if (autoScrollPendingRef.current) {
+        autoScrollPendingRef.current = false;
+        if (rows.length > 0) {
+          let targetDay: number;
+          try {
+            const next = await getNextIncompleteDay(db, section);
+            targetDay = next ? next.day : rows[rows.length - 1].day;
+          } catch {
+            targetDay = 1;
+          }
+          setPendingScrollDay(targetDay);
+        }
+      }
     } catch (err) {
       setError(errorMessage(err));
     }
@@ -43,6 +62,7 @@ export default function PlanScreen() {
 
   useFocusEffect(
     useCallback(() => {
+      autoScrollPendingRef.current = true;
       void load();
     }, [load]),
   );
@@ -51,8 +71,23 @@ export default function PlanScreen() {
     void load();
   }, [load, progressRevision]);
 
+  useEffect(() => {
+    if (days === null || pendingScrollDay === null) return;
+    const index = days.findIndex((d) => d.day === pendingScrollDay);
+    if (index < 0) {
+      setPendingScrollDay(null);
+      return;
+    }
+    const timer = setTimeout(() => {
+      listRef.current?.scrollToIndex({ index, animated: false, viewPosition: 0.1 });
+      setPendingScrollDay(null);
+    }, 60);
+    return () => clearTimeout(timer);
+  }, [days, pendingScrollDay]);
+
   const handleSectionChange = useCallback(
     (next: SectionNumber) => {
+      autoScrollPendingRef.current = true;
       setActiveSection(next);
       void setMeta(db, 'active_section', String(next)).catch(() => {
         // Non-fatal: selection still works for this session.
@@ -92,44 +127,63 @@ export default function PlanScreen() {
     </Pressable>
   );
 
-  const header = (
-    <View>
-      <SectionSelector value={section} onChange={handleSectionChange} />
-      <View style={styles.summaryRow}>
-        <Text style={styles.summaryText}>
-          {days ? `${completeCount} / ${days.length} complete` : 'Loading days…'}
-        </Text>
-        <View style={styles.legendRow}>
-          <StatusDot status="none" size={13} />
-          <StatusDot status="partial" size={13} />
-          <StatusDot status="complete" size={13} />
-        </View>
-      </View>
-      {error !== null && <Text style={styles.error}>{error}</Text>}
-    </View>
-  );
-
-  if (days === null && error === null) {
-    return (
-      <View style={styles.centered}>
-        <ActivityIndicator color={colors.accent} />
-      </View>
-    );
-  }
-
   return (
-    <FlatList
-      style={styles.screen}
-      contentContainerStyle={styles.content}
-      data={days ?? []}
-      keyExtractor={(item) => String(item.day)}
-      renderItem={renderItem}
-      ListHeaderComponent={header}
-      ItemSeparatorComponent={() => <View style={styles.separator} />}
-      initialNumToRender={20}
-      windowSize={11}
-      testID="plan-list"
-    />
+    <View style={styles.screen}>
+      <View style={styles.pinnedHeader}>
+        <SectionSelector value={section} onChange={handleSectionChange} />
+        <View style={styles.summaryRow}>
+          <Text style={styles.summaryText}>
+            {days ? `${completeCount} / ${days.length} complete` : 'Loading days…'}
+          </Text>
+          <View style={styles.legendRow}>
+            <StatusDot status="none" size={13} />
+            <StatusDot status="partial" size={13} />
+            <StatusDot status="complete" size={13} />
+          </View>
+        </View>
+        {error !== null && <Text style={styles.error}>{error}</Text>}
+      </View>
+
+      {days === null && error === null ? (
+        <View style={styles.centered}>
+          <ActivityIndicator color={colors.accent} />
+        </View>
+      ) : (
+        <FlatList
+          ref={listRef}
+          style={styles.list}
+          contentContainerStyle={styles.content}
+          data={days ?? []}
+          keyExtractor={(item) => String(item.day)}
+          renderItem={renderItem}
+          ItemSeparatorComponent={() => <View style={styles.separator} />}
+          initialNumToRender={20}
+          windowSize={11}
+          testID="plan-list"
+          onScrollToIndexFailed={(info) => {
+            try {
+              listRef.current?.scrollToOffset({
+                offset: info.averageItemLength * info.index,
+                animated: false,
+              });
+            } catch {
+              // The delayed scrollToIndex retry below is the fallback.
+            }
+            setTimeout(() => {
+              try {
+                listRef.current?.scrollToIndex({
+                  index: info.index,
+                  animated: false,
+                  viewPosition: 0.1,
+                });
+              } catch {
+                // List layout is not ready; leave the estimated offset in place.
+              }
+            }, 120);
+          }}
+        />
+      )}
+    </View>
   );
 }
 
@@ -138,9 +192,18 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: colors.background,
   },
-  content: {
+  pinnedHeader: {
     paddingHorizontal: spacing.lg,
     paddingTop: spacing.lg,
+    paddingBottom: spacing.sm,
+    backgroundColor: colors.background,
+  },
+  list: {
+    flex: 1,
+  },
+  content: {
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.sm,
     paddingBottom: spacing.xl * 2,
   },
   centered: {

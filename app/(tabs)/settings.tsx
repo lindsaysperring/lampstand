@@ -1,25 +1,148 @@
-import React from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import React, { useCallback, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useFocusEffect, useRouter } from 'expo-router';
+import { getActiveBible, type ImportedBible } from '../../src/repositories/bibleRepository';
+import { listActiveSopBooks, type SopBookRow } from '../../src/repositories/sopRepository';
+import { useAppStore } from '../../src/state/appStore';
 import { useDb } from '../../src/state/dbProvider';
 import { colors, radius, spacing } from '../../src/theme';
 
-const LATER_ITEMS = [
-  'Bible import — load your own MyBible .SQLite3 module and read the verses for each day',
-  'SOP import — load your own EGW EPUBs and read the paragraphs for each day',
-  'Calendar — a month grid of completion dates',
-  'Backup — export and restore progress as a file (progress only, no book text)',
-];
-
 export default function SettingsScreen() {
-  const { plan } = useDb();
+  const { db, plan } = useDb();
+  const router = useRouter();
+  const bibleRevision = useAppStore((s) => s.bibleRevision);
+  const sopRevision = useAppStore((s) => s.sopRevision);
+  const [activeBible, setActiveBible] = useState<ImportedBible | null>(null);
+  const [activeSop, setActiveSop] = useState<SopBookRow[]>([]);
   const fingerprintShort = plan.planFingerprint.slice(0, 16);
+
+  const loadActiveSources = useCallback(async () => {
+    try {
+      const [bible, sop] = await Promise.all([getActiveBible(db), listActiveSopBooks(db)]);
+      setActiveBible(bible);
+      setActiveSop(sop);
+    } catch {
+      setActiveBible(null);
+      setActiveSop([]);
+    }
+  }, [db]);
+
+  useFocusEffect(
+    useCallback(() => {
+      void loadActiveSources();
+    }, [bibleRevision, sopRevision, loadActiveSources]),
+  );
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
       <View style={styles.card}>
+        <Text style={styles.kicker}>Bible</Text>
+        {activeBible ? (
+          <>
+            <Text style={styles.activeTitle}>
+              {activeBible.translation ?? activeBible.file_name}
+            </Text>
+            <Text style={styles.activeMeta}>
+              {activeBible.verse_count ?? 0} verses · {activeBible.file_name}
+            </Text>
+          </>
+        ) : (
+          <Text style={styles.activeEmpty}>No Bible module imported</Text>
+        )}
+
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push('/import/bible')}
+          style={({ pressed }) => [
+            styles.linkRow,
+            styles.linkRowFirst,
+            pressed && styles.linkRowPressed,
+          ]}
+        >
+          <Text style={styles.linkText}>Import Bible modules</Text>
+          <Text style={styles.chevron}>›</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push('/import/bible-qa')}
+          style={({ pressed }) => [styles.linkRow, pressed && styles.linkRowPressed]}
+        >
+          <Text style={styles.linkText}>Bible QA — check every day&apos;s readings</Text>
+          <Text style={styles.chevron}>›</Text>
+        </Pressable>
+      </View>
+
+      <View style={styles.card}>
+        <Text style={styles.kicker}>Spirit of Prophecy</Text>
+        {activeSop.length === 0 ? (
+          <Text style={styles.activeEmpty}>No SOP EPUBs imported</Text>
+        ) : (
+          activeSop.map((book) => (
+            <View key={book.id}>
+              <Text style={styles.activeTitle}>
+                {book.title} · {book.code}
+              </Text>
+              <Text style={styles.activeMeta}>
+                {book.paragraph_count} paragraphs · {book.file_name}
+              </Text>
+            </View>
+          ))
+        )}
+
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push('/import/sop')}
+          style={({ pressed }) => [
+            styles.linkRow,
+            styles.linkRowFirst,
+            pressed && styles.linkRowPressed,
+          ]}
+        >
+          <Text style={styles.linkText}>Import SOP EPUBs</Text>
+          <Text style={styles.chevron}>›</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push('/import/sop-qa')}
+          style={({ pressed }) => [styles.linkRow, pressed && styles.linkRowPressed]}
+        >
+          <Text style={styles.linkText}>SOP QA — check every day&apos;s readings</Text>
+          <Text style={styles.chevron}>›</Text>
+        </Pressable>
+      </View>
+
+      <View style={styles.card}>
+        <Text style={styles.kicker}>Backup &amp; history</Text>
+        <Text style={styles.activeEmpty}>
+          Export or restore progress as a JSON file (progress only — no Bible verses or SOP
+          paragraphs), and review every check/uncheck event.
+        </Text>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push('/backup')}
+          style={({ pressed }) => [
+            styles.linkRow,
+            styles.linkRowFirst,
+            pressed && styles.linkRowPressed,
+          ]}
+        >
+          <Text style={styles.linkText}>Backup &amp; restore — export / import progress</Text>
+          <Text style={styles.chevron}>›</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => router.push('/history')}
+          style={({ pressed }) => [styles.linkRow, pressed && styles.linkRowPressed]}
+        >
+          <Text style={styles.linkText}>History — full check/uncheck log</Text>
+          <Text style={styles.chevron}>›</Text>
+        </Pressable>
+      </View>
+
+      <View style={styles.card}>
         <Text style={styles.kicker}>About</Text>
         <Text style={styles.title}>Lampstand</Text>
-        <Text style={styles.version}>Spirit of Prophecy &amp; Bible reading plan · v0.1.0</Text>
+        <Text style={styles.version}>Spirit of Prophecy &amp; Bible reading plan · v0.1.2</Text>
         <Text style={styles.body}>
           Three independent 260-day tracks: Section 1 (Patriarchs and Prophets), Section 2
           (Prophets and Kings) and Section 3 (Steps to Christ, The Desire of Ages, Thoughts from
@@ -33,25 +156,19 @@ export default function SettingsScreen() {
       </View>
 
       <View style={styles.card}>
-        <Text style={styles.kicker}>In later milestones</Text>
-        {LATER_ITEMS.map((item) => (
-          <View key={item} style={styles.bulletRow}>
-            <Text style={styles.bullet}>•</Text>
-            <Text style={styles.bulletText}>{item}</Text>
-          </View>
-        ))}
+        <Text style={styles.kicker}>Data &amp; privacy</Text>
         <Text style={styles.small}>
-          Bible and SOP text are not bundled. Nothing in this app uses the network; book files
-          you import stay on this device.
-        </Text>
+          Calendar marks are derived at render time from UTC completion timestamps in your device
+          timezone. Bible and SOP text are not bundled. Nothing in this app uses the network; book
+          files you import stay on this device. Backups contain progress and source metadata only:
+          no Bible verses, no SOP paragraphs, no file paths. The Android build has no INTERNET
+          permission.</Text>
       </View>
 
       <View style={styles.card}>
         <Text style={styles.kicker}>Credits &amp; rights</Text>
         <Text style={styles.body}>
-          Reading plan adapted from Correlated Bible Readings by Arl V. Voorheis, used by
-          permission from Adventist Heritage Ministry. Personal use only; please contact AHM
-          before sharing the plan.
+          Reading plan adapted from Correlated Bible Readings by Arl V. Voorheis.
         </Text>
         <Text style={styles.body}>
           Spirit of Prophecy quotations are © Ellen G. White Estate; the Bible translation is
@@ -125,5 +242,46 @@ const styles = StyleSheet.create({
     fontSize: 14,
     lineHeight: 20,
     color: colors.text,
+  },
+  activeTitle: {
+    marginTop: spacing.sm,
+    fontSize: 16,
+    fontWeight: '700',
+    color: colors.text,
+  },
+  activeMeta: {
+    marginTop: 2,
+    fontSize: 13,
+    lineHeight: 19,
+    color: colors.muted,
+  },
+  activeEmpty: {
+    marginTop: spacing.sm,
+    fontSize: 14,
+    color: colors.muted,
+  },
+  linkRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    borderTopWidth: 1,
+    borderTopColor: colors.border,
+    paddingVertical: spacing.md,
+  },
+  linkRowFirst: {
+    marginTop: spacing.md,
+  },
+  linkRowPressed: {
+    opacity: 0.6,
+  },
+  linkText: {
+    flex: 1,
+    fontSize: 14,
+    fontWeight: '600',
+    color: colors.accent,
+  },
+  chevron: {
+    fontSize: 20,
+    color: colors.accent,
   },
 });

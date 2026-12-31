@@ -7,10 +7,14 @@ export class NodeSqlDb implements SqlDb {
   private readonly db: DatabaseSync;
   private inTransaction = false;
 
-  constructor(path: string = ':memory:') {
-    this.db = new DatabaseSync(path);
-    // Mirror client.ts: foreign keys are enabled per connection.
-    this.db.exec('PRAGMA foreign_keys = ON;');
+  constructor(path: string = ':memory:', options: { readOnly?: boolean } = {}) {
+    this.db = options.readOnly
+      ? new DatabaseSync(path, { readOnly: true })
+      : new DatabaseSync(path);
+    if (!options.readOnly) {
+      // Mirror client.ts: foreign keys are enabled per connection.
+      this.db.exec('PRAGMA foreign_keys = ON;');
+    }
   }
 
   async execAsync(sql: string): Promise<void> {

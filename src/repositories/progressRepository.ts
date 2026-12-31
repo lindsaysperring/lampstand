@@ -143,6 +143,29 @@ export async function listEvents(
   );
 }
 
+/** Full event history for one section, newest first (calendar date detail). */
+export async function listEventsForSection(
+  db: SqlDb,
+  section: number,
+): Promise<ProgressEvent[]> {
+  return db.getAllAsync<ProgressEvent>(
+    `SELECT id, section, day, category, action, at
+     FROM progress_event
+     WHERE section = ?
+     ORDER BY at DESC, id DESC`,
+    section,
+  );
+}
+
+/** Full event history across all sections, newest first (history log). */
+export async function listAllEvents(db: SqlDb): Promise<ProgressEvent[]> {
+  return db.getAllAsync<ProgressEvent>(
+    `SELECT id, section, day, category, action, at
+     FROM progress_event
+     ORDER BY at DESC, id DESC`,
+  );
+}
+
 /** Days that currently hold a completion timestamp (calendar/backup support). */
 export async function listCompletedDays(
   db: SqlDb,

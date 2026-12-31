@@ -7,7 +7,7 @@ import {
   Text,
   View,
 } from 'react-native';
-import { Stack, useFocusEffect, useLocalSearchParams } from 'expo-router';
+import { Stack, useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import { StatusBadge } from '../../../src/components/StatusBadge';
 import { formatLocalDateTime } from '../../../src/domain/dates';
 import {
@@ -44,6 +44,7 @@ interface CategoryCardProps {
   doneAt: string | null;
   busy: boolean;
   onToggle: () => void;
+  onOpen?: () => void;
 }
 
 function CategoryCard({
@@ -55,6 +56,7 @@ function CategoryCard({
   doneAt,
   busy,
   onToggle,
+  onOpen,
 }: CategoryCardProps) {
   return (
     <View style={styles.card}>
@@ -64,8 +66,23 @@ function CategoryCard({
           <Text style={styles.completedAt}>Completed {formatLocalDateTime(doneAt)}</Text>
         )}
       </View>
-      <Text style={styles.refText}>{refText}</Text>
-      <Text style={styles.readerHint}>{hint}</Text>
+      {onOpen ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={`Read ${title}`}
+          onPress={onOpen}
+          style={({ pressed }) => [styles.readerLink, pressed && styles.readerLinkPressed]}
+        >
+          <Text style={styles.refText}>{refText}</Text>
+          <Text style={styles.readerHint}>{hint}</Text>
+          <Text style={styles.openReader}>Open reader ›</Text>
+        </Pressable>
+      ) : (
+        <>
+          <Text style={styles.refText}>{refText}</Text>
+          <Text style={styles.readerHint}>{hint}</Text>
+        </>
+      )}
       <Pressable
         accessibilityRole="checkbox"
         accessibilityState={{ checked, disabled: busy }}
@@ -104,6 +121,7 @@ export default function DayDetailScreen() {
     day <= 260;
 
   const { db } = useDb();
+  const router = useRouter();
   const bumpProgressRevision = useAppStore((s) => s.bumpProgressRevision);
 
   const [dayRow, setDayRow] = useState<PlanDayRow | null>(null);
@@ -227,11 +245,12 @@ export default function DayDetailScreen() {
           title="Bible reading"
           shortName="Bible"
           refText={dayRow.bible_raw}
-          hint="Verse reader arrives after you import a MyBible module."
+          hint="Tap to read the verses in your imported Bible."
           checked={bibleChecked}
           doneAt={state.bible_done_at}
           busy={busy !== null}
           onToggle={() => void toggle('bible', !bibleChecked)}
+          onOpen={() => router.push(`/reading/bible/${section}/${day}`)}
         />
       )}
 
@@ -240,11 +259,12 @@ export default function DayDetailScreen() {
           title="Spirit of Prophecy reading"
           shortName="SOP"
           refText={dayRow.sop_raw}
-          hint="Paragraph reader arrives after you import the EGW EPUBs."
+          hint="Tap to read the paragraphs in your imported EPUB."
           checked={sopChecked}
           doneAt={state.sop_done_at}
           busy={busy !== null}
           onToggle={() => void toggle('sop', !sopChecked)}
+          onOpen={() => router.push(`/reading/sop/${section}/${day}`)}
         />
       )}
 
@@ -332,6 +352,7 @@ const styles = StyleSheet.create({
     letterSpacing: 0.4,
     color: colors.muted,
     textTransform: 'uppercase',
+    flexShrink: 1,
   },
   dayTitle: {
     marginTop: 2,
@@ -363,11 +384,13 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
     gap: spacing.sm,
+    flexWrap: 'wrap',
   },
   completedAt: {
     fontSize: 12,
     fontWeight: '600',
     color: colors.complete,
+    flexShrink: 0,
   },
   refText: {
     marginTop: spacing.sm,
@@ -381,6 +404,18 @@ const styles = StyleSheet.create({
     fontSize: 12,
     lineHeight: 17,
     color: colors.muted,
+  },
+  readerLink: {
+    borderRadius: radius.sm,
+  },
+  readerLinkPressed: {
+    opacity: 0.65,
+  },
+  openReader: {
+    marginTop: spacing.sm,
+    fontSize: 13,
+    fontWeight: '600',
+    color: colors.accent,
   },
   checkRow: {
     marginTop: spacing.md,
