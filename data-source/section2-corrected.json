@@ -1,0 +1,1314 @@
+{
+ "section": 2,
+ "books": [
+  {
+   "code": "PK",
+   "name": "Prophets and Kings"
+  }
+ ],
+ "book_codes": [
+  "PK"
+ ],
+ "days": [
+  {
+   "day": 1,
+   "bible_raw": "Ps 65-66; 68-71; 77; 86",
+   "sop_raw": ""
+  },
+  {
+   "day": 2,
+   "bible_raw": "Ps 108-110; 122; 124",
+   "sop_raw": ""
+  },
+  {
+   "day": 3,
+   "bible_raw": "Ps 119",
+   "sop_raw": ""
+  },
+  {
+   "day": 4,
+   "bible_raw": "Ps 131; 138-140; 143-150",
+   "sop_raw": ""
+  },
+  {
+   "day": 5,
+   "bible_raw": "Ps 1-2; 45-49; 67; 73-74",
+   "sop_raw": ""
+  },
+  {
+   "day": 6,
+   "bible_raw": "Ps 78-79; 81-82; 85; 87",
+   "sop_raw": ""
+  },
+  {
+   "day": 7,
+   "bible_raw": "Ps 88; 91-98; 100",
+   "sop_raw": ""
+  },
+  {
+   "day": 8,
+   "bible_raw": "Ps 102; 106; 111-115",
+   "sop_raw": ""
+  },
+  {
+   "day": 9,
+   "bible_raw": "Ps 116-118; 123; 125; 128-130; 132; 134-136",
+   "sop_raw": ""
+  },
+  {
+   "day": 10,
+   "bible_raw": "",
+   "sop_raw": "PK 15-22"
+  },
+  {
+   "day": 11,
+   "bible_raw": "Ps 72",
+   "sop_raw": "PK 25-27a"
+  },
+  {
+   "day": 12,
+   "bible_raw": "1 Ki 3:1-15; 2 Chr 1:1-12",
+   "sop_raw": "PK 27b-31d"
+  },
+  {
+   "day": 13,
+   "bible_raw": "1 Ki 3:16-4:34; 2 Chr 1:13-17",
+   "sop_raw": "PK 31e-34"
+  },
+  {
+   "day": 14,
+   "bible_raw": "1 Ki 5; 2 Chr 2; Ps 127",
+   "sop_raw": "PK 35a, b"
+  },
+  {
+   "day": 15,
+   "bible_raw": "1 Ki 6; 2 Chr 3-4",
+   "sop_raw": "PK 35c-36"
+  },
+  {
+   "day": 16,
+   "bible_raw": "1 Ki 7; 2 Chr 5:1",
+   "sop_raw": "PK 37-38a"
+  },
+  {
+   "day": 17,
+   "bible_raw": "1 Ki 8:1-11; 2 Chr 5:2-14",
+   "sop_raw": "PK 38b-39a"
+  },
+  {
+   "day": 18,
+   "bible_raw": "1 Ki 8:12-34; 2 Chr 6:1-25; Ps 99",
+   "sop_raw": "PK 39b-40"
+  },
+  {
+   "day": 19,
+   "bible_raw": "1 Ki 8:35-61; 2 Chr 6:26-7:3",
+   "sop_raw": "PK 41-45a"
+  },
+  {
+   "day": 20,
+   "bible_raw": "1 Ki 8:62-9:9; 2 Chr 7:4-22",
+   "sop_raw": "PK 45b-50"
+  },
+  {
+   "day": 21,
+   "bible_raw": "1 Ki 9:10-28; 11:1-4; 2 Chr 8",
+   "sop_raw": "PK 51-56b"
+  },
+  {
+   "day": 22,
+   "bible_raw": "1 Ki 11:5-8",
+   "sop_raw": "PK 56c-60"
+  },
+  {
+   "day": 23,
+   "bible_raw": "",
+   "sop_raw": "PK 61-65b"
+  },
+  {
+   "day": 24,
+   "bible_raw": "1 Ki 10:1-13; 2 Chr 9:1-12",
+   "sop_raw": "PK 65c-68a"
+  },
+  {
+   "day": 25,
+   "bible_raw": "1 Ki 10:14-24; 2 Chr 9:13-23",
+   "sop_raw": "PK 68b-71b"
+  },
+  {
+   "day": 26,
+   "bible_raw": "1 Ki 10:25-29; 2 Chr 9:23-28",
+   "sop_raw": "PK 71c-74"
+  },
+  {
+   "day": 27,
+   "bible_raw": "1 Ki 11:9-10; Eccl 1-2",
+   "sop_raw": "PK 75-76"
+  },
+  {
+   "day": 28,
+   "bible_raw": "1 Ki 11:11-28",
+   "sop_raw": "PK 77-78a"
+  },
+  {
+   "day": 29,
+   "bible_raw": "Eccl 3-5",
+   "sop_raw": ""
+  },
+  {
+   "day": 30,
+   "bible_raw": "Eccl 6-7",
+   "sop_raw": ""
+  },
+  {
+   "day": 31,
+   "bible_raw": "Eccl 8-10",
+   "sop_raw": "PK 78b-79a"
+  },
+  {
+   "day": 32,
+   "bible_raw": "Eccl 11-12",
+   "sop_raw": "PK 79b-86"
+  },
+  {
+   "day": 33,
+   "bible_raw": "Prov 1-4",
+   "sop_raw": ""
+  },
+  {
+   "day": 34,
+   "bible_raw": "Prov 5-8",
+   "sop_raw": ""
+  },
+  {
+   "day": 35,
+   "bible_raw": "Prov 9-12",
+   "sop_raw": ""
+  },
+  {
+   "day": 36,
+   "bible_raw": "Prov 13-16",
+   "sop_raw": ""
+  },
+  {
+   "day": 37,
+   "bible_raw": "Prov 17-20",
+   "sop_raw": ""
+  },
+  {
+   "day": 38,
+   "bible_raw": "Prov 21-24",
+   "sop_raw": ""
+  },
+  {
+   "day": 39,
+   "bible_raw": "Prov 25-28",
+   "sop_raw": ""
+  },
+  {
+   "day": 40,
+   "bible_raw": "Prov 29-31",
+   "sop_raw": ""
+  },
+  {
+   "day": 41,
+   "bible_raw": "Solomon 1-4",
+   "sop_raw": ""
+  },
+  {
+   "day": 42,
+   "bible_raw": "Solomon 5-8",
+   "sop_raw": ""
+  },
+  {
+   "day": 43,
+   "bible_raw": "1 Ki 11:29-12:15; 2 Chr 9:29-10:15",
+   "sop_raw": "PK 87-90b"
+  },
+  {
+   "day": 44,
+   "bible_raw": "1 Ki 12:16-24; 2 Chr 10:16-11:17",
+   "sop_raw": "PK 90c-93a"
+  },
+  {
+   "day": 45,
+   "bible_raw": "1 Ki 14:21-31; 2 Chr 11:18-13:1",
+   "sop_raw": "PK 93b-98"
+  },
+  {
+   "day": 46,
+   "bible_raw": "1 Ki 12:25-13:6",
+   "sop_raw": "PK 99-105b"
+  },
+  {
+   "day": 47,
+   "bible_raw": "1 Ki 13:7-34",
+   "sop_raw": "PK 105c-107b"
+  },
+  {
+   "day": 48,
+   "bible_raw": "1 Ki 14:1-20; 2 Chr 13:2-22",
+   "sop_raw": "PK 107c-108"
+  },
+  {
+   "day": 49,
+   "bible_raw": "1 Ki 15:1-11, 25-31; 16:1-28; 2 Chr 14",
+   "sop_raw": "PK 109-112a"
+  },
+  {
+   "day": 50,
+   "bible_raw": "1 Ki 16:29-34",
+   "sop_raw": "PK 114-116"
+  },
+  {
+   "day": 51,
+   "bible_raw": "1 Ki 17:1-4",
+   "sop_raw": "PK 119-123a"
+  },
+  {
+   "day": 52,
+   "bible_raw": "1 Ki 17:5-7",
+   "sop_raw": "PK 123b-128"
+  },
+  {
+   "day": 53,
+   "bible_raw": "1 Ki 17:8-24",
+   "sop_raw": "PK 129-132"
+  },
+  {
+   "day": 54,
+   "bible_raw": "Ps 104",
+   "sop_raw": "PK 133-137b"
+  },
+  {
+   "day": 55,
+   "bible_raw": "1 Ki 18:1-18",
+   "sop_raw": "PK 137c-142"
+  },
+  {
+   "day": 56,
+   "bible_raw": "1 Ki 18:1-18",
+   "sop_raw": "PK 137c-142"
+  },
+  {
+   "day": 57,
+   "bible_raw": "1 Ki 18:19-29",
+   "sop_raw": "PK 143-150d"
+  },
+  {
+   "day": 58,
+   "bible_raw": "1 Ki 18:30-40",
+   "sop_raw": "PK 150e-154"
+  },
+  {
+   "day": 59,
+   "bible_raw": "1 Ki 18:41-19:2",
+   "sop_raw": "PK 155-159c"
+  },
+  {
+   "day": 60,
+   "bible_raw": "1 Ki 19:3-8",
+   "sop_raw": "PK 159d-166"
+  },
+  {
+   "day": 61,
+   "bible_raw": "1 Ki 19:9-18",
+   "sop_raw": "PK 167-170b"
+  },
+  {
+   "day": 62,
+   "bible_raw": "",
+   "sop_raw": "PK 170c-176"
+  },
+  {
+   "day": 63,
+   "bible_raw": "",
+   "sop_raw": "PK 177-183c"
+  },
+  {
+   "day": 64,
+   "bible_raw": "",
+   "sop_raw": "PK 183d-189"
+  },
+  {
+   "day": 65,
+   "bible_raw": "2 Chr 17",
+   "sop_raw": "PK 190-192b"
+  },
+  {
+   "day": 66,
+   "bible_raw": "1 Ki 22:1-17; 2 Chr 18:1-16",
+   "sop_raw": "PK 192c-196a"
+  },
+  {
+   "day": 67,
+   "bible_raw": "1 Ki 22:18-36; 2 Chr 18:17-19:11",
+   "sop_raw": "PK 196b-198c"
+  },
+  {
+   "day": 68,
+   "bible_raw": "2 Chr 20:1-19; Ps 83",
+   "sop_raw": "PK 198d-201c"
+  },
+  {
+   "day": 69,
+   "bible_raw": "1 Ki 22:41-50; 2 Chr 20:20-37",
+   "sop_raw": "PK 201d-203"
+  },
+  {
+   "day": 70,
+   "bible_raw": "1 Ki 20:1-21:4",
+   "sop_raw": "PK 204-205c"
+  },
+  {
+   "day": 71,
+   "bible_raw": "1 Ki 21:5-29; 22:37-40",
+   "sop_raw": "PK 205d-207d"
+  },
+  {
+   "day": 72,
+   "bible_raw": "1 Ki 22:51-53; 2 Ki 1",
+   "sop_raw": "PK 207e-212b"
+  },
+  {
+   "day": 73,
+   "bible_raw": "2 Ki 3; 8:16-24; 2 Chr 21",
+   "sop_raw": "PK 212c-214a"
+  },
+  {
+   "day": 74,
+   "bible_raw": "2 Ki 8:25-10:29; 2 Chr 22:1-9",
+   "sop_raw": "PK 214b-215b"
+  },
+  {
+   "day": 75,
+   "bible_raw": "2 Ki 10:30-11:21; 2 Chr 22:10-23:21",
+   "sop_raw": "PK 215c-216"
+  },
+  {
+   "day": 76,
+   "bible_raw": "1 Ki 19:19-21",
+   "sop_raw": "PK 217-221a"
+  },
+  {
+   "day": 77,
+   "bible_raw": "",
+   "sop_raw": "PK 221b-224c"
+  },
+  {
+   "day": 78,
+   "bible_raw": "2 Ki 2:1-18",
+   "sop_raw": "PK 224d-228"
+  },
+  {
+   "day": 79,
+   "bible_raw": "2 Ki 2:19-22",
+   "sop_raw": "PK 229-234"
+  },
+  {
+   "day": 80,
+   "bible_raw": "2 Ki 2:23-25; 4:1-37",
+   "sop_raw": "PK 235-240a"
+  },
+  {
+   "day": 81,
+   "bible_raw": "2 Ki 4:38-44",
+   "sop_raw": "PK 240b-243"
+  },
+  {
+   "day": 82,
+   "bible_raw": "2 Ki 5:1-14",
+   "sop_raw": "PK 244-249c"
+  },
+  {
+   "day": 83,
+   "bible_raw": "2 Ki 5:15-27",
+   "sop_raw": "PK 249d-253"
+  },
+  {
+   "day": 84,
+   "bible_raw": "2 Ki 6:8-23; 8:7-15",
+   "sop_raw": "PK 254-258a"
+  },
+  {
+   "day": 85,
+   "bible_raw": "2 Ki 6:24-7:20",
+   "sop_raw": "PK 258b-260c"
+  },
+  {
+   "day": 86,
+   "bible_raw": "2 Ki 6:1-7; 8:1-6; 13",
+   "sop_raw": "PK 260d-264"
+  },
+  {
+   "day": 87,
+   "bible_raw": "Jonah 1-2",
+   "sop_raw": "PK 265-269b"
+  },
+  {
+   "day": 88,
+   "bible_raw": "Jonah 3-4",
+   "sop_raw": "PK 269c-273a"
+  },
+  {
+   "day": 89,
+   "bible_raw": "",
+   "sop_raw": "PK 273b-278"
+  },
+  {
+   "day": 90,
+   "bible_raw": "Hosea 5; 7-10",
+   "sop_raw": "PK 279-280b"
+  },
+  {
+   "day": 91,
+   "bible_raw": "Hosea 4; 6; 12; Amos 5",
+   "sop_raw": "PK 280c-282c"
+  },
+  {
+   "day": 92,
+   "bible_raw": "Hosea 11; 13; 14",
+   "sop_raw": "PK 282d-284"
+  },
+  {
+   "day": 93,
+   "bible_raw": "Amos 1-4",
+   "sop_raw": "PK 285-286b"
+  },
+  {
+   "day": 94,
+   "bible_raw": "Amos 6-9",
+   "sop_raw": "PK 286c-e"
+  },
+  {
+   "day": 95,
+   "bible_raw": "2 Ki 15:8-31",
+   "sop_raw": "PK 287a, b"
+  },
+  {
+   "day": 96,
+   "bible_raw": "2 Ki 17; 2 Chr 30:1-12",
+   "sop_raw": "PK 287c-292"
+  },
+  {
+   "day": 97,
+   "bible_raw": "2 Ki 12; 2 Chr 24",
+   "sop_raw": ""
+  },
+  {
+   "day": 98,
+   "bible_raw": "2 Ki 14; 2 Chr 25",
+   "sop_raw": ""
+  },
+  {
+   "day": 99,
+   "bible_raw": "",
+   "sop_raw": "PK 293-297"
+  },
+  {
+   "day": 100,
+   "bible_raw": "Hosea 1-3",
+   "sop_raw": "PK 298-300"
+  },
+  {
+   "day": 101,
+   "bible_raw": "2 Ki 15:1-7, 32-38; 2 Chr 26-27",
+   "sop_raw": "PK 303-305a"
+  },
+  {
+   "day": 102,
+   "bible_raw": "Isa 1-4",
+   "sop_raw": "PK 305b-306c"
+  },
+  {
+   "day": 103,
+   "bible_raw": "Isa 5-6",
+   "sop_raw": "PK 306d-310"
+  },
+  {
+   "day": 104,
+   "bible_raw": "Isa 8; 10; 13",
+   "sop_raw": ""
+  },
+  {
+   "day": 105,
+   "bible_raw": "Isa 14-16",
+   "sop_raw": ""
+  },
+  {
+   "day": 106,
+   "bible_raw": "Isa 17-21",
+   "sop_raw": ""
+  },
+  {
+   "day": 107,
+   "bible_raw": "Isa 22-24",
+   "sop_raw": ""
+  },
+  {
+   "day": 108,
+   "bible_raw": "Isa 25-28",
+   "sop_raw": ""
+  },
+  {
+   "day": 109,
+   "bible_raw": "Isa 29-30",
+   "sop_raw": ""
+  },
+  {
+   "day": 110,
+   "bible_raw": "Isa 31-35",
+   "sop_raw": ""
+  },
+  {
+   "day": 111,
+   "bible_raw": "Isa 40",
+   "sop_raw": "PK 311-316c"
+  },
+  {
+   "day": 112,
+   "bible_raw": "Isa 12; 41; 44",
+   "sop_raw": "PK 316d-321"
+  },
+  {
+   "day": 113,
+   "bible_raw": "Isa 43; 46; 48",
+   "sop_raw": ""
+  },
+  {
+   "day": 114,
+   "bible_raw": "Isa 50-51; 55",
+   "sop_raw": ""
+  },
+  {
+   "day": 115,
+   "bible_raw": "Isa 57-59; 61",
+   "sop_raw": ""
+  },
+  {
+   "day": 116,
+   "bible_raw": "Isa 62-65",
+   "sop_raw": ""
+  },
+  {
+   "day": 117,
+   "bible_raw": "2 Ki 16:1-4; 2 Chr 28:1-4; Micah 1-3",
+   "sop_raw": "PK 322-325b"
+  },
+  {
+   "day": 118,
+   "bible_raw": "Micah 4-6",
+   "sop_raw": "PK 325c-327c"
+  },
+  {
+   "day": 119,
+   "bible_raw": "2 Ki 16:5-20; 2 Chr 28:5-27; Isa 7",
+   "sop_raw": "PK 327d-330"
+  },
+  {
+   "day": 120,
+   "bible_raw": "2 Ki 18:1-12; 2 Chr 29:1-19",
+   "sop_raw": "PK 331-333a"
+  },
+  {
+   "day": 121,
+   "bible_raw": "2 Chr 29:20-36; Micah 7",
+   "sop_raw": "PK 333b-335b"
+  },
+  {
+   "day": 122,
+   "bible_raw": "2 Chr 30:13-31:21",
+   "sop_raw": "PK 335c-339"
+  },
+  {
+   "day": 123,
+   "bible_raw": "2 Ki 20:1-11; 2 Chr 32:24; Isa 38",
+   "sop_raw": "PK 340-344a"
+  },
+  {
+   "day": 124,
+   "bible_raw": "2 Ki 20:12-19; 2 Chr 32:25-31; Isa 39",
+   "sop_raw": "PK 344b-348"
+  },
+  {
+   "day": 125,
+   "bible_raw": "2 Ki 18:13-17; 2 Chr 32:1-8; Isa 36:1-2",
+   "sop_raw": "PK 349-352c"
+  },
+  {
+   "day": 126,
+   "bible_raw": "2 Ki 18:18-19:1; 2 Chr 32:9-16; Isa 36:3-37:1",
+   "sop_raw": "PK 352d-354b"
+  },
+  {
+   "day": 127,
+   "bible_raw": "2 Ki 19:2-13; 2 Chr 32:17-20; Isa 37:2-13",
+   "sop_raw": "PK 354c-355b"
+  },
+  {
+   "day": 128,
+   "bible_raw": "2 Ki 19:14-34; Ps 80; Isa 37:14-35",
+   "sop_raw": "PK 355c-361b"
+  },
+  {
+   "day": 129,
+   "bible_raw": "2 Ki 19:35-37; 20:20-21; 2 Chr 32:21-23, 32-33; Ps 75-76; Isa 37:36-38; Ezek 31:1-9",
+   "sop_raw": "PK 361c-363c"
+  },
+  {
+   "day": 130,
+   "bible_raw": "Ezek 31:10-18; Nahum 1-3",
+   "sop_raw": "PK 363d-366"
+  },
+  {
+   "day": 131,
+   "bible_raw": "",
+   "sop_raw": "PK 367-371a"
+  },
+  {
+   "day": 132,
+   "bible_raw": "Isa 9; 52:1-6; 56",
+   "sop_raw": "PK 371b-373b"
+  },
+  {
+   "day": 133,
+   "bible_raw": "Isa 49; 54; 66",
+   "sop_raw": "PK 373c-374b"
+  },
+  {
+   "day": 134,
+   "bible_raw": "Isa 45; 52:7-15; 60",
+   "sop_raw": "PK 374c-376a"
+  },
+  {
+   "day": 135,
+   "bible_raw": "Isa 11; 42",
+   "sop_raw": "PK 376b-378"
+  },
+  {
+   "day": 136,
+   "bible_raw": "2 Ki 21; 2 Chr 33",
+   "sop_raw": "PK 381-383"
+  },
+  {
+   "day": 137,
+   "bible_raw": "2 Ki 22:1-2; 2 Chr 34:1-2; Hab 1:1-2:4",
+   "sop_raw": "PK 384-387b"
+  },
+  {
+   "day": 138,
+   "bible_raw": "Hab 2:5-3:19",
+   "sop_raw": "PK 387c-388"
+  },
+  {
+   "day": 139,
+   "bible_raw": "Zeph 1-3",
+   "sop_raw": "PK 389-391"
+  },
+  {
+   "day": 140,
+   "bible_raw": "2 Ki 22:3-11; 2 Chr 34:3-19",
+   "sop_raw": "PK 392-398c"
+  },
+  {
+   "day": 141,
+   "bible_raw": "2 Ki 22:12-23:1; 2 Chr 34:20-29",
+   "sop_raw": "PK 398d-400b"
+  },
+  {
+   "day": 142,
+   "bible_raw": "2 Ki 23:2-27; 2 Chr 34:30-35:19",
+   "sop_raw": "PK 400c-405b"
+  },
+  {
+   "day": 143,
+   "bible_raw": "2 Ki 23:28-30; 2 Chr 35:20-27",
+   "sop_raw": "PK 405c-406"
+  },
+  {
+   "day": 144,
+   "bible_raw": "Jer 1-2",
+   "sop_raw": "PK 407-409c"
+  },
+  {
+   "day": 145,
+   "bible_raw": "Jer 3",
+   "sop_raw": "PK 409d-411a"
+  },
+  {
+   "day": 146,
+   "bible_raw": "Jer 4; 6; 17",
+   "sop_raw": "PK 411b-412b"
+  },
+  {
+   "day": 147,
+   "bible_raw": "2 Ki 23:31-34; 2 Chr 36:1-4; Jer 7:1-24",
+   "sop_raw": "PK 412c-414c"
+  },
+  {
+   "day": 148,
+   "bible_raw": "Jer 5; 7:25-34; 15",
+   "sop_raw": "PK 414d-415b"
+  },
+  {
+   "day": 149,
+   "bible_raw": "Jer 26",
+   "sop_raw": "PK 415c-419a"
+  },
+  {
+   "day": 150,
+   "bible_raw": "Jer 8-10",
+   "sop_raw": "PK 419b-420a"
+  },
+  {
+   "day": 151,
+   "bible_raw": "Jer 11-13",
+   "sop_raw": ""
+  },
+  {
+   "day": 152,
+   "bible_raw": "Jer 14; 16; 20",
+   "sop_raw": "PK 420b-421"
+  },
+  {
+   "day": 153,
+   "bible_raw": "2 Ki 23:35-37; 2 Chr 36:5; Jer 21; 24; 35",
+   "sop_raw": "PK 422-426a"
+  },
+  {
+   "day": 154,
+   "bible_raw": "Jer 23",
+   "sop_raw": "PK 426b-427b"
+  },
+  {
+   "day": 155,
+   "bible_raw": "Jer 22",
+   "sop_raw": "PK 427c-430b"
+  },
+  {
+   "day": 156,
+   "bible_raw": "Jer 19; 25",
+   "sop_raw": "PK 430c-432b"
+  },
+  {
+   "day": 157,
+   "bible_raw": "2 Ki 24:1-4; 2 Chr 36:6; Jer 36:1-26",
+   "sop_raw": "PK 432c-436a"
+  },
+  {
+   "day": 158,
+   "bible_raw": "2 Ki 24:5-17; 2 Chr 36:7-10; Jer 36:27-32",
+   "sop_raw": "PK 436b-439"
+  },
+  {
+   "day": 159,
+   "bible_raw": "2 Ki 24:18; Jer 29; 52:1",
+   "sop_raw": "PK 440-442c"
+  },
+  {
+   "day": 160,
+   "bible_raw": "Jer 27-28",
+   "sop_raw": "PK 442d-446"
+  },
+  {
+   "day": 161,
+   "bible_raw": "2 Ki 24:19-20; 2 Chr 36:11-14; Jer 52:2-3; Ezek 8",
+   "sop_raw": "PK 447-449"
+  },
+  {
+   "day": 162,
+   "bible_raw": "2 Chr 36:15-16; Ezek 12",
+   "sop_raw": "PK 450-451"
+  },
+  {
+   "day": 163,
+   "bible_raw": "Jer 18; 34",
+   "sop_raw": ""
+  },
+  {
+   "day": 164,
+   "bible_raw": "2 Ki 25:1; Jer 37:1-16; Ezek 21",
+   "sop_raw": "PK 452-454a"
+  },
+  {
+   "day": 165,
+   "bible_raw": "Jer 37:17-21; Ezek 29-30",
+   "sop_raw": "PK 454b-455c"
+  },
+  {
+   "day": 166,
+   "bible_raw": "Jer 38",
+   "sop_raw": "PK 455d-458c"
+  },
+  {
+   "day": 167,
+   "bible_raw": "2 Ki 25:2-21; 2 Chr 36:17-21; Jer 39:1-10; 52:4-30",
+   "sop_raw": "PK 458d-459a"
+  },
+  {
+   "day": 168,
+   "bible_raw": "2 Ki 25:22-30; 2 Chr 36:22-23; Jer 39:11-18; 52:31-34",
+   "sop_raw": "PK 459b-460b"
+  },
+  {
+   "day": 169,
+   "bible_raw": "Jer 40-43",
+   "sop_raw": ""
+  },
+  {
+   "day": 170,
+   "bible_raw": "Jer 44",
+   "sop_raw": "PK 460c-461a"
+  },
+  {
+   "day": 171,
+   "bible_raw": "Lam 1-2",
+   "sop_raw": "PK 461b-463b"
+  },
+  {
+   "day": 172,
+   "bible_raw": "Ps 137; Lam 3-5",
+   "sop_raw": "PK 463c-e"
+  },
+  {
+   "day": 173,
+   "bible_raw": "Jer 32",
+   "sop_raw": "PK 464-472c"
+  },
+  {
+   "day": 174,
+   "bible_raw": "Jer 30; 33",
+   "sop_raw": "PK 472d-474d"
+  },
+  {
+   "day": 175,
+   "bible_raw": "Jer 31",
+   "sop_raw": "PK 474e-476"
+  },
+  {
+   "day": 176,
+   "bible_raw": "Jer 45-49",
+   "sop_raw": ""
+  },
+  {
+   "day": 177,
+   "bible_raw": "Ezek 1-3",
+   "sop_raw": ""
+  },
+  {
+   "day": 178,
+   "bible_raw": "Ezek 4-7",
+   "sop_raw": ""
+  },
+  {
+   "day": 179,
+   "bible_raw": "Ezek 9-11; 13",
+   "sop_raw": ""
+  },
+  {
+   "day": 180,
+   "bible_raw": "Ezek 14-16",
+   "sop_raw": ""
+  },
+  {
+   "day": 181,
+   "bible_raw": "Ezek 17-19",
+   "sop_raw": ""
+  },
+  {
+   "day": 182,
+   "bible_raw": "Ezek 20; 22",
+   "sop_raw": ""
+  },
+  {
+   "day": 183,
+   "bible_raw": "Ezek 23-24",
+   "sop_raw": ""
+  },
+  {
+   "day": 184,
+   "bible_raw": "Ezek 25-27",
+   "sop_raw": ""
+  },
+  {
+   "day": 185,
+   "bible_raw": "Ezek 28; 32",
+   "sop_raw": ""
+  },
+  {
+   "day": 186,
+   "bible_raw": "Ezek 33-34; Obadiah",
+   "sop_raw": ""
+  },
+  {
+   "day": 187,
+   "bible_raw": "Ezek 35-37",
+   "sop_raw": ""
+  },
+  {
+   "day": 188,
+   "bible_raw": "Ezek 38-40",
+   "sop_raw": ""
+  },
+  {
+   "day": 189,
+   "bible_raw": "Ezek 41-43",
+   "sop_raw": ""
+  },
+  {
+   "day": 190,
+   "bible_raw": "Ezek 44-46",
+   "sop_raw": ""
+  },
+  {
+   "day": 191,
+   "bible_raw": "Ezek 47-48",
+   "sop_raw": ""
+  },
+  {
+   "day": 192,
+   "bible_raw": "Dan 1:1-8",
+   "sop_raw": "PK 479-483b"
+  },
+  {
+   "day": 193,
+   "bible_raw": "Dan 1:9-20",
+   "sop_raw": "PK 483c-485b"
+  },
+  {
+   "day": 194,
+   "bible_raw": "Dan 1:21",
+   "sop_raw": "PK 485c-490"
+  },
+  {
+   "day": 195,
+   "bible_raw": "Dan 2:1-23",
+   "sop_raw": "PK 491-494b"
+  },
+  {
+   "day": 196,
+   "bible_raw": "Dan 2:24-47",
+   "sop_raw": "PK 494c-499c"
+  },
+  {
+   "day": 197,
+   "bible_raw": "Dan 2:48-49",
+   "sop_raw": "PK 499d-502"
+  },
+  {
+   "day": 198,
+   "bible_raw": "Dan 3:1-2",
+   "sop_raw": "PK 503-506a"
+  },
+  {
+   "day": 199,
+   "bible_raw": "Dan 3:3-25",
+   "sop_raw": "PK 506b-509b"
+  },
+  {
+   "day": 200,
+   "bible_raw": "Dan 3:26-30",
+   "sop_raw": "PK 509c-513"
+  },
+  {
+   "day": 201,
+   "bible_raw": "Dan 4:1-18",
+   "sop_raw": "PK 514-517a"
+  },
+  {
+   "day": 202,
+   "bible_raw": "Dan 4:19-37",
+   "sop_raw": "PK 517b-521"
+  },
+  {
+   "day": 203,
+   "bible_raw": "Dan 5:1-9",
+   "sop_raw": "PK 522-527b"
+  },
+  {
+   "day": 204,
+   "bible_raw": "Dan 5:10-29",
+   "sop_raw": "PK 527c-530"
+  },
+  {
+   "day": 205,
+   "bible_raw": "Jer 51; Dan 5:30-31",
+   "sop_raw": "PK 531-532b"
+  },
+  {
+   "day": 206,
+   "bible_raw": "Isa 47; Jer 50",
+   "sop_raw": "PK 532c-534"
+  },
+  {
+   "day": 207,
+   "bible_raw": "",
+   "sop_raw": "PK 535-538"
+  },
+  {
+   "day": 208,
+   "bible_raw": "Dan 6:1-18",
+   "sop_raw": "PK 539-544a"
+  },
+  {
+   "day": 209,
+   "bible_raw": "Dan 6:19-28",
+   "sop_raw": "PK 544b-548"
+  },
+  {
+   "day": 210,
+   "bible_raw": "Dan 7",
+   "sop_raw": "PK 551-554a"
+  },
+  {
+   "day": 211,
+   "bible_raw": "Dan 8",
+   "sop_raw": "PK 554b"
+  },
+  {
+   "day": 212,
+   "bible_raw": "Dan 9:1-11:2",
+   "sop_raw": "PK 554c-557b"
+  },
+  {
+   "day": 213,
+   "bible_raw": "Dan 11:3-12:13",
+   "sop_raw": ""
+  },
+  {
+   "day": 214,
+   "bible_raw": "Ezra 1; Ps 126; Isa 44:28-45:13",
+   "sop_raw": "PK 557c-559c"
+  },
+  {
+   "day": 215,
+   "bible_raw": "Ezra 2; Neh 7",
+   "sop_raw": ""
+  },
+  {
+   "day": 216,
+   "bible_raw": "Ezra 3:1-11",
+   "sop_raw": "PK 559d-563b"
+  },
+  {
+   "day": 217,
+   "bible_raw": "Ezra 3:12-13; Ps 105",
+   "sop_raw": "PK 563c-566"
+  },
+  {
+   "day": 218,
+   "bible_raw": "Joel 1-3",
+   "sop_raw": ""
+  },
+  {
+   "day": 219,
+   "bible_raw": "Ezra 4:1-3",
+   "sop_raw": "PK 567-571a"
+  },
+  {
+   "day": 220,
+   "bible_raw": "Ezra 4:4-24; Haggai 1",
+   "sop_raw": "PK 571b-575c"
+  },
+  {
+   "day": 221,
+   "bible_raw": "Ezra 5; Haggai 2",
+   "sop_raw": "PK 575d-578"
+  },
+  {
+   "day": 222,
+   "bible_raw": "Ezra 6:1-12; Zech 1-2",
+   "sop_raw": "PK 579a-581"
+  },
+  {
+   "day": 223,
+   "bible_raw": "Zech 3",
+   "sop_raw": "PK 582-587b"
+  },
+  {
+   "day": 224,
+   "bible_raw": "",
+   "sop_raw": "PK 587c-592"
+  },
+  {
+   "day": 225,
+   "bible_raw": "Ezra 6:13-22; Zech 4",
+   "sop_raw": "PK 593-597"
+  },
+  {
+   "day": 226,
+   "bible_raw": "Zech 5-9",
+   "sop_raw": ""
+  },
+  {
+   "day": 227,
+   "bible_raw": "Zech 10-14",
+   "sop_raw": ""
+  },
+  {
+   "day": 228,
+   "bible_raw": "Esther 1-2",
+   "sop_raw": "PK 598-600b"
+  },
+  {
+   "day": 229,
+   "bible_raw": "Esther 3-4",
+   "sop_raw": "PK 600c-601"
+  },
+  {
+   "day": 230,
+   "bible_raw": "Esther 5-8",
+   "sop_raw": "PK 602a"
+  },
+  {
+   "day": 231,
+   "bible_raw": "Esther 9-10",
+   "sop_raw": "PK 602b-606"
+  },
+  {
+   "day": 232,
+   "bible_raw": "Ezra 7",
+   "sop_raw": "PK 607-612a"
+  },
+  {
+   "day": 233,
+   "bible_raw": "Ezra 8:1-31",
+   "sop_raw": "PK 612b-617"
+  },
+  {
+   "day": 234,
+   "bible_raw": "Ezra 8:32-9:15",
+   "sop_raw": "PK 618-621"
+  },
+  {
+   "day": 235,
+   "bible_raw": "Ezra 10",
+   "sop_raw": "PK 622"
+  },
+  {
+   "day": 236,
+   "bible_raw": "",
+   "sop_raw": "PK 623-627"
+  },
+  {
+   "day": 237,
+   "bible_raw": "Neh 1:1-2:9",
+   "sop_raw": "PK 628-634"
+  },
+  {
+   "day": 238,
+   "bible_raw": "Neh 2:10-18",
+   "sop_raw": "PK 635-638c"
+  },
+  {
+   "day": 239,
+   "bible_raw": "Neh 2:19-4:3",
+   "sop_raw": "PK 638d-642a"
+  },
+  {
+   "day": 240,
+   "bible_raw": "Neh 4:4-23",
+   "sop_raw": "PK 642b-645"
+  },
+  {
+   "day": 241,
+   "bible_raw": "Neh 5:1-11",
+   "sop_raw": "PK 646-650b"
+  },
+  {
+   "day": 242,
+   "bible_raw": "Neh 5:12-19",
+   "sop_raw": "PK 650c-652"
+  },
+  {
+   "day": 243,
+   "bible_raw": "Neh 6:1-14",
+   "sop_raw": "PK 653-656"
+  },
+  {
+   "day": 244,
+   "bible_raw": "Neh 6:15-19",
+   "sop_raw": "PK 657-660"
+  },
+  {
+   "day": 245,
+   "bible_raw": "Neh 8",
+   "sop_raw": "PK 661-665b"
+  },
+  {
+   "day": 246,
+   "bible_raw": "Neh 9",
+   "sop_raw": "PK 665c-666b"
+  },
+  {
+   "day": 247,
+   "bible_raw": "Neh 10",
+   "sop_raw": "PK 666c-668"
+  },
+  {
+   "day": 248,
+   "bible_raw": "Neh 11-12",
+   "sop_raw": ""
+  },
+  {
+   "day": 249,
+   "bible_raw": "Neh 13:1-22",
+   "sop_raw": "PK 669-673a"
+  },
+  {
+   "day": 250,
+   "bible_raw": "Neh 13:23-31",
+   "sop_raw": "PK 673b-678"
+  },
+  {
+   "day": 251,
+   "bible_raw": "",
+   "sop_raw": "PK 681-688a"
+  },
+  {
+   "day": 252,
+   "bible_raw": "Isa 53",
+   "sop_raw": "PK 688b-692b"
+  },
+  {
+   "day": 253,
+   "bible_raw": "Isa 42",
+   "sop_raw": "PK 692c-697"
+  },
+  {
+   "day": 254,
+   "bible_raw": "Dan 9:20-27",
+   "sop_raw": "PK 698-702"
+  },
+  {
+   "day": 255,
+   "bible_raw": "Mal 1-2",
+   "sop_raw": "PK 703-706b"
+  },
+  {
+   "day": 256,
+   "bible_raw": "Mal 3:7-18",
+   "sop_raw": "PK 706c-710c"
+  },
+  {
+   "day": 257,
+   "bible_raw": "Mal 3:1-6",
+   "sop_raw": "PK 710d-715"
+  },
+  {
+   "day": 258,
+   "bible_raw": "Mal 4",
+   "sop_raw": "PK 716-721"
+  },
+  {
+   "day": 259,
+   "bible_raw": "",
+   "sop_raw": "PK 722-727c"
+  },
+  {
+   "day": 260,
+   "bible_raw": "",
+   "sop_raw": "PK 727d-733"
+  }
+ ]
+}

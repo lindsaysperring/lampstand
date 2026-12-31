@@ -1,0 +1,28 @@
+{
+  "section": 3,
+  "provenance": {
+    "source": "Discipleship_Handbook_SOP_Bible_Plan.pdf (stonetowersda.org), Section 3 pages 1-2, and the user's Section 3 screenshots",
+    "reason": "sop-plan-spike/src/parse-plan.mjs dropped 18 wrapped multi-line rows in Section 3 (they appear as both-blank days 51, 53, 116, 118, 136, 137, 141, 142, 154, 155, 178, 201, 202, 206, 207, 219, 220, 243 in data-source/plan.json).",
+    "method": "Table-cell extraction by PDF row geometry (shaded row bands + column x positions) via PyMuPDF; each recovered cell was cross-checked against the text order and reading continuity (DA/COL page sequences) and the user's screenshots (OCR)."
+  },
+  "days": [
+    { "day": 51, "bible_raw": "John 5:17-21", "sop_raw": "DA 204e-210a" },
+    { "day": 53, "bible_raw": "Matt 11:1-6; 14:1-5; Mark 6:17-19; Luke 3:19-20; 7:18-23", "sop_raw": "DA 214-218b" },
+    { "day": 116, "bible_raw": "Matt 9:18-19, 23-31; Mark 5:21-24, 35-43; Luke 8:40-42, 48-56", "sop_raw": "DA 342-343d" },
+    { "day": 118, "bible_raw": "Matt 10:1-16; Mark 6:7-13; Luke 9:1-6", "sop_raw": "DA 349-353" },
+    { "day": 136, "bible_raw": "Matt 17:14-17; Mark 9:14-20; Luke 9:37-41", "sop_raw": "DA 426-428d" },
+    { "day": 137, "bible_raw": "Matt 17:18-21; Mark 9:21-29; Luke 9:42-45", "sop_raw": "DA 428e-431" },
+    { "day": 141, "bible_raw": "Matt 18:21-35", "sop_raw": "COL 243-251" },
+    { "day": 142, "bible_raw": "John 7:1-5", "sop_raw": "DA 447-450" },
+    { "day": 154, "bible_raw": "Luke 10:25-32", "sop_raw": "COL 376-379c; DA 497-503a" },
+    { "day": 155, "bible_raw": "Luke 10:33-37", "sop_raw": "COL 379d-382c; DA 503b-505" },
+    { "day": 178, "bible_raw": "Matt 19:16-22; Mark 10:17-22: Luke 18:18-23", "sop_raw": "DA 518-523; COL 390-393a" },
+    { "day": 201, "bible_raw": "Matt 21:23-31; Mark 11:27-33; Luke 20:1-8", "sop_raw": "COL 272-275b; DA 593c-594d" },
+    { "day": 202, "bible_raw": "Matt 21:32", "sop_raw": "COL 275c-278c; DA 594e-596a" },
+    { "day": 206, "bible_raw": "Matt 21:37-41; Mark 12:6-9; Luke 20:13-16", "sop_raw": "COL 293c-295b; DA 596b-597a" },
+    { "day": 207, "bible_raw": "Matt 21:42-46; Mark 12:10-12; Luke 20:17-19", "sop_raw": "COL 295c-296b; DA 597b-600" },
+    { "day": 219, "bible_raw": "Matt 24:21-39; Mark 13:19-32; Luke 17:23-30; 21:25-33", "sop_raw": "DA 630e-634b" },
+    { "day": 220, "bible_raw": "Matt 24:40-51; Mark 13:33-37; Luke 12:35-48; 17:33-37; 21:34-38", "sop_raw": "DA 634c-636" },
+    { "day": 243, "bible_raw": "Matt 27:32-33; Mark 15:21-22; Luke 23:26-31; John 19:17", "sop_raw": "DA 741-744a" }
+  ]
+}

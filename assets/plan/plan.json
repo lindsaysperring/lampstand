@@ -1,0 +1,6324 @@
+{
+  "schemaVersion": 1,
+  "planFingerprint": "2e0acfc2d377e152d72fe7a7b881c2aa67ad911e129ff7e86b189dcafda14953",
+  "sections": [
+    {
+      "section": 1,
+      "title": "Section 1",
+      "books": [
+        {
+          "code": "PP",
+          "name": "Patriarchs and Prophets"
+        }
+      ],
+      "days": [
+        {
+          "day": 1,
+          "bible_raw": "",
+          "sop_raw": "PP Introduction xiii-xvii,b",
+          "bible_ref": "",
+          "sop_ref": "PP Introduction xiii-xvii,b",
+          "issues": []
+        },
+        {
+          "day": 2,
+          "bible_raw": "",
+          "sop_raw": "PP Introduction xvii, c-xxii",
+          "bible_ref": "",
+          "sop_ref": "PP Introduction xvii, c-xxii",
+          "issues": []
+        },
+        {
+          "day": 3,
+          "bible_raw": "",
+          "sop_raw": "PP 33-39a",
+          "bible_ref": "",
+          "sop_ref": "PP 33-39a",
+          "issues": []
+        },
+        {
+          "day": 4,
+          "bible_raw": "",
+          "sop_raw": "PP 39b-43",
+          "bible_ref": "",
+          "sop_ref": "PP 39b-43",
+          "issues": []
+        },
+        {
+          "day": 5,
+          "bible_raw": "Gen 1",
+          "sop_raw": "PP 44-45",
+          "bible_ref": "Gen 1",
+          "sop_ref": "PP 44-45",
+          "issues": []
+        },
+        {
+          "day": 6,
+          "bible_raw": "Gen 2",
+          "sop_raw": "PP 46-51",
+          "bible_ref": "Gen 2",
+          "sop_ref": "PP 46-51",
+          "issues": []
+        },
+        {
+          "day": 7,
+          "bible_raw": "Gen 3:1-6",
+          "sop_raw": "PP 52-57a",
+          "bible_ref": "Gen 3:1-6",
+          "sop_ref": "PP 52-57a",
+          "issues": []
+        },
+        {
+          "day": 8,
+          "bible_raw": "Gen 3:7-24",
+          "sop_raw": "PP 57b-62",
+          "bible_ref": "Gen 3:7-24",
+          "sop_ref": "PP 57b-62",
+          "issues": []
+        },
+        {
+          "day": 9,
+          "bible_raw": "",
+          "sop_raw": "PP 63-67a",
+          "bible_ref": "",
+          "sop_ref": "PP 63-67a",
+          "issues": []
+        },
+        {
+          "day": 10,
+          "bible_raw": "",
+          "sop_raw": "PP 67b-70",
+          "bible_ref": "",
+          "sop_ref": "PP 67b-70",
+          "issues": []
+        },
+        {
+          "day": 11,
+          "bible_raw": "Gen 4:1-16",
+          "sop_raw": "PP 71-79",
+          "bible_ref": "Gen 4:1-16",
+          "sop_ref": "PP 71-79",
+          "issues": []
+        },
+        {
+          "day": 12,
+          "bible_raw": "Gen 4:16-5:17",
+          "sop_raw": "PP 80-84b",
+          "bible_ref": "Gen 4:16-5:17",
+          "sop_ref": "PP 80-84b",
+          "issues": []
+        },
+        {
+          "day": 13,
+          "bible_raw": "Gen 5:18-6:2",
+          "sop_raw": "PP 84c-89",
+          "bible_ref": "Gen 5:18-6:2",
+          "sop_ref": "PP 84c-89",
+          "issues": []
+        },
+        {
+          "day": 14,
+          "bible_raw": "Gen 6:3-13",
+          "sop_raw": "PP 90-92b",
+          "bible_ref": "Gen 6:3-13",
+          "sop_ref": "PP 90-92b",
+          "issues": []
+        },
+        {
+          "day": 15,
+          "bible_raw": "Gen 6:14-7:3",
+          "sop_raw": "PP 92c-97c",
+          "bible_ref": "Gen 6:14-7:3",
+          "sop_ref": "PP 92c-97c",
+          "issues": []
+        },
+        {
+          "day": 16,
+          "bible_raw": "Gen 7:4-19",
+          "sop_raw": "PP 97d-101a",
+          "bible_ref": "Gen 7:4-19",
+          "sop_ref": "PP 97d-101a",
+          "issues": []
+        },
+        {
+          "day": 17,
+          "bible_raw": "Gen 7:20-24",
+          "sop_raw": "PP 101b-104",
+          "bible_ref": "Gen 7:20-24",
+          "sop_ref": "PP 101b-104",
+          "issues": []
+        },
+        {
+          "day": 18,
+          "bible_raw": "Gen 8",
+          "sop_raw": "PP 105-106a",
+          "bible_ref": "Gen 8",
+          "sop_ref": "PP 105-106a",
+          "issues": []
+        },
+        {
+          "day": 19,
+          "bible_raw": "Gen 9:1-17",
+          "sop_raw": "PP 106b-110",
+          "bible_ref": "Gen 9:1-17",
+          "sop_ref": "PP 106b-110",
+          "issues": []
+        },
+        {
+          "day": 20,
+          "bible_raw": "Gen 10",
+          "sop_raw": "PP 111-116",
+          "bible_ref": "Gen 10",
+          "sop_ref": "PP 111-116",
+          "issues": []
+        },
+        {
+          "day": 21,
+          "bible_raw": "Gen 9:18-29; 11:1-4",
+          "sop_raw": "PP 117-119a",
+          "bible_ref": "Gen 9:18-29; 11:1-4",
+          "sop_ref": "PP 117-119a",
+          "issues": []
+        },
+        {
+          "day": 22,
+          "bible_raw": "Gen 11:5-9",
+          "sop_raw": "PP 119b-124",
+          "bible_ref": "Gen 11:5-9",
+          "sop_ref": "PP 119b-124",
+          "issues": []
+        },
+        {
+          "day": 23,
+          "bible_raw": "Gen 11:10-12:5",
+          "sop_raw": "PP 125-127b",
+          "bible_ref": "Gen 11:10-12:5",
+          "sop_ref": "PP 125-127b",
+          "issues": []
+        },
+        {
+          "day": 24,
+          "bible_raw": "Gen 12:6-20",
+          "sop_raw": "PP 127c-131",
+          "bible_ref": "Gen 12:6-20",
+          "sop_ref": "PP 127c-131",
+          "issues": []
+        },
+        {
+          "day": 25,
+          "bible_raw": "Gen 13-14",
+          "sop_raw": "PP 132-136b",
+          "bible_ref": "Gen 13-14",
+          "sop_ref": "PP 132-136b",
+          "issues": []
+        },
+        {
+          "day": 26,
+          "bible_raw": "Gen 15; 17: 1-15",
+          "sop_raw": "PP 136c-138b",
+          "bible_ref": "Gen 15; 17: 1-15",
+          "sop_ref": "PP 136c-138b",
+          "issues": []
+        },
+        {
+          "day": 27,
+          "bible_raw": "Gen 18:1-8, 16-33",
+          "sop_raw": "PP 138c-140c",
+          "bible_ref": "Gen 18:1-8, 16-33",
+          "sop_ref": "PP 138c-140c",
+          "issues": []
+        },
+        {
+          "day": 28,
+          "bible_raw": "Gen 20",
+          "sop_raw": "PP 140d-144",
+          "bible_ref": "Gen 20",
+          "sop_ref": "PP 140d-144",
+          "issues": []
+        },
+        {
+          "day": 29,
+          "bible_raw": "Gen 16; 17:16-27; 18:9-15; 21:1-21",
+          "sop_raw": "PP 145-147b",
+          "bible_ref": "Gen 16; 17:16-27; 18:9-15; 21:1-21",
+          "sop_ref": "PP 145-147b",
+          "issues": []
+        },
+        {
+          "day": 30,
+          "bible_raw": "Gen 21:22-22:14",
+          "sop_raw": "PP 147c-153a",
+          "bible_ref": "Gen 21:22-22:14",
+          "sop_ref": "PP 147c-153a",
+          "issues": []
+        },
+        {
+          "day": 31,
+          "bible_raw": "Gen 22:15-24",
+          "sop_raw": "PP 153b-155",
+          "bible_ref": "Gen 22:15-24",
+          "sop_ref": "PP 153b-155",
+          "issues": []
+        },
+        {
+          "day": 32,
+          "bible_raw": "Gen 19:1-3",
+          "sop_raw": "PP 156-159a",
+          "bible_ref": "Gen 19:1-3",
+          "sop_ref": "PP 156-159a",
+          "issues": []
+        },
+        {
+          "day": 33,
+          "bible_raw": "Gen 19:4-22",
+          "sop_raw": "PP 159b-161b",
+          "bible_ref": "Gen 19:4-22",
+          "sop_ref": "PP 159b-161b",
+          "issues": []
+        },
+        {
+          "day": 34,
+          "bible_raw": "Gen 19:23-29",
+          "sop_raw": "PP 161c-167b",
+          "bible_ref": "Gen 19:23-29",
+          "sop_ref": "PP 161c-167b",
+          "issues": []
+        },
+        {
+          "day": 35,
+          "bible_raw": "Gen 19:30-38; 23",
+          "sop_raw": "PP 167c-170",
+          "bible_ref": "Gen 19:30-38; 23",
+          "sop_ref": "PP 167c-170",
+          "issues": []
+        },
+        {
+          "day": 36,
+          "bible_raw": "Gen 24:1-58",
+          "sop_raw": "PP 171-173d",
+          "bible_ref": "Gen 24:1-58",
+          "sop_ref": "PP 171-173d",
+          "issues": []
+        },
+        {
+          "day": 37,
+          "bible_raw": "Gen 24:59-67",
+          "sop_raw": "PP 173e-176",
+          "bible_ref": "Gen 24:59-67",
+          "sop_ref": "PP 173e-176",
+          "issues": []
+        },
+        {
+          "day": 38,
+          "bible_raw": "Gen 25:1-26:33",
+          "sop_raw": "PP 177-179c",
+          "bible_ref": "Gen 25:1-26:33",
+          "sop_ref": "PP 177-179c",
+          "issues": []
+        },
+        {
+          "day": 39,
+          "bible_raw": "Gen 26:34-27:40",
+          "sop_raw": "PP 179d-182",
+          "bible_ref": "Gen 26:34-27:40",
+          "sop_ref": "PP 179d-182",
+          "issues": []
+        },
+        {
+          "day": 40,
+          "bible_raw": "Gen 27:41-28:22",
+          "sop_raw": "PP 183-188b",
+          "bible_ref": "Gen 27:41-28:22",
+          "sop_ref": "PP 183-188b",
+          "issues": []
+        },
+        {
+          "day": 41,
+          "bible_raw": "Gen 29:1-30",
+          "sop_raw": "PP 188c-190a",
+          "bible_ref": "Gen 29:1-30",
+          "sop_ref": "PP 188c-190a",
+          "issues": []
+        },
+        {
+          "day": 42,
+          "bible_raw": "Gen 29:31-30:24",
+          "sop_raw": "PP 190b-192c",
+          "bible_ref": "Gen 29:31-30:24",
+          "sop_ref": "PP 190b-192c",
+          "issues": []
+        },
+        {
+          "day": 43,
+          "bible_raw": "Gen 30:25-31:55",
+          "sop_raw": "PP 192d-194",
+          "bible_ref": "Gen 30:25-31:55",
+          "sop_ref": "PP 192d-194",
+          "issues": []
+        },
+        {
+          "day": 44,
+          "bible_raw": "Gen 32",
+          "sop_raw": "PP 195-198b",
+          "bible_ref": "Gen 32",
+          "sop_ref": "PP 195-198b",
+          "issues": []
+        },
+        {
+          "day": 45,
+          "bible_raw": "Gen 33",
+          "sop_raw": "PP 198c-203",
+          "bible_ref": "Gen 33",
+          "sop_ref": "PP 198c-203",
+          "issues": []
+        },
+        {
+          "day": 46,
+          "bible_raw": "Gen 34:1-35:15",
+          "sop_raw": "PP 204-206c",
+          "bible_ref": "Gen 34:1-35:15",
+          "sop_ref": "PP 204-206c",
+          "issues": []
+        },
+        {
+          "day": 47,
+          "bible_raw": "Gen 35:16-36:8",
+          "sop_raw": "PP 206d-209a",
+          "bible_ref": "Gen 35:16-36:8",
+          "sop_ref": "PP 206d-209a",
+          "issues": []
+        },
+        {
+          "day": 48,
+          "bible_raw": "Gen 37",
+          "sop_raw": "PP 209b-212",
+          "bible_ref": "Gen 37",
+          "sop_ref": "PP 209b-212",
+          "issues": []
+        },
+        {
+          "day": 49,
+          "bible_raw": "Gen 36:9-43; 38",
+          "sop_raw": "",
+          "bible_ref": "Gen 36:9-43; 38",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 50,
+          "bible_raw": "Gen 39",
+          "sop_raw": "PP 213-218",
+          "bible_ref": "Gen 39",
+          "sop_ref": "PP 213-218",
+          "issues": []
+        },
+        {
+          "day": 51,
+          "bible_raw": "Gen 40:1-41:16",
+          "sop_raw": "PP 219-220b",
+          "bible_ref": "Gen 40:1-41:16",
+          "sop_ref": "PP 219-220b",
+          "issues": []
+        },
+        {
+          "day": 52,
+          "bible_raw": "Gen 41:17-52",
+          "sop_raw": "PP 220c-223",
+          "bible_ref": "Gen 41:17-52",
+          "sop_ref": "PP 220c-223",
+          "issues": []
+        },
+        {
+          "day": 53,
+          "bible_raw": "Gen 41:53-42:38",
+          "sop_raw": "PP 224-227a",
+          "bible_ref": "Gen 41:53-42:38",
+          "sop_ref": "PP 224-227a",
+          "issues": []
+        },
+        {
+          "day": 54,
+          "bible_raw": "Gen 43:1-44:2",
+          "sop_raw": "PP 227b-229a",
+          "bible_ref": "Gen 43:1-44:2",
+          "sop_ref": "PP 227b-229a",
+          "issues": []
+        },
+        {
+          "day": 55,
+          "bible_raw": "Gen 44:3-45:15",
+          "sop_raw": "PP 229b-231b",
+          "bible_ref": "Gen 44:3-45:15",
+          "sop_ref": "PP 229b-231b",
+          "issues": []
+        },
+        {
+          "day": 56,
+          "bible_raw": "Gen 45:16-46:27",
+          "sop_raw": "PP 231c-232",
+          "bible_ref": "Gen 45:16-46:27",
+          "sop_ref": "PP 231c-232",
+          "issues": []
+        },
+        {
+          "day": 57,
+          "bible_raw": "Gen 46:28-48:22",
+          "sop_raw": "PP 233-235b",
+          "bible_ref": "Gen 46:28-48:22",
+          "sop_ref": "PP 233-235b",
+          "issues": []
+        },
+        {
+          "day": 58,
+          "bible_raw": "Gen 49",
+          "sop_raw": "PP 235c-237c",
+          "bible_ref": "Gen 49",
+          "sop_ref": "PP 235c-237c",
+          "issues": []
+        },
+        {
+          "day": 59,
+          "bible_raw": "Gen 50",
+          "sop_raw": "PP 237d-240",
+          "bible_ref": "Gen 50",
+          "sop_ref": "PP 237d-240",
+          "issues": []
+        },
+        {
+          "day": 60,
+          "bible_raw": "Job 1-3",
+          "sop_raw": "",
+          "bible_ref": "Job 1-3",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 61,
+          "bible_raw": "Job 4-10",
+          "sop_raw": "",
+          "bible_ref": "Job 4-10",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 62,
+          "bible_raw": "Job 11-14",
+          "sop_raw": "",
+          "bible_ref": "Job 11-14",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 63,
+          "bible_raw": "Job 15-17",
+          "sop_raw": "",
+          "bible_ref": "Job 15-17",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 64,
+          "bible_raw": "Job 18-21",
+          "sop_raw": "",
+          "bible_ref": "Job 18-21",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 65,
+          "bible_raw": "Job 22-24",
+          "sop_raw": "",
+          "bible_ref": "Job 22-24",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 66,
+          "bible_raw": "Job 25-28",
+          "sop_raw": "",
+          "bible_ref": "Job 25-28",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 67,
+          "bible_raw": "Job 29-31",
+          "sop_raw": "",
+          "bible_ref": "Job 29-31",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 68,
+          "bible_raw": "Job 32-34",
+          "sop_raw": "",
+          "bible_ref": "Job 32-34",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 69,
+          "bible_raw": "Job 35-37",
+          "sop_raw": "",
+          "bible_ref": "Job 35-37",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 70,
+          "bible_raw": "Job 38-39",
+          "sop_raw": "",
+          "bible_ref": "Job 38-39",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 71,
+          "bible_raw": "Job 40-42",
+          "sop_raw": "",
+          "bible_ref": "Job 40-42",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 72,
+          "bible_raw": "Ex 1:1-2:9",
+          "sop_raw": "PP 241-244a",
+          "bible_ref": "Ex 1:1-2:9",
+          "sop_ref": "PP 241-244a",
+          "issues": []
+        },
+        {
+          "day": 73,
+          "bible_raw": "Ex 2:10-22",
+          "sop_raw": "PP 244b-251a",
+          "bible_ref": "Ex 2:10-22",
+          "sop_ref": "PP 244b-251a",
+          "issues": []
+        },
+        {
+          "day": 74,
+          "bible_raw": "Ex 2:23-3:22",
+          "sop_raw": "PP 251b-253f",
+          "bible_ref": "Ex 2:23-3:22",
+          "sop_ref": "PP 251b-253f",
+          "issues": []
+        },
+        {
+          "day": 75,
+          "bible_raw": "Ex 4:1-26",
+          "sop_raw": "PP 253g-256",
+          "bible_ref": "Ex 4:1-26",
+          "sop_ref": "PP 253g-256",
+          "issues": []
+        },
+        {
+          "day": 76,
+          "bible_raw": "Ex 4:27-6:1",
+          "sop_raw": "PP 257-260c",
+          "bible_ref": "Ex 4:27-6:1",
+          "sop_ref": "PP 257-260c",
+          "issues": []
+        },
+        {
+          "day": 77,
+          "bible_raw": "Ex 6:2-7:25",
+          "sop_raw": "PP 260d-265b",
+          "bible_ref": "Ex 6:2-7:25",
+          "sop_ref": "PP 260d-265b",
+          "issues": []
+        },
+        {
+          "day": 78,
+          "bible_raw": "Ex 8:1-9:16",
+          "sop_raw": "PP 265c-269b",
+          "bible_ref": "Ex 8:1-9:16",
+          "sop_ref": "PP 265c-269b",
+          "issues": []
+        },
+        {
+          "day": 79,
+          "bible_raw": "Ex 9:17-11:3",
+          "sop_raw": "PP 269c-272",
+          "bible_ref": "Ex 9:17-11:3",
+          "sop_ref": "PP 269c-272",
+          "issues": []
+        },
+        {
+          "day": 80,
+          "bible_raw": "Ex 11:4-12:17",
+          "sop_raw": "PP 273-278b",
+          "bible_ref": "Ex 11:4-12:17",
+          "sop_ref": "PP 273-278b",
+          "issues": []
+        },
+        {
+          "day": 81,
+          "bible_raw": "Ex 12:18-33",
+          "sop_raw": "PP 278c-280",
+          "bible_ref": "Ex 12:18-33",
+          "sop_ref": "PP 278c-280",
+          "issues": []
+        },
+        {
+          "day": 82,
+          "bible_raw": "Ex 12:34-14:14",
+          "sop_raw": "PP 281-284b",
+          "bible_ref": "Ex 12:34-14:14",
+          "sop_ref": "PP 281-284b",
+          "issues": []
+        },
+        {
+          "day": 83,
+          "bible_raw": "Ex 14:15-15:21",
+          "sop_raw": "PP 248c-290",
+          "bible_ref": "Ex 14:15-15:21",
+          "sop_ref": "PP 284c-290",
+          "issues": [
+            {
+              "code": "source_typo_corrected",
+              "detail": "PP 248c-290 -> PP 284c-290 (user-confirmed)"
+            }
+          ]
+        },
+        {
+          "day": 84,
+          "bible_raw": "Ex 15:22-16:3",
+          "sop_raw": "PP 291-294c",
+          "bible_ref": "Ex 15:22-16:3",
+          "sop_ref": "PP 291-294c",
+          "issues": []
+        },
+        {
+          "day": 85,
+          "bible_raw": "Ex 16:4-36",
+          "sop_raw": "PP 294d-297c",
+          "bible_ref": "Ex 16:4-36",
+          "sop_ref": "PP 294d-297c",
+          "issues": []
+        },
+        {
+          "day": 86,
+          "bible_raw": "Ex 17",
+          "sop_raw": "PP 297d-300b",
+          "bible_ref": "Ex 17",
+          "sop_ref": "PP 297d-300b",
+          "issues": []
+        },
+        {
+          "day": 87,
+          "bible_raw": "Ex 18",
+          "sop_raw": "PP 300c-302",
+          "bible_ref": "Ex 18",
+          "sop_ref": "PP 300c-302",
+          "issues": []
+        },
+        {
+          "day": 88,
+          "bible_raw": "Ex 19",
+          "sop_raw": "PP 303-305a",
+          "bible_ref": "Ex 19",
+          "sop_ref": "PP 303-305a",
+          "issues": []
+        },
+        {
+          "day": 89,
+          "bible_raw": "Ex 20:1-21",
+          "sop_raw": "PP 305b-310a",
+          "bible_ref": "Ex 20:1-21",
+          "sop_ref": "PP 305b-310a",
+          "issues": []
+        },
+        {
+          "day": 90,
+          "bible_raw": "Ex 20:22-23:19",
+          "sop_raw": "PP 310b-311d",
+          "bible_ref": "Ex 20:22-23:19",
+          "sop_ref": "PP 310b-311d",
+          "issues": []
+        },
+        {
+          "day": 91,
+          "bible_raw": "Ex 23:20-24:18",
+          "sop_raw": "PP 311e-313b",
+          "bible_ref": "Ex 23:20-24:18",
+          "sop_ref": "PP 311e-313b",
+          "issues": []
+        },
+        {
+          "day": 92,
+          "bible_raw": "Ex 25-26",
+          "sop_raw": "",
+          "bible_ref": "Ex 25-26",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 93,
+          "bible_raw": "Ex 27:1-28:30",
+          "sop_raw": "",
+          "bible_ref": "Ex 27:1-28:30",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 94,
+          "bible_raw": "Ex 30:11-31:18",
+          "sop_raw": "PP 313c-314",
+          "bible_ref": "Ex 30:11-31:18",
+          "sop_ref": "PP 313c-314",
+          "issues": []
+        },
+        {
+          "day": 95,
+          "bible_raw": "Ex 32:1-14",
+          "sop_raw": "PP 315-319c",
+          "bible_ref": "Ex 32:1-14",
+          "sop_ref": "PP 315-319c",
+          "issues": []
+        },
+        {
+          "day": 96,
+          "bible_raw": "Ex 32:15-29",
+          "sop_raw": "PP 319d-326a",
+          "bible_ref": "Ex 32:15-29",
+          "sop_ref": "PP 319d-326a",
+          "issues": []
+        },
+        {
+          "day": 97,
+          "bible_raw": "Ex 32:30-33:18",
+          "sop_raw": "PP 326b-328c",
+          "bible_ref": "Ex 32:30-33:18",
+          "sop_ref": "PP 326b-328c",
+          "issues": []
+        },
+        {
+          "day": 98,
+          "bible_raw": "Ex 33:19-34:35",
+          "sop_raw": "PP 328d-330",
+          "bible_ref": "Ex 33:19-34:35",
+          "sop_ref": "PP 328d-330",
+          "issues": []
+        },
+        {
+          "day": 99,
+          "bible_raw": "",
+          "sop_raw": "PP 331-336",
+          "bible_ref": "",
+          "sop_ref": "PP 331-336",
+          "issues": []
+        },
+        {
+          "day": 100,
+          "bible_raw": "",
+          "sop_raw": "PP 337-342",
+          "bible_ref": "",
+          "sop_ref": "PP 337-342",
+          "issues": []
+        },
+        {
+          "day": 101,
+          "bible_raw": "Ex 35:1-36:7",
+          "sop_raw": "PP 343-347a",
+          "bible_ref": "Ex 35:1-36:7",
+          "sop_ref": "PP 343-347a",
+          "issues": []
+        },
+        {
+          "day": 102,
+          "bible_raw": "Ex 36:8-37:29",
+          "sop_raw": "PP 347b",
+          "bible_ref": "Ex 36:8-37:29",
+          "sop_ref": "PP 347b",
+          "issues": []
+        },
+        {
+          "day": 103,
+          "bible_raw": "Ex 38-39",
+          "sop_raw": "PP 347c-348b",
+          "bible_ref": "Ex 38-39",
+          "sop_ref": "PP 347c-348b",
+          "issues": []
+        },
+        {
+          "day": 104,
+          "bible_raw": "Ex 40",
+          "sop_raw": "PP 348c-350a",
+          "bible_ref": "Ex 40",
+          "sop_ref": "PP 348c-350a",
+          "issues": []
+        },
+        {
+          "day": 105,
+          "bible_raw": "Ex 28:31-30:10",
+          "sop_raw": "PP 350b-352b",
+          "bible_ref": "Ex 28:31-30:10",
+          "sop_ref": "PP 350b-352b",
+          "issues": []
+        },
+        {
+          "day": 106,
+          "bible_raw": "Lev 4",
+          "sop_raw": "PP 352c-355a",
+          "bible_ref": "Lev 4",
+          "sop_ref": "PP 352c-355a",
+          "issues": []
+        },
+        {
+          "day": 107,
+          "bible_raw": "Lev 16",
+          "sop_raw": "PP 355b-358",
+          "bible_ref": "Lev 16",
+          "sop_ref": "PP 355b-358",
+          "issues": []
+        },
+        {
+          "day": 108,
+          "bible_raw": "Lev 1-3; 5-6",
+          "sop_raw": "",
+          "bible_ref": "Lev 1-3; 5-6",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 109,
+          "bible_raw": "Lev 7-9; 12",
+          "sop_raw": "",
+          "bible_ref": "Lev 7-9; 12",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 110,
+          "bible_raw": "Lev 10",
+          "sop_raw": "PP 359-362",
+          "bible_ref": "Lev 10",
+          "sop_ref": "PP 359-362",
+          "issues": []
+        },
+        {
+          "day": 111,
+          "bible_raw": "Lev 13",
+          "sop_raw": "",
+          "bible_ref": "Lev 13",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 112,
+          "bible_raw": "Lev 14",
+          "sop_raw": "",
+          "bible_ref": "Lev 14",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 113,
+          "bible_raw": "Lev 11; 15",
+          "sop_raw": "",
+          "bible_ref": "Lev 11; 15",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 114,
+          "bible_raw": "Lev 17-19",
+          "sop_raw": "",
+          "bible_ref": "Lev 17-19",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 115,
+          "bible_raw": "Lev 20-22",
+          "sop_raw": "",
+          "bible_ref": "Lev 20-22",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 116,
+          "bible_raw": "Lev 24:1-9; 25",
+          "sop_raw": "",
+          "bible_ref": "Lev 24:1-9; 25",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 117,
+          "bible_raw": "Lev 26",
+          "sop_raw": "PP 363-366b",
+          "bible_ref": "Lev 26",
+          "sop_ref": "PP 363-366b",
+          "issues": []
+        },
+        {
+          "day": 118,
+          "bible_raw": "",
+          "sop_raw": "PP 366c-373",
+          "bible_ref": "",
+          "sop_ref": "PP 366c-373",
+          "issues": []
+        },
+        {
+          "day": 119,
+          "bible_raw": "Num 1-2",
+          "sop_raw": "",
+          "bible_ref": "Num 1-2",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 120,
+          "bible_raw": "Num 3-4",
+          "sop_raw": "",
+          "bible_ref": "Num 3-4",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 121,
+          "bible_raw": "Num 5-6",
+          "sop_raw": "",
+          "bible_ref": "Num 5-6",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 122,
+          "bible_raw": "Num 7:1-9:14",
+          "sop_raw": "",
+          "bible_ref": "Num 7:1-9:14",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 123,
+          "bible_raw": "Num 9:15-10:36",
+          "sop_raw": "PP 374-376c",
+          "bible_ref": "Num 9:15-10:36",
+          "sop_ref": "PP 374-376c",
+          "issues": []
+        },
+        {
+          "day": 124,
+          "bible_raw": "Num 11:1-23",
+          "sop_raw": "PP 376d-381c",
+          "bible_ref": "Num 11:1-23",
+          "sop_ref": "PP 376d-381c",
+          "issues": []
+        },
+        {
+          "day": 125,
+          "bible_raw": "Num 11:24-12:16",
+          "sop_raw": "PP 381d-386",
+          "bible_ref": "Num 11:24-12:16",
+          "sop_ref": "PP 381d-386",
+          "issues": []
+        },
+        {
+          "day": 126,
+          "bible_raw": "Num 13:1-14:10",
+          "sop_raw": "PP 387-390c",
+          "bible_ref": "Num 13:1-14:10",
+          "sop_ref": "PP 387-390c",
+          "issues": []
+        },
+        {
+          "day": 127,
+          "bible_raw": "Num 14:11-45",
+          "sop_raw": "PP 390d-394",
+          "bible_ref": "Num 14:11-45",
+          "sop_ref": "PP 390d-394",
+          "issues": []
+        },
+        {
+          "day": 128,
+          "bible_raw": "Num 15:1-31; 16:1-3",
+          "sop_raw": "PP 395-398c",
+          "bible_ref": "Num 15:1-31; 16:1-3",
+          "sop_ref": "PP 395-398c",
+          "issues": []
+        },
+        {
+          "day": 129,
+          "bible_raw": "Num 16:4-35",
+          "sop_raw": "PP 398d-401c",
+          "bible_ref": "Num 16:4-35",
+          "sop_ref": "PP 398d-401c",
+          "issues": []
+        },
+        {
+          "day": 130,
+          "bible_raw": "Num 16:36-17:13",
+          "sop_raw": "PP 401d-405",
+          "bible_ref": "Num 16:36-17:13",
+          "sop_ref": "PP 401d-405",
+          "issues": []
+        },
+        {
+          "day": 131,
+          "bible_raw": "Lev 24:10-23; Num 15:32-41; 20:1",
+          "sop_raw": "PP 406-410",
+          "bible_ref": "Lev 24:10-23; Num 15:32-41; 20:1",
+          "sop_ref": "PP 406-410",
+          "issues": []
+        },
+        {
+          "day": 132,
+          "bible_raw": "Num 18-19",
+          "sop_raw": "",
+          "bible_ref": "Num 18-19",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 133,
+          "bible_raw": "Num 20:2-5",
+          "sop_raw": "PP 411-417a",
+          "bible_ref": "Num 20:2-5",
+          "sop_ref": "PP 411-417a",
+          "issues": []
+        },
+        {
+          "day": 134,
+          "bible_raw": "Num 20:6-13",
+          "sop_raw": "PP 417b-421",
+          "bible_ref": "Num 20:6-13",
+          "sop_ref": "PP 417b-421",
+          "issues": []
+        },
+        {
+          "day": 135,
+          "bible_raw": "Num 20:14-29",
+          "sop_raw": "PP 422-427d",
+          "bible_ref": "Num 20:14-29",
+          "sop_ref": "PP 422-427d",
+          "issues": []
+        },
+        {
+          "day": 136,
+          "bible_raw": "Num 21:1-20",
+          "sop_raw": "PP 427e-432",
+          "bible_ref": "Num 21:1-20",
+          "sop_ref": "PP 427e-432",
+          "issues": []
+        },
+        {
+          "day": 137,
+          "bible_raw": "Num 21:21-23; Deut 1:1-2:31",
+          "sop_raw": "PP 433-435a",
+          "bible_ref": "Num 21:21-23; Deut 1:1-2:31",
+          "sop_ref": "PP 433-435a",
+          "issues": []
+        },
+        {
+          "day": 138,
+          "bible_raw": "Num 21:24-35; Deut 2:32-3:11",
+          "sop_raw": "PP 435b-437",
+          "bible_ref": "Num 21:24-35; Deut 2:32-3:11",
+          "sop_ref": "PP 435b-437",
+          "issues": []
+        },
+        {
+          "day": 139,
+          "bible_raw": "Num 22:1-20",
+          "sop_raw": "PP 438-441b",
+          "bible_ref": "Num 22:1-20",
+          "sop_ref": "PP 438-441b",
+          "issues": []
+        },
+        {
+          "day": 140,
+          "bible_raw": "Num 22:21-23:10",
+          "sop_raw": "PP 441c-447",
+          "bible_ref": "Num 22:21-23:10",
+          "sop_ref": "PP 441c-447",
+          "issues": []
+        },
+        {
+          "day": 141,
+          "bible_raw": "Num 23:11-24:25",
+          "sop_raw": "PP 448-452",
+          "bible_ref": "Num 23:11-24:25",
+          "sop_ref": "PP 448-452",
+          "issues": []
+        },
+        {
+          "day": 142,
+          "bible_raw": "Num 25-26",
+          "sop_raw": "PP 453-456b",
+          "bible_ref": "Num 25-26",
+          "sop_ref": "PP 453-456b",
+          "issues": []
+        },
+        {
+          "day": 143,
+          "bible_raw": "Num 31:1-24",
+          "sop_raw": "PP 456c-461",
+          "bible_ref": "Num 31:1-24",
+          "sop_ref": "PP 456c-461",
+          "issues": []
+        },
+        {
+          "day": 144,
+          "bible_raw": "Num 27:1-11; 30; 36; Lev 27:1-29",
+          "sop_raw": "",
+          "bible_ref": "Num 27:1-11; 30; 36; Lev 27:1-29",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 145,
+          "bible_raw": "Num 31:25-54; 32; Deut 3:12-20; 4:41-49",
+          "sop_raw": "",
+          "bible_ref": "Num 31:25-54; 32; Deut 3:12-20; 4:41-49",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 146,
+          "bible_raw": "Num 33-35",
+          "sop_raw": "",
+          "bible_ref": "Num 33-35",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 147,
+          "bible_raw": "Num 27:12-23; Deut 3:21-4:40",
+          "sop_raw": "PP 462-463",
+          "bible_ref": "Num 27:12-23; Deut 3:21-4:40",
+          "sop_ref": "PP 462-463",
+          "issues": []
+        },
+        {
+          "day": 148,
+          "bible_raw": "Deut 5:1-7:11",
+          "sop_raw": "PP 464-466a",
+          "bible_ref": "Deut 5:1-7:11",
+          "sop_ref": "PP 464-466a",
+          "issues": []
+        },
+        {
+          "day": 149,
+          "bible_raw": "Deut 28",
+          "sop_raw": "PP 466b-468",
+          "bible_ref": "Deut 28",
+          "sop_ref": "PP 466b-468",
+          "issues": []
+        },
+        {
+          "day": 150,
+          "bible_raw": "Deut 7:12-10:22",
+          "sop_raw": "",
+          "bible_ref": "Deut 7:12-10:22",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 151,
+          "bible_raw": "Deut 11-13",
+          "sop_raw": "",
+          "bible_ref": "Deut 11-13",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 152,
+          "bible_raw": "Deut 14-17",
+          "sop_raw": "",
+          "bible_ref": "Deut 14-17",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 153,
+          "bible_raw": "Deut 18-21",
+          "sop_raw": "",
+          "bible_ref": "Deut 18-21",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 154,
+          "bible_raw": "Deut 22-26",
+          "sop_raw": "",
+          "bible_ref": "Deut 22-26",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 155,
+          "bible_raw": "Deut 27; 29-30",
+          "sop_raw": "",
+          "bible_ref": "Deut 27; 29-30",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 156,
+          "bible_raw": "Deut 31:1-32:47",
+          "sop_raw": "PP 469-470c",
+          "bible_ref": "Deut 31:1-32:47",
+          "sop_ref": "PP 469-470c",
+          "issues": []
+        },
+        {
+          "day": 157,
+          "bible_raw": "Deut 32:48-33:29",
+          "sop_raw": "PP 470d-471c",
+          "bible_ref": "Deut 32:48-33:29",
+          "sop_ref": "PP 470d-471c",
+          "issues": []
+        },
+        {
+          "day": 158,
+          "bible_raw": "Deut 34",
+          "sop_raw": "PP 471d-478b",
+          "bible_ref": "Deut 34",
+          "sop_ref": "PP 471d-478b",
+          "issues": []
+        },
+        {
+          "day": 159,
+          "bible_raw": "Ps 90",
+          "sop_raw": "PP 478c-480",
+          "bible_ref": "Ps 90",
+          "sop_ref": "PP 478c-480",
+          "issues": []
+        },
+        {
+          "day": 160,
+          "bible_raw": "Josh 1:1-3:5",
+          "sop_raw": "PP 481-484a",
+          "bible_ref": "Josh 1:1-3:5",
+          "sop_ref": "PP 481-484a",
+          "issues": []
+        },
+        {
+          "day": 161,
+          "bible_raw": "Josh 3:6-5:12",
+          "sop_raw": "PP 484b-486",
+          "bible_ref": "Josh 3:6-5:12",
+          "sop_ref": "PP 484b-486",
+          "issues": []
+        },
+        {
+          "day": 162,
+          "bible_raw": "Josh 5:13-6:20",
+          "sop_raw": "PP 487-491c",
+          "bible_ref": "Josh 5:13-6:20",
+          "sop_ref": "PP 487-491c",
+          "issues": []
+        },
+        {
+          "day": 163,
+          "bible_raw": "Josh 6:21-7:6",
+          "sop_raw": "PP 491d-494a",
+          "bible_ref": "Josh 6:21-7:6",
+          "sop_ref": "PP 491d-494a",
+          "issues": []
+        },
+        {
+          "day": 164,
+          "bible_raw": "Josh 7:7-26",
+          "sop_raw": "PP 494b-498",
+          "bible_ref": "Josh 7:7-26",
+          "sop_ref": "PP 494b-498",
+          "issues": []
+        },
+        {
+          "day": 165,
+          "bible_raw": "Josh 8",
+          "sop_raw": "PP 499-504",
+          "bible_ref": "Josh 8",
+          "sop_ref": "PP 499-504",
+          "issues": []
+        },
+        {
+          "day": 166,
+          "bible_raw": "Josh 9",
+          "sop_raw": "PP 505-507c",
+          "bible_ref": "Josh 9",
+          "sop_ref": "PP 505-507c",
+          "issues": []
+        },
+        {
+          "day": 167,
+          "bible_raw": "Josh 10:1-39",
+          "sop_raw": "PP 507d-509",
+          "bible_ref": "Josh 10:1-39",
+          "sop_ref": "PP 507d-509",
+          "issues": []
+        },
+        {
+          "day": 168,
+          "bible_raw": "Josh 10:40-12:24",
+          "sop_raw": "PP 510-511b",
+          "bible_ref": "Josh 10:40-12:24",
+          "sop_ref": "PP 510-511b",
+          "issues": []
+        },
+        {
+          "day": 169,
+          "bible_raw": "Josh 13-14",
+          "sop_raw": "PP 511c-513c",
+          "bible_ref": "Josh 13-14",
+          "sop_ref": "PP 511c-513c",
+          "issues": []
+        },
+        {
+          "day": 170,
+          "bible_raw": "Josh 15-17",
+          "sop_raw": "PP 513d-514c",
+          "bible_ref": "Josh 15-17",
+          "sop_ref": "PP 513d-514c",
+          "issues": []
+        },
+        {
+          "day": 171,
+          "bible_raw": "Josh 18-19",
+          "sop_raw": "PP 514d-515b",
+          "bible_ref": "Josh 18-19",
+          "sop_ref": "PP 514d-515b",
+          "issues": []
+        },
+        {
+          "day": 172,
+          "bible_raw": "Josh 20-21",
+          "sop_raw": "PP 515c-517d",
+          "bible_ref": "Josh 20-21",
+          "sop_ref": "PP 515c-517d",
+          "issues": []
+        },
+        {
+          "day": 173,
+          "bible_raw": "Josh 22",
+          "sop_raw": "PP 517e-520",
+          "bible_ref": "Josh 22",
+          "sop_ref": "PP 517e-520",
+          "issues": []
+        },
+        {
+          "day": 174,
+          "bible_raw": "Josh 23-24",
+          "sop_raw": "PP 521-524",
+          "bible_ref": "Josh 23-24",
+          "sop_ref": "PP 521-524",
+          "issues": []
+        },
+        {
+          "day": 175,
+          "bible_raw": "Lev 27:30-34",
+          "sop_raw": "PP 525-529",
+          "bible_ref": "Lev 27:30-34",
+          "sop_ref": "PP 525-529",
+          "issues": []
+        },
+        {
+          "day": 176,
+          "bible_raw": "",
+          "sop_raw": "PP 530-536",
+          "bible_ref": "",
+          "sop_ref": "PP 530-536",
+          "issues": []
+        },
+        {
+          "day": 177,
+          "bible_raw": "Lev 23:1-22; Num 28",
+          "sop_raw": "PP 537-540a",
+          "bible_ref": "Lev 23:1-22; Num 28",
+          "sop_ref": "PP 537-540a",
+          "issues": []
+        },
+        {
+          "day": 178,
+          "bible_raw": "Lev 23:23-44; Num 29",
+          "sop_raw": "PP 540b-542",
+          "bible_ref": "Lev 23:23-44; Num 29",
+          "sop_ref": "PP 540b-542",
+          "issues": []
+        },
+        {
+          "day": 179,
+          "bible_raw": "Jud 1-2",
+          "sop_raw": "PP 543-545b",
+          "bible_ref": "Jud 1-2",
+          "sop_ref": "PP 543-545b",
+          "issues": []
+        },
+        {
+          "day": 180,
+          "bible_raw": "Jud 3:1-6:1",
+          "sop_raw": "PP 545c",
+          "bible_ref": "Jud 3:1-6:1",
+          "sop_ref": "PP 545c",
+          "issues": []
+        },
+        {
+          "day": 181,
+          "bible_raw": "Jud 6:2-40",
+          "sop_raw": "PP 545d-548c",
+          "bible_ref": "Jud 6:2-40",
+          "sop_ref": "PP 545d-548c",
+          "issues": []
+        },
+        {
+          "day": 182,
+          "bible_raw": "Jud 7",
+          "sop_raw": "PP 548d-554b",
+          "bible_ref": "Jud 7",
+          "sop_ref": "PP 548d-554b",
+          "issues": []
+        },
+        {
+          "day": 183,
+          "bible_raw": "Jud 8:1-9:6",
+          "sop_raw": "PP 554c-557a",
+          "bible_ref": "Jud 8:1-9:6",
+          "sop_ref": "PP 554c-557a",
+          "issues": []
+        },
+        {
+          "day": 184,
+          "bible_raw": "Jud 9:7-10:18",
+          "sop_raw": "PP 557b-558c",
+          "bible_ref": "Jud 9:7-10:18",
+          "sop_ref": "PP 557b-558c",
+          "issues": []
+        },
+        {
+          "day": 185,
+          "bible_raw": "Jud 11:1-13:1",
+          "sop_raw": "PP 558d-559",
+          "bible_ref": "Jud 11:1-13:1",
+          "sop_ref": "PP 558d-559",
+          "issues": []
+        },
+        {
+          "day": 186,
+          "bible_raw": "Jud 13:2-23",
+          "sop_raw": "PP 560-562b",
+          "bible_ref": "Jud 13:2-23",
+          "sop_ref": "PP 560-562b",
+          "issues": []
+        },
+        {
+          "day": 187,
+          "bible_raw": "Jud 13:24-15:20",
+          "sop_raw": "PP 562c-564c",
+          "bible_ref": "Jud 13:24-15:20",
+          "sop_ref": "PP 562c-564c",
+          "issues": []
+        },
+        {
+          "day": 188,
+          "bible_raw": "Jud 16",
+          "sop_raw": "PP 564d-568",
+          "bible_ref": "Jud 16",
+          "sop_ref": "PP 564d-568",
+          "issues": []
+        },
+        {
+          "day": 189,
+          "bible_raw": "Jud 17-18",
+          "sop_raw": "",
+          "bible_ref": "Jud 17-18",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 190,
+          "bible_raw": "Jud 19-21",
+          "sop_raw": "",
+          "bible_ref": "Jud 19-21",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 191,
+          "bible_raw": "Ruth 1-4",
+          "sop_raw": "",
+          "bible_ref": "Ruth 1-4",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 192,
+          "bible_raw": "1 Sam 1:1-23",
+          "sop_raw": "PP 569-571a",
+          "bible_ref": "1 Sam 1:1-23",
+          "sop_ref": "PP 569-571a",
+          "issues": []
+        },
+        {
+          "day": 193,
+          "bible_raw": "1 Sam 1:24-2:11",
+          "sop_raw": "PP 571b-574",
+          "bible_ref": "1 Sam 1:24-2:11",
+          "sop_ref": "PP 571b-574",
+          "issues": []
+        },
+        {
+          "day": 194,
+          "bible_raw": "1 Sam 2:12-26",
+          "sop_raw": "PP 575-577b",
+          "bible_ref": "1 Sam 2:12-26",
+          "sop_ref": "PP 575-577b",
+          "issues": []
+        },
+        {
+          "day": 195,
+          "bible_raw": "1 Sam 2:27-36",
+          "sop_raw": "PP 577c-580",
+          "bible_ref": "1 Sam 2:27-36",
+          "sop_ref": "PP 577c-580",
+          "issues": []
+        },
+        {
+          "day": 196,
+          "bible_raw": "1 Sam 3-4",
+          "sop_raw": "PP 581-585d",
+          "bible_ref": "1 Sam 3-4",
+          "sop_ref": "PP 581-585d",
+          "issues": []
+        },
+        {
+          "day": 197,
+          "bible_raw": "1 Sam 5:1-6:18",
+          "sop_raw": "PP 585e-589a",
+          "bible_ref": "1 Sam 5:1-6:18",
+          "sop_ref": "PP 585e-589a",
+          "issues": []
+        },
+        {
+          "day": 198,
+          "bible_raw": "1 Sam 6:19-7:17",
+          "sop_raw": "PP 589b-591",
+          "bible_ref": "1 Sam 6:19-7:17",
+          "sop_ref": "PP 589b-591",
+          "issues": []
+        },
+        {
+          "day": 199,
+          "bible_raw": "",
+          "sop_raw": "PP 592-596b",
+          "bible_ref": "",
+          "sop_ref": "PP 592-596b",
+          "issues": []
+        },
+        {
+          "day": 200,
+          "bible_raw": "",
+          "sop_raw": "PP 596c-602",
+          "bible_ref": "",
+          "sop_ref": "PP 596c-602",
+          "issues": []
+        },
+        {
+          "day": 201,
+          "bible_raw": "1 Sam 8",
+          "sop_raw": "PP 603-608a",
+          "bible_ref": "1 Sam 8",
+          "sop_ref": "PP 603-608a",
+          "issues": []
+        },
+        {
+          "day": 202,
+          "bible_raw": "1 Sam 9:1-10:16",
+          "sop_raw": "PP 608b-611a",
+          "bible_ref": "1 Sam 9:1-10:16",
+          "sop_ref": "PP 608b-611a",
+          "issues": []
+        },
+        {
+          "day": 203,
+          "bible_raw": "1 Sam 10:17-11:15",
+          "sop_raw": "PP 611b-613b",
+          "bible_ref": "1 Sam 10:17-11:15",
+          "sop_ref": "PP 611b-613b",
+          "issues": []
+        },
+        {
+          "day": 204,
+          "bible_raw": "1 Sam 12",
+          "sop_raw": "PP 613c-615",
+          "bible_ref": "1 Sam 12",
+          "sop_ref": "PP 613c-615",
+          "issues": []
+        },
+        {
+          "day": 205,
+          "bible_raw": "1 Sam 13",
+          "sop_raw": "PP 616-622",
+          "bible_ref": "1 Sam 13",
+          "sop_ref": "PP 616-622",
+          "issues": []
+        },
+        {
+          "day": 206,
+          "bible_raw": "1 Sam 14",
+          "sop_raw": "PP 623-626",
+          "bible_ref": "1 Sam 14",
+          "sop_ref": "PP 623-626",
+          "issues": []
+        },
+        {
+          "day": 207,
+          "bible_raw": "1 Sam 15:1-23",
+          "sop_raw": "PP 627-631c",
+          "bible_ref": "1 Sam 15:1-23",
+          "sop_ref": "PP 627-631c",
+          "issues": []
+        },
+        {
+          "day": 208,
+          "bible_raw": "1 Sam 15:24-35",
+          "sop_raw": "PP 631d-636",
+          "bible_ref": "1 Sam 15:24-35",
+          "sop_ref": "PP 631d-636",
+          "issues": []
+        },
+        {
+          "day": 209,
+          "bible_raw": "1 Sam 16:1-13",
+          "sop_raw": "PP 637-642",
+          "bible_ref": "1 Sam 16:1-13",
+          "sop_ref": "PP 637-642",
+          "issues": []
+        },
+        {
+          "day": 210,
+          "bible_raw": "1 Sam 16:14-17:27",
+          "sop_raw": "PP 643-645c",
+          "bible_ref": "1 Sam 16:14-17:27",
+          "sop_ref": "PP 643-645c",
+          "issues": []
+        },
+        {
+          "day": 211,
+          "bible_raw": "1 Sam 17:28-58; Ps 8; 19; 23",
+          "sop_raw": "PP 645d-648",
+          "bible_ref": "1 Sam 17:28-58; Ps 8; 19; 23",
+          "sop_ref": "PP 645d-648",
+          "issues": []
+        },
+        {
+          "day": 212,
+          "bible_raw": "1 Sam 18:1-19:1",
+          "sop_raw": "PP 649-652b",
+          "bible_ref": "1 Sam 18:1-19:1",
+          "sop_ref": "PP 649-652b",
+          "issues": []
+        },
+        {
+          "day": 213,
+          "bible_raw": "1 Sam 19:2-24",
+          "sop_raw": "PP 652c-654b",
+          "bible_ref": "1 Sam 19:2-24",
+          "sop_ref": "PP 652c-654b",
+          "issues": []
+        },
+        {
+          "day": 214,
+          "bible_raw": "1 Sam 20",
+          "sop_raw": "PP 654c-655c",
+          "bible_ref": "1 Sam 20",
+          "sop_ref": "PP 654c-655c",
+          "issues": []
+        },
+        {
+          "day": 215,
+          "bible_raw": "1 Sam 21:1-22:19; Ps 133",
+          "sop_raw": "PP 655d-659",
+          "bible_ref": "1 Sam 21:1-22:19; Ps 133",
+          "sop_ref": "PP 655d-659",
+          "issues": []
+        },
+        {
+          "day": 216,
+          "bible_raw": "Ps 42; 52; 54; 57; 59; 107; 142; 1 Sam 22:20-23:15",
+          "sop_raw": "PP 660a, b",
+          "bible_ref": "Ps 42; 52; 54; 57; 59; 107; 142; 1 Sam 22:20-23:15",
+          "sop_ref": "PP 660a, b",
+          "issues": []
+        },
+        {
+          "day": 217,
+          "bible_raw": "1 Sam 23:16-25:1; Ps 11; 121",
+          "sop_raw": "PP 660c-664b",
+          "bible_ref": "1 Sam 23:16-25:1; Ps 11; 121",
+          "sop_ref": "PP 660c-664b",
+          "issues": []
+        },
+        {
+          "day": 218,
+          "bible_raw": "1 Sam 25:2-17",
+          "sop_raw": "PP 664c-666a",
+          "bible_ref": "1 Sam 25:2-17",
+          "sop_ref": "PP 664c-666a",
+          "issues": []
+        },
+        {
+          "day": 219,
+          "bible_raw": "1 Sam 25:18-35; Ps 120; 141",
+          "sop_raw": "PP 666b-667d",
+          "bible_ref": "1 Sam 25:18-35; Ps 120; 141",
+          "sop_ref": "PP 666b-667d",
+          "issues": []
+        },
+        {
+          "day": 220,
+          "bible_raw": "1 Sam 25:36-27:4",
+          "sop_raw": "PP 667e-673b",
+          "bible_ref": "1 Sam 25:36-27:4",
+          "sop_ref": "PP 667e-673b",
+          "issues": []
+        },
+        {
+          "day": 221,
+          "bible_raw": "1 Sam 27:5-28:2; Ps 7; 13; 27; 31; 56; 63",
+          "sop_raw": "PP 673c-674",
+          "bible_ref": "1 Sam 27:5-28:2; Ps 7; 13; 27; 31; 56; 63",
+          "sop_ref": "PP 673c-674",
+          "issues": []
+        },
+        {
+          "day": 222,
+          "bible_raw": "1 Chr 12:1-22; 1 Sam 28:3-14",
+          "sop_raw": "PP 675-679",
+          "bible_ref": "1 Chr 12:1-22; 1 Sam 28:3-14",
+          "sop_ref": "PP 675-679",
+          "issues": []
+        },
+        {
+          "day": 223,
+          "bible_raw": "1 Sam 28:15-25; 31; 1 Chr 10",
+          "sop_raw": "PP 680-682",
+          "bible_ref": "1 Sam 28:15-25; 31; 1 Chr 10",
+          "sop_ref": "PP 680-682",
+          "issues": []
+        },
+        {
+          "day": 224,
+          "bible_raw": "",
+          "sop_raw": "PP 683-689",
+          "bible_ref": "",
+          "sop_ref": "PP 683-689",
+          "issues": []
+        },
+        {
+          "day": 225,
+          "bible_raw": "1 Sam 29:1-30:8",
+          "sop_raw": "PP 690-693c",
+          "bible_ref": "1 Sam 29:1-30:8",
+          "sop_ref": "PP 690-693c",
+          "issues": []
+        },
+        {
+          "day": 226,
+          "bible_raw": "1 Sam 30:9-31; 2 Sam 1",
+          "sop_raw": "PP 693d-696",
+          "bible_ref": "1 Sam 30:9-31; 2 Sam 1",
+          "sop_ref": "PP 693d-696",
+          "issues": []
+        },
+        {
+          "day": 227,
+          "bible_raw": "1 Chr 1-2",
+          "sop_raw": "",
+          "bible_ref": "1 Chr 1-2",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 228,
+          "bible_raw": "1 Chr 3-5",
+          "sop_raw": "",
+          "bible_ref": "1 Chr 3-5",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 229,
+          "bible_raw": "1 Chr 6:1-7:19",
+          "sop_raw": "",
+          "bible_ref": "1 Chr 6:1-7:19",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 230,
+          "bible_raw": "1 Chr 7:20-8:40; 9",
+          "sop_raw": "",
+          "bible_ref": "1 Chr 7:20-8:40; 9",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 231,
+          "bible_raw": "2 Sam 2:1-3:27",
+          "sop_raw": "PP 697-699c",
+          "bible_ref": "2 Sam 2:1-3:27",
+          "sop_ref": "PP 697-699c",
+          "issues": []
+        },
+        {
+          "day": 232,
+          "bible_raw": "2 Sam 3:28-5:3; 1 Chr 11:1-3; 12:23-40",
+          "sop_raw": "PP 699d-702",
+          "bible_ref": "2 Sam 3:28-5:3; 1 Chr 11:1-3; 12:23-40",
+          "sop_ref": "PP 699d-702",
+          "issues": []
+        },
+        {
+          "day": 233,
+          "bible_raw": "2 Sam 5:4-6:11; 1 Chr 11:4-9; 13-14; Ps 30",
+          "sop_raw": "PP 703-706b",
+          "bible_ref": "2 Sam 5:4-6:11; 1 Chr 11:4-9; 13-14; Ps 30",
+          "sop_ref": "PP 703-706b",
+          "issues": []
+        },
+        {
+          "day": 234,
+          "bible_raw": "2 Sam 6:12-19; 1 Chr 15:1-28; 16; Ps 24",
+          "sop_raw": "PP 706c-708d",
+          "bible_ref": "2 Sam 6:12-19; 1 Chr 15:1-28; 16; Ps 24",
+          "sop_ref": "PP 706c-708d",
+          "issues": []
+        },
+        {
+          "day": 235,
+          "bible_raw": "2 Sam 6:20-7:29; 1 Chr 15:29; 17",
+          "sop_raw": "PP 708e-713a",
+          "bible_ref": "2 Sam 6:20-7:29; 1 Chr 15:29; 17",
+          "sop_ref": "PP 708e-713a",
+          "issues": []
+        },
+        {
+          "day": 236,
+          "bible_raw": "2 Sam 8-9; 1 Chr 18; Ps 60",
+          "sop_raw": "PP 713b, c",
+          "bible_ref": "2 Sam 8-9; 1 Chr 18; Ps 60",
+          "sop_ref": "PP 713b, c",
+          "issues": []
+        },
+        {
+          "day": 237,
+          "bible_raw": "2 Sam 10; 1 Chr 19",
+          "sop_raw": "PP 713d-715c",
+          "bible_ref": "2 Sam 10; 1 Chr 19",
+          "sop_ref": "PP 713d-715c",
+          "issues": []
+        },
+        {
+          "day": 238,
+          "bible_raw": "Ps 18; 20; 21; 33; 44",
+          "sop_raw": "PP 715d-716",
+          "bible_ref": "Ps 18; 20; 21; 33; 44",
+          "sop_ref": "PP 715d-716",
+          "issues": []
+        },
+        {
+          "day": 239,
+          "bible_raw": "Ps 9-10; 101; 2 Sam 11:1-25",
+          "sop_raw": "PP 717-720b",
+          "bible_ref": "Ps 9-10; 101; 2 Sam 11:1-25",
+          "sop_ref": "PP 717-720b",
+          "issues": []
+        },
+        {
+          "day": 240,
+          "bible_raw": "2 Sam 11:26-12:25",
+          "sop_raw": "PP 720c-723d",
+          "bible_ref": "2 Sam 11:26-12:25",
+          "sop_ref": "PP 720c-723d",
+          "issues": []
+        },
+        {
+          "day": 241,
+          "bible_raw": "Ps 32; 51",
+          "sop_raw": "PP 723e-726",
+          "bible_ref": "Ps 32; 51",
+          "sop_ref": "PP 723e-726",
+          "issues": []
+        },
+        {
+          "day": 242,
+          "bible_raw": "2 Sam 13:1-15:1",
+          "sop_raw": "PP 727-729d",
+          "bible_ref": "2 Sam 13:1-15:1",
+          "sop_ref": "PP 727-729d",
+          "issues": []
+        },
+        {
+          "day": 243,
+          "bible_raw": "2 Sam 15:2-37",
+          "sop_raw": "PP 729e-735",
+          "bible_ref": "2 Sam 15:2-37",
+          "sop_ref": "PP 729e-735",
+          "issues": []
+        },
+        {
+          "day": 244,
+          "bible_raw": "2 Sam 16",
+          "sop_raw": "PP 736-739b",
+          "bible_ref": "2 Sam 16",
+          "sop_ref": "PP 736-739b",
+          "issues": []
+        },
+        {
+          "day": 245,
+          "bible_raw": "2 Sam 17; Ps 3",
+          "sop_raw": "PP 739c-742d",
+          "bible_ref": "2 Sam 17; Ps 3",
+          "sop_ref": "PP 739c-742d",
+          "issues": []
+        },
+        {
+          "day": 246,
+          "bible_raw": "2 Sam 18:1-19:8",
+          "sop_raw": "PP 742e-745",
+          "bible_ref": "2 Sam 18:1-19:8",
+          "sop_ref": "PP 742e-745",
+          "issues": []
+        },
+        {
+          "day": 247,
+          "bible_raw": "Ps 4-5; 35; 61; 84",
+          "sop_raw": "",
+          "bible_ref": "Ps 4-5; 35; 61; 84",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 248,
+          "bible_raw": "2 Sam 23:8-39; 1 Chr 11:10-47",
+          "sop_raw": "",
+          "bible_ref": "2 Sam 23:8-39; 1 Chr 11:10-47",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 249,
+          "bible_raw": "2 Sam 19:9-20:26; 1 Chr 20",
+          "sop_raw": "PP 746a",
+          "bible_ref": "2 Sam 19:9-20:26; 1 Chr 20",
+          "sop_ref": "PP 746a",
+          "issues": []
+        },
+        {
+          "day": 250,
+          "bible_raw": "2 Sam 12:26-31; 21-22",
+          "sop_raw": "",
+          "bible_ref": "2 Sam 12:26-31; 21-22",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 251,
+          "bible_raw": "2 Sam 24; 1 Chr 21",
+          "sop_raw": "PP 746b-749a",
+          "bible_ref": "2 Sam 24; 1 Chr 21",
+          "sop_ref": "PP 746b-749a",
+          "issues": []
+        },
+        {
+          "day": 252,
+          "bible_raw": "1 Ki 1",
+          "sop_raw": "PP 749b-750a",
+          "bible_ref": "1 Ki 1",
+          "sop_ref": "PP 749b-750a",
+          "issues": []
+        },
+        {
+          "day": 253,
+          "bible_raw": "1 Chr 23-25",
+          "sop_raw": "",
+          "bible_ref": "1 Chr 23-25",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 254,
+          "bible_raw": "1 Chr 26-27",
+          "sop_raw": "",
+          "bible_ref": "1 Chr 26-27",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 255,
+          "bible_raw": "1 Chr 22; 28:1-29:9",
+          "sop_raw": "PP 750b-752a",
+          "bible_ref": "1 Chr 22; 28:1-29:9",
+          "sop_ref": "PP 750b-752a",
+          "issues": []
+        },
+        {
+          "day": 256,
+          "bible_raw": "1 Ki 2; 1 Chr 29:10-30",
+          "sop_raw": "PP 752b-753",
+          "bible_ref": "1 Ki 2; 1 Chr 29:10-30",
+          "sop_ref": "PP 752b-753",
+          "issues": []
+        },
+        {
+          "day": 257,
+          "bible_raw": "2 Sam 23:1-7; Ps 72; 89; 103",
+          "sop_raw": "PP 754-755",
+          "bible_ref": "2 Sam 23:1-7; Ps 72; 89; 103",
+          "sop_ref": "PP 754-755",
+          "issues": []
+        },
+        {
+          "day": 258,
+          "bible_raw": "Ps 6; 12; 14-17; 22; 25-26; 28",
+          "sop_raw": "",
+          "bible_ref": "Ps 6; 12; 14-17; 22; 25-26; 28",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 259,
+          "bible_raw": "Ps 29; 34; 36-40",
+          "sop_raw": "",
+          "bible_ref": "Ps 29; 34; 36-40",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 260,
+          "bible_raw": "Ps 41; 43; 50; 53; 55; 58; 62; 64",
+          "sop_raw": "",
+          "bible_ref": "Ps 41; 43; 50; 53; 55; 58; 62; 64",
+          "sop_ref": "",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "Section 2",
+      "books": [
+        {
+          "code": "PK",
+          "name": "Prophets and Kings"
+        }
+      ],
+      "days": [
+        {
+          "day": 1,
+          "bible_raw": "Ps 65-66; 68-71; 77; 86",
+          "sop_raw": "",
+          "bible_ref": "Ps 65-66; 68-71; 77; 86",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 2,
+          "bible_raw": "Ps 108-110; 122; 124",
+          "sop_raw": "",
+          "bible_ref": "Ps 108-110; 122; 124",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 3,
+          "bible_raw": "Ps 119",
+          "sop_raw": "",
+          "bible_ref": "Ps 119",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 4,
+          "bible_raw": "Ps 131; 138-140; 143-150",
+          "sop_raw": "",
+          "bible_ref": "Ps 131; 138-140; 143-150",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 5,
+          "bible_raw": "Ps 1-2; 45-49; 67; 73-74",
+          "sop_raw": "",
+          "bible_ref": "Ps 1-2; 45-49; 67; 73-74",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 6,
+          "bible_raw": "Ps 78-79; 81-82; 85; 87",
+          "sop_raw": "",
+          "bible_ref": "Ps 78-79; 81-82; 85; 87",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 7,
+          "bible_raw": "Ps 88; 91-98; 100",
+          "sop_raw": "",
+          "bible_ref": "Ps 88; 91-98; 100",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 8,
+          "bible_raw": "Ps 102; 106; 111-115",
+          "sop_raw": "",
+          "bible_ref": "Ps 102; 106; 111-115",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 9,
+          "bible_raw": "Ps 116-118; 123; 125; 128-130; 132; 134-136",
+          "sop_raw": "",
+          "bible_ref": "Ps 116-118; 123; 125; 128-130; 132; 134-136",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 10,
+          "bible_raw": "",
+          "sop_raw": "PK 15-22",
+          "bible_ref": "",
+          "sop_ref": "PK 15-22",
+          "issues": []
+        },
+        {
+          "day": 11,
+          "bible_raw": "Ps 72",
+          "sop_raw": "PK 25-27a",
+          "bible_ref": "Ps 72",
+          "sop_ref": "PK 25-27a",
+          "issues": []
+        },
+        {
+          "day": 12,
+          "bible_raw": "1 Ki 3:1-15; 2 Chr 1:1-12",
+          "sop_raw": "PK 27b-31d",
+          "bible_ref": "1 Ki 3:1-15; 2 Chr 1:1-12",
+          "sop_ref": "PK 27b-31d",
+          "issues": []
+        },
+        {
+          "day": 13,
+          "bible_raw": "1 Ki 3:16-4:34; 2 Chr 1:13-17",
+          "sop_raw": "PK 31e-34",
+          "bible_ref": "1 Ki 3:16-4:34; 2 Chr 1:13-17",
+          "sop_ref": "PK 31e-34",
+          "issues": []
+        },
+        {
+          "day": 14,
+          "bible_raw": "1 Ki 5; 2 Chr 2; Ps 127",
+          "sop_raw": "PK 35a, b",
+          "bible_ref": "1 Ki 5; 2 Chr 2; Ps 127",
+          "sop_ref": "PK 35a, b",
+          "issues": []
+        },
+        {
+          "day": 15,
+          "bible_raw": "1 Ki 6; 2 Chr 3-4",
+          "sop_raw": "PK 35c-36",
+          "bible_ref": "1 Ki 6; 2 Chr 3-4",
+          "sop_ref": "PK 35c-36",
+          "issues": []
+        },
+        {
+          "day": 16,
+          "bible_raw": "1 Ki 7; 2 Chr 5:1",
+          "sop_raw": "PK 37-38a",
+          "bible_ref": "1 Ki 7; 2 Chr 5:1",
+          "sop_ref": "PK 37-38a",
+          "issues": []
+        },
+        {
+          "day": 17,
+          "bible_raw": "1 Ki 8:1-11; 2 Chr 5:2-14",
+          "sop_raw": "PK 38b-39a",
+          "bible_ref": "1 Ki 8:1-11; 2 Chr 5:2-14",
+          "sop_ref": "PK 38b-39a",
+          "issues": []
+        },
+        {
+          "day": 18,
+          "bible_raw": "1 Ki 8:12-34; 2 Chr 6:1-25; Ps 99",
+          "sop_raw": "PK 39b-40",
+          "bible_ref": "1 Ki 8:12-34; 2 Chr 6:1-25; Ps 99",
+          "sop_ref": "PK 39b-40",
+          "issues": []
+        },
+        {
+          "day": 19,
+          "bible_raw": "1 Ki 8:35-61; 2 Chr 6:26-7:3",
+          "sop_raw": "PK 41-45a",
+          "bible_ref": "1 Ki 8:35-61; 2 Chr 6:26-7:3",
+          "sop_ref": "PK 41-45a",
+          "issues": []
+        },
+        {
+          "day": 20,
+          "bible_raw": "1 Ki 8:62-9:9; 2 Chr 7:4-22",
+          "sop_raw": "PK 45b-50",
+          "bible_ref": "1 Ki 8:62-9:9; 2 Chr 7:4-22",
+          "sop_ref": "PK 45b-50",
+          "issues": []
+        },
+        {
+          "day": 21,
+          "bible_raw": "1 Ki 9:10-28; 11:1-4; 2 Chr 8",
+          "sop_raw": "PK 51-56b",
+          "bible_ref": "1 Ki 9:10-28; 11:1-4; 2 Chr 8",
+          "sop_ref": "PK 51-56b",
+          "issues": []
+        },
+        {
+          "day": 22,
+          "bible_raw": "1 Ki 11:5-8",
+          "sop_raw": "PK 56c-60",
+          "bible_ref": "1 Ki 11:5-8",
+          "sop_ref": "PK 56c-60",
+          "issues": []
+        },
+        {
+          "day": 23,
+          "bible_raw": "",
+          "sop_raw": "PK 61-65b",
+          "bible_ref": "",
+          "sop_ref": "PK 61-65b",
+          "issues": []
+        },
+        {
+          "day": 24,
+          "bible_raw": "1 Ki 10:1-13; 2 Chr 9:1-12",
+          "sop_raw": "PK 65c-68a",
+          "bible_ref": "1 Ki 10:1-13; 2 Chr 9:1-12",
+          "sop_ref": "PK 65c-68a",
+          "issues": []
+        },
+        {
+          "day": 25,
+          "bible_raw": "1 Ki 10:14-24; 2 Chr 9:13-23",
+          "sop_raw": "PK 68b-71b",
+          "bible_ref": "1 Ki 10:14-24; 2 Chr 9:13-23",
+          "sop_ref": "PK 68b-71b",
+          "issues": []
+        },
+        {
+          "day": 26,
+          "bible_raw": "1 Ki 10:25-29; 2 Chr 9:23-28",
+          "sop_raw": "PK 71c-74",
+          "bible_ref": "1 Ki 10:25-29; 2 Chr 9:23-28",
+          "sop_ref": "PK 71c-74",
+          "issues": []
+        },
+        {
+          "day": 27,
+          "bible_raw": "1 Ki 11:9-10; Eccl 1-2",
+          "sop_raw": "PK 75-76",
+          "bible_ref": "1 Ki 11:9-10; Eccl 1-2",
+          "sop_ref": "PK 75-76",
+          "issues": []
+        },
+        {
+          "day": 28,
+          "bible_raw": "1 Ki 11:11-28",
+          "sop_raw": "PK 77-78a",
+          "bible_ref": "1 Ki 11:11-28",
+          "sop_ref": "PK 77-78a",
+          "issues": []
+        },
+        {
+          "day": 29,
+          "bible_raw": "Eccl 3-5",
+          "sop_raw": "",
+          "bible_ref": "Eccl 3-5",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 30,
+          "bible_raw": "Eccl 6-7",
+          "sop_raw": "",
+          "bible_ref": "Eccl 6-7",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 31,
+          "bible_raw": "Eccl 8-10",
+          "sop_raw": "PK 78b-79a",
+          "bible_ref": "Eccl 8-10",
+          "sop_ref": "PK 78b-79a",
+          "issues": []
+        },
+        {
+          "day": 32,
+          "bible_raw": "Eccl 11-12",
+          "sop_raw": "PK 79b-86",
+          "bible_ref": "Eccl 11-12",
+          "sop_ref": "PK 79b-86",
+          "issues": []
+        },
+        {
+          "day": 33,
+          "bible_raw": "Prov 1-4",
+          "sop_raw": "",
+          "bible_ref": "Prov 1-4",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 34,
+          "bible_raw": "Prov 5-8",
+          "sop_raw": "",
+          "bible_ref": "Prov 5-8",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 35,
+          "bible_raw": "Prov 9-12",
+          "sop_raw": "",
+          "bible_ref": "Prov 9-12",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 36,
+          "bible_raw": "Prov 13-16",
+          "sop_raw": "",
+          "bible_ref": "Prov 13-16",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 37,
+          "bible_raw": "Prov 17-20",
+          "sop_raw": "",
+          "bible_ref": "Prov 17-20",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 38,
+          "bible_raw": "Prov 21-24",
+          "sop_raw": "",
+          "bible_ref": "Prov 21-24",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 39,
+          "bible_raw": "Prov 25-28",
+          "sop_raw": "",
+          "bible_ref": "Prov 25-28",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 40,
+          "bible_raw": "Prov 29-31",
+          "sop_raw": "",
+          "bible_ref": "Prov 29-31",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 41,
+          "bible_raw": "Solomon 1-4",
+          "sop_raw": "",
+          "bible_ref": "Solomon 1-4",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 42,
+          "bible_raw": "Solomon 5-8",
+          "sop_raw": "",
+          "bible_ref": "Solomon 5-8",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 43,
+          "bible_raw": "1 Ki 11:29-12:15; 2 Chr 9:29-10:15",
+          "sop_raw": "PK 87-90b",
+          "bible_ref": "1 Ki 11:29-12:15; 2 Chr 9:29-10:15",
+          "sop_ref": "PK 87-90b",
+          "issues": []
+        },
+        {
+          "day": 44,
+          "bible_raw": "1 Ki 12:16-24; 2 Chr 10:16-11:17",
+          "sop_raw": "PK 90c-93a",
+          "bible_ref": "1 Ki 12:16-24; 2 Chr 10:16-11:17",
+          "sop_ref": "PK 90c-93a",
+          "issues": []
+        },
+        {
+          "day": 45,
+          "bible_raw": "1 Ki 14:21-31; 2 Chr 11:18-13:1",
+          "sop_raw": "PK 93b-98",
+          "bible_ref": "1 Ki 14:21-31; 2 Chr 11:18-13:1",
+          "sop_ref": "PK 93b-98",
+          "issues": []
+        },
+        {
+          "day": 46,
+          "bible_raw": "1 Ki 12:25-13:6",
+          "sop_raw": "PK 99-105b",
+          "bible_ref": "1 Ki 12:25-13:6",
+          "sop_ref": "PK 99-105b",
+          "issues": []
+        },
+        {
+          "day": 47,
+          "bible_raw": "1 Ki 13:7-34",
+          "sop_raw": "PK 105c-107b",
+          "bible_ref": "1 Ki 13:7-34",
+          "sop_ref": "PK 105c-107b",
+          "issues": []
+        },
+        {
+          "day": 48,
+          "bible_raw": "1 Ki 14:1-20; 2 Chr 13:2-22",
+          "sop_raw": "PK 107c-108",
+          "bible_ref": "1 Ki 14:1-20; 2 Chr 13:2-22",
+          "sop_ref": "PK 107c-108",
+          "issues": []
+        },
+        {
+          "day": 49,
+          "bible_raw": "1 Ki 15:1-11, 25-31; 16:1-28; 2 Chr 14",
+          "sop_raw": "PK 109-112a",
+          "bible_ref": "1 Ki 15:1-11, 25-31; 16:1-28; 2 Chr 14",
+          "sop_ref": "PK 109-112a",
+          "issues": []
+        },
+        {
+          "day": 50,
+          "bible_raw": "1 Ki 16:29-34",
+          "sop_raw": "PK 114-116",
+          "bible_ref": "1 Ki 16:29-34",
+          "sop_ref": "PK 114-116",
+          "issues": []
+        },
+        {
+          "day": 51,
+          "bible_raw": "1 Ki 17:1-4",
+          "sop_raw": "PK 119-123a",
+          "bible_ref": "1 Ki 17:1-4",
+          "sop_ref": "PK 119-123a",
+          "issues": []
+        },
+        {
+          "day": 52,
+          "bible_raw": "1 Ki 17:5-7",
+          "sop_raw": "PK 123b-128",
+          "bible_ref": "1 Ki 17:5-7",
+          "sop_ref": "PK 123b-128",
+          "issues": []
+        },
+        {
+          "day": 53,
+          "bible_raw": "1 Ki 17:8-24",
+          "sop_raw": "PK 129-132",
+          "bible_ref": "1 Ki 17:8-24",
+          "sop_ref": "PK 129-132",
+          "issues": []
+        },
+        {
+          "day": 54,
+          "bible_raw": "Ps 104",
+          "sop_raw": "PK 133-137b",
+          "bible_ref": "Ps 104",
+          "sop_ref": "PK 133-137b",
+          "issues": []
+        },
+        {
+          "day": 55,
+          "bible_raw": "1 Ki 18:1-18",
+          "sop_raw": "PK 137c-142",
+          "bible_ref": "1 Ki 18:1-18",
+          "sop_ref": "PK 137c-142",
+          "issues": [
+            {
+              "code": "duplicate_reading",
+              "detail": "1 Ki 18:1-18 / PK 137c-142 repeats on day 56 (source duplicates the row)"
+            }
+          ]
+        },
+        {
+          "day": 56,
+          "bible_raw": "1 Ki 18:1-18",
+          "sop_raw": "PK 137c-142",
+          "bible_ref": "1 Ki 18:1-18",
+          "sop_ref": "PK 137c-142",
+          "issues": [
+            {
+              "code": "duplicate_reading",
+              "detail": "1 Ki 18:1-18 / PK 137c-142 repeats day 55 (source duplicates the row)"
+            }
+          ]
+        },
+        {
+          "day": 57,
+          "bible_raw": "1 Ki 18:19-29",
+          "sop_raw": "PK 143-150d",
+          "bible_ref": "1 Ki 18:19-29",
+          "sop_ref": "PK 143-150d",
+          "issues": []
+        },
+        {
+          "day": 58,
+          "bible_raw": "1 Ki 18:30-40",
+          "sop_raw": "PK 150e-154",
+          "bible_ref": "1 Ki 18:30-40",
+          "sop_ref": "PK 150e-154",
+          "issues": []
+        },
+        {
+          "day": 59,
+          "bible_raw": "1 Ki 18:41-19:2",
+          "sop_raw": "PK 155-159c",
+          "bible_ref": "1 Ki 18:41-19:2",
+          "sop_ref": "PK 155-159c",
+          "issues": []
+        },
+        {
+          "day": 60,
+          "bible_raw": "1 Ki 19:3-8",
+          "sop_raw": "PK 159d-166",
+          "bible_ref": "1 Ki 19:3-8",
+          "sop_ref": "PK 159d-166",
+          "issues": []
+        },
+        {
+          "day": 61,
+          "bible_raw": "1 Ki 19:9-18",
+          "sop_raw": "PK 167-170b",
+          "bible_ref": "1 Ki 19:9-18",
+          "sop_ref": "PK 167-170b",
+          "issues": []
+        },
+        {
+          "day": 62,
+          "bible_raw": "",
+          "sop_raw": "PK 170c-176",
+          "bible_ref": "",
+          "sop_ref": "PK 170c-176",
+          "issues": []
+        },
+        {
+          "day": 63,
+          "bible_raw": "",
+          "sop_raw": "PK 177-183c",
+          "bible_ref": "",
+          "sop_ref": "PK 177-183c",
+          "issues": []
+        },
+        {
+          "day": 64,
+          "bible_raw": "",
+          "sop_raw": "PK 183d-189",
+          "bible_ref": "",
+          "sop_ref": "PK 183d-189",
+          "issues": []
+        },
+        {
+          "day": 65,
+          "bible_raw": "2 Chr 17",
+          "sop_raw": "PK 190-192b",
+          "bible_ref": "2 Chr 17",
+          "sop_ref": "PK 190-192b",
+          "issues": []
+        },
+        {
+          "day": 66,
+          "bible_raw": "1 Ki 22:1-17; 2 Chr 18:1-16",
+          "sop_raw": "PK 192c-196a",
+          "bible_ref": "1 Ki 22:1-17; 2 Chr 18:1-16",
+          "sop_ref": "PK 192c-196a",
+          "issues": []
+        },
+        {
+          "day": 67,
+          "bible_raw": "1 Ki 22:18-36; 2 Chr 18:17-19:11",
+          "sop_raw": "PK 196b-198c",
+          "bible_ref": "1 Ki 22:18-36; 2 Chr 18:17-19:11",
+          "sop_ref": "PK 196b-198c",
+          "issues": []
+        },
+        {
+          "day": 68,
+          "bible_raw": "2 Chr 20:1-19; Ps 83",
+          "sop_raw": "PK 198d-201c",
+          "bible_ref": "2 Chr 20:1-19; Ps 83",
+          "sop_ref": "PK 198d-201c",
+          "issues": []
+        },
+        {
+          "day": 69,
+          "bible_raw": "1 Ki 22:41-50; 2 Chr 20:20-37",
+          "sop_raw": "PK 201d-203",
+          "bible_ref": "1 Ki 22:41-50; 2 Chr 20:20-37",
+          "sop_ref": "PK 201d-203",
+          "issues": []
+        },
+        {
+          "day": 70,
+          "bible_raw": "1 Ki 20:1-21:4",
+          "sop_raw": "PK 204-205c",
+          "bible_ref": "1 Ki 20:1-21:4",
+          "sop_ref": "PK 204-205c",
+          "issues": []
+        },
+        {
+          "day": 71,
+          "bible_raw": "1 Ki 21:5-29; 22:37-40",
+          "sop_raw": "PK 205d-207d",
+          "bible_ref": "1 Ki 21:5-29; 22:37-40",
+          "sop_ref": "PK 205d-207d",
+          "issues": []
+        },
+        {
+          "day": 72,
+          "bible_raw": "1 Ki 22:51-53; 2 Ki 1",
+          "sop_raw": "PK 207e-212b",
+          "bible_ref": "1 Ki 22:51-53; 2 Ki 1",
+          "sop_ref": "PK 207e-212b",
+          "issues": []
+        },
+        {
+          "day": 73,
+          "bible_raw": "2 Ki 3; 8:16-24; 2 Chr 21",
+          "sop_raw": "PK 212c-214a",
+          "bible_ref": "2 Ki 3; 8:16-24; 2 Chr 21",
+          "sop_ref": "PK 212c-214a",
+          "issues": []
+        },
+        {
+          "day": 74,
+          "bible_raw": "2 Ki 8:25-10:29; 2 Chr 22:1-9",
+          "sop_raw": "PK 214b-215b",
+          "bible_ref": "2 Ki 8:25-10:29; 2 Chr 22:1-9",
+          "sop_ref": "PK 214b-215b",
+          "issues": []
+        },
+        {
+          "day": 75,
+          "bible_raw": "2 Ki 10:30-11:21; 2 Chr 22:10-23:21",
+          "sop_raw": "PK 215c-216",
+          "bible_ref": "2 Ki 10:30-11:21; 2 Chr 22:10-23:21",
+          "sop_ref": "PK 215c-216",
+          "issues": []
+        },
+        {
+          "day": 76,
+          "bible_raw": "1 Ki 19:19-21",
+          "sop_raw": "PK 217-221a",
+          "bible_ref": "1 Ki 19:19-21",
+          "sop_ref": "PK 217-221a",
+          "issues": []
+        },
+        {
+          "day": 77,
+          "bible_raw": "",
+          "sop_raw": "PK 221b-224c",
+          "bible_ref": "",
+          "sop_ref": "PK 221b-224c",
+          "issues": []
+        },
+        {
+          "day": 78,
+          "bible_raw": "2 Ki 2:1-18",
+          "sop_raw": "PK 224d-228",
+          "bible_ref": "2 Ki 2:1-18",
+          "sop_ref": "PK 224d-228",
+          "issues": []
+        },
+        {
+          "day": 79,
+          "bible_raw": "2 Ki 2:19-22",
+          "sop_raw": "PK 229-234",
+          "bible_ref": "2 Ki 2:19-22",
+          "sop_ref": "PK 229-234",
+          "issues": []
+        },
+        {
+          "day": 80,
+          "bible_raw": "2 Ki 2:23-25; 4:1-37",
+          "sop_raw": "PK 235-240a",
+          "bible_ref": "2 Ki 2:23-25; 4:1-37",
+          "sop_ref": "PK 235-240a",
+          "issues": []
+        },
+        {
+          "day": 81,
+          "bible_raw": "2 Ki 4:38-44",
+          "sop_raw": "PK 240b-243",
+          "bible_ref": "2 Ki 4:38-44",
+          "sop_ref": "PK 240b-243",
+          "issues": []
+        },
+        {
+          "day": 82,
+          "bible_raw": "2 Ki 5:1-14",
+          "sop_raw": "PK 244-249c",
+          "bible_ref": "2 Ki 5:1-14",
+          "sop_ref": "PK 244-249c",
+          "issues": []
+        },
+        {
+          "day": 83,
+          "bible_raw": "2 Ki 5:15-27",
+          "sop_raw": "PK 249d-253",
+          "bible_ref": "2 Ki 5:15-27",
+          "sop_ref": "PK 249d-253",
+          "issues": []
+        },
+        {
+          "day": 84,
+          "bible_raw": "2 Ki 6:8-23; 8:7-15",
+          "sop_raw": "PK 254-258a",
+          "bible_ref": "2 Ki 6:8-23; 8:7-15",
+          "sop_ref": "PK 254-258a",
+          "issues": []
+        },
+        {
+          "day": 85,
+          "bible_raw": "2 Ki 6:24-7:20",
+          "sop_raw": "PK 258b-260c",
+          "bible_ref": "2 Ki 6:24-7:20",
+          "sop_ref": "PK 258b-260c",
+          "issues": []
+        },
+        {
+          "day": 86,
+          "bible_raw": "2 Ki 6:1-7; 8:1-6; 13",
+          "sop_raw": "PK 260d-264",
+          "bible_ref": "2 Ki 6:1-7; 8:1-6; 13",
+          "sop_ref": "PK 260d-264",
+          "issues": []
+        },
+        {
+          "day": 87,
+          "bible_raw": "Jonah 1-2",
+          "sop_raw": "PK 265-269b",
+          "bible_ref": "Jonah 1-2",
+          "sop_ref": "PK 265-269b",
+          "issues": []
+        },
+        {
+          "day": 88,
+          "bible_raw": "Jonah 3-4",
+          "sop_raw": "PK 269c-273a",
+          "bible_ref": "Jonah 3-4",
+          "sop_ref": "PK 269c-273a",
+          "issues": []
+        },
+        {
+          "day": 89,
+          "bible_raw": "",
+          "sop_raw": "PK 273b-278",
+          "bible_ref": "",
+          "sop_ref": "PK 273b-278",
+          "issues": []
+        },
+        {
+          "day": 90,
+          "bible_raw": "Hosea 5; 7-10",
+          "sop_raw": "PK 279-280b",
+          "bible_ref": "Hosea 5; 7-10",
+          "sop_ref": "PK 279-280b",
+          "issues": []
+        },
+        {
+          "day": 91,
+          "bible_raw": "Hosea 4; 6; 12; Amos 5",
+          "sop_raw": "PK 280c-282c",
+          "bible_ref": "Hosea 4; 6; 12; Amos 5",
+          "sop_ref": "PK 280c-282c",
+          "issues": []
+        },
+        {
+          "day": 92,
+          "bible_raw": "Hosea 11; 13; 14",
+          "sop_raw": "PK 282d-284",
+          "bible_ref": "Hosea 11; 13; 14",
+          "sop_ref": "PK 282d-284",
+          "issues": []
+        },
+        {
+          "day": 93,
+          "bible_raw": "Amos 1-4",
+          "sop_raw": "PK 285-286b",
+          "bible_ref": "Amos 1-4",
+          "sop_ref": "PK 285-286b",
+          "issues": []
+        },
+        {
+          "day": 94,
+          "bible_raw": "Amos 6-9",
+          "sop_raw": "PK 286c-e",
+          "bible_ref": "Amos 6-9",
+          "sop_ref": "PK 286c-e",
+          "issues": []
+        },
+        {
+          "day": 95,
+          "bible_raw": "2 Ki 15:8-31",
+          "sop_raw": "PK 287a, b",
+          "bible_ref": "2 Ki 15:8-31",
+          "sop_ref": "PK 287a, b",
+          "issues": []
+        },
+        {
+          "day": 96,
+          "bible_raw": "2 Ki 17; 2 Chr 30:1-12",
+          "sop_raw": "PK 287c-292",
+          "bible_ref": "2 Ki 17; 2 Chr 30:1-12",
+          "sop_ref": "PK 287c-292",
+          "issues": []
+        },
+        {
+          "day": 97,
+          "bible_raw": "2 Ki 12; 2 Chr 24",
+          "sop_raw": "",
+          "bible_ref": "2 Ki 12; 2 Chr 24",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 98,
+          "bible_raw": "2 Ki 14; 2 Chr 25",
+          "sop_raw": "",
+          "bible_ref": "2 Ki 14; 2 Chr 25",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 99,
+          "bible_raw": "",
+          "sop_raw": "PK 293-297",
+          "bible_ref": "",
+          "sop_ref": "PK 293-297",
+          "issues": []
+        },
+        {
+          "day": 100,
+          "bible_raw": "Hosea 1-3",
+          "sop_raw": "PK 298-300",
+          "bible_ref": "Hosea 1-3",
+          "sop_ref": "PK 298-300",
+          "issues": []
+        },
+        {
+          "day": 101,
+          "bible_raw": "2 Ki 15:1-7, 32-38; 2 Chr 26-27",
+          "sop_raw": "PK 303-305a",
+          "bible_ref": "2 Ki 15:1-7, 32-38; 2 Chr 26-27",
+          "sop_ref": "PK 303-305a",
+          "issues": []
+        },
+        {
+          "day": 102,
+          "bible_raw": "Isa 1-4",
+          "sop_raw": "PK 305b-306c",
+          "bible_ref": "Isa 1-4",
+          "sop_ref": "PK 305b-306c",
+          "issues": []
+        },
+        {
+          "day": 103,
+          "bible_raw": "Isa 5-6",
+          "sop_raw": "PK 306d-310",
+          "bible_ref": "Isa 5-6",
+          "sop_ref": "PK 306d-310",
+          "issues": []
+        },
+        {
+          "day": 104,
+          "bible_raw": "Isa 8; 10; 13",
+          "sop_raw": "",
+          "bible_ref": "Isa 8; 10; 13",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 105,
+          "bible_raw": "Isa 14-16",
+          "sop_raw": "",
+          "bible_ref": "Isa 14-16",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 106,
+          "bible_raw": "Isa 17-21",
+          "sop_raw": "",
+          "bible_ref": "Isa 17-21",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 107,
+          "bible_raw": "Isa 22-24",
+          "sop_raw": "",
+          "bible_ref": "Isa 22-24",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 108,
+          "bible_raw": "Isa 25-28",
+          "sop_raw": "",
+          "bible_ref": "Isa 25-28",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 109,
+          "bible_raw": "Isa 29-30",
+          "sop_raw": "",
+          "bible_ref": "Isa 29-30",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 110,
+          "bible_raw": "Isa 31-35",
+          "sop_raw": "",
+          "bible_ref": "Isa 31-35",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 111,
+          "bible_raw": "Isa 40",
+          "sop_raw": "PK 311-316c",
+          "bible_ref": "Isa 40",
+          "sop_ref": "PK 311-316c",
+          "issues": []
+        },
+        {
+          "day": 112,
+          "bible_raw": "Isa 12; 41; 44",
+          "sop_raw": "PK 316d-321",
+          "bible_ref": "Isa 12; 41; 44",
+          "sop_ref": "PK 316d-321",
+          "issues": []
+        },
+        {
+          "day": 113,
+          "bible_raw": "Isa 43; 46; 48",
+          "sop_raw": "",
+          "bible_ref": "Isa 43; 46; 48",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 114,
+          "bible_raw": "Isa 50-51; 55",
+          "sop_raw": "",
+          "bible_ref": "Isa 50-51; 55",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 115,
+          "bible_raw": "Isa 57-59; 61",
+          "sop_raw": "",
+          "bible_ref": "Isa 57-59; 61",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 116,
+          "bible_raw": "Isa 62-65",
+          "sop_raw": "",
+          "bible_ref": "Isa 62-65",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 117,
+          "bible_raw": "2 Ki 16:1-4; 2 Chr 28:1-4; Micah 1-3",
+          "sop_raw": "PK 322-325b",
+          "bible_ref": "2 Ki 16:1-4; 2 Chr 28:1-4; Micah 1-3",
+          "sop_ref": "PK 322-325b",
+          "issues": []
+        },
+        {
+          "day": 118,
+          "bible_raw": "Micah 4-6",
+          "sop_raw": "PK 325c-327c",
+          "bible_ref": "Micah 4-6",
+          "sop_ref": "PK 325c-327c",
+          "issues": []
+        },
+        {
+          "day": 119,
+          "bible_raw": "2 Ki 16:5-20; 2 Chr 28:5-27; Isa 7",
+          "sop_raw": "PK 327d-330",
+          "bible_ref": "2 Ki 16:5-20; 2 Chr 28:5-27; Isa 7",
+          "sop_ref": "PK 327d-330",
+          "issues": []
+        },
+        {
+          "day": 120,
+          "bible_raw": "2 Ki 18:1-12; 2 Chr 29:1-19",
+          "sop_raw": "PK 331-333a",
+          "bible_ref": "2 Ki 18:1-12; 2 Chr 29:1-19",
+          "sop_ref": "PK 331-333a",
+          "issues": []
+        },
+        {
+          "day": 121,
+          "bible_raw": "2 Chr 29:20-36; Micah 7",
+          "sop_raw": "PK 333b-335b",
+          "bible_ref": "2 Chr 29:20-36; Micah 7",
+          "sop_ref": "PK 333b-335b",
+          "issues": []
+        },
+        {
+          "day": 122,
+          "bible_raw": "2 Chr 30:13-31:21",
+          "sop_raw": "PK 335c-339",
+          "bible_ref": "2 Chr 30:13-31:21",
+          "sop_ref": "PK 335c-339",
+          "issues": []
+        },
+        {
+          "day": 123,
+          "bible_raw": "2 Ki 20:1-11; 2 Chr 32:24; Isa 38",
+          "sop_raw": "PK 340-344a",
+          "bible_ref": "2 Ki 20:1-11; 2 Chr 32:24; Isa 38",
+          "sop_ref": "PK 340-344a",
+          "issues": []
+        },
+        {
+          "day": 124,
+          "bible_raw": "2 Ki 20:12-19; 2 Chr 32:25-31; Isa 39",
+          "sop_raw": "PK 344b-348",
+          "bible_ref": "2 Ki 20:12-19; 2 Chr 32:25-31; Isa 39",
+          "sop_ref": "PK 344b-348",
+          "issues": []
+        },
+        {
+          "day": 125,
+          "bible_raw": "2 Ki 18:13-17; 2 Chr 32:1-8; Isa 36:1-2",
+          "sop_raw": "PK 349-352c",
+          "bible_ref": "2 Ki 18:13-17; 2 Chr 32:1-8; Isa 36:1-2",
+          "sop_ref": "PK 349-352c",
+          "issues": []
+        },
+        {
+          "day": 126,
+          "bible_raw": "2 Ki 18:18-19:1; 2 Chr 32:9-16; Isa 36:3-37:1",
+          "sop_raw": "PK 352d-354b",
+          "bible_ref": "2 Ki 18:18-19:1; 2 Chr 32:9-16; Isa 36:3-37:1",
+          "sop_ref": "PK 352d-354b",
+          "issues": []
+        },
+        {
+          "day": 127,
+          "bible_raw": "2 Ki 19:2-13; 2 Chr 32:17-20; Isa 37:2-13",
+          "sop_raw": "PK 354c-355b",
+          "bible_ref": "2 Ki 19:2-13; 2 Chr 32:17-20; Isa 37:2-13",
+          "sop_ref": "PK 354c-355b",
+          "issues": []
+        },
+        {
+          "day": 128,
+          "bible_raw": "2 Ki 19:14-34; Ps 80; Isa 37:14-35",
+          "sop_raw": "PK 355c-361b",
+          "bible_ref": "2 Ki 19:14-34; Ps 80; Isa 37:14-35",
+          "sop_ref": "PK 355c-361b",
+          "issues": []
+        },
+        {
+          "day": 129,
+          "bible_raw": "2 Ki 19:35-37; 20:20-21; 2 Chr 32:21-23, 32-33; Ps 75-76; Isa 37:36-38; Ezek 31:1-9",
+          "sop_raw": "PK 361c-363c",
+          "bible_ref": "2 Ki 19:35-37; 20:20-21; 2 Chr 32:21-23, 32-33; Ps 75-76; Isa 37:36-38; Ezek 31:1-9",
+          "sop_ref": "PK 361c-363c",
+          "issues": []
+        },
+        {
+          "day": 130,
+          "bible_raw": "Ezek 31:10-18; Nahum 1-3",
+          "sop_raw": "PK 363d-366",
+          "bible_ref": "Ezek 31:10-18; Nahum 1-3",
+          "sop_ref": "PK 363d-366",
+          "issues": []
+        },
+        {
+          "day": 131,
+          "bible_raw": "",
+          "sop_raw": "PK 367-371a",
+          "bible_ref": "",
+          "sop_ref": "PK 367-371a",
+          "issues": []
+        },
+        {
+          "day": 132,
+          "bible_raw": "Isa 9; 52:1-6; 56",
+          "sop_raw": "PK 371b-373b",
+          "bible_ref": "Isa 9; 52:1-6; 56",
+          "sop_ref": "PK 371b-373b",
+          "issues": []
+        },
+        {
+          "day": 133,
+          "bible_raw": "Isa 49; 54; 66",
+          "sop_raw": "PK 373c-374b",
+          "bible_ref": "Isa 49; 54; 66",
+          "sop_ref": "PK 373c-374b",
+          "issues": []
+        },
+        {
+          "day": 134,
+          "bible_raw": "Isa 45; 52:7-15; 60",
+          "sop_raw": "PK 374c-376a",
+          "bible_ref": "Isa 45; 52:7-15; 60",
+          "sop_ref": "PK 374c-376a",
+          "issues": []
+        },
+        {
+          "day": 135,
+          "bible_raw": "Isa 11; 42",
+          "sop_raw": "PK 376b-378",
+          "bible_ref": "Isa 11; 42",
+          "sop_ref": "PK 376b-378",
+          "issues": []
+        },
+        {
+          "day": 136,
+          "bible_raw": "2 Ki 21; 2 Chr 33",
+          "sop_raw": "PK 381-383",
+          "bible_ref": "2 Ki 21; 2 Chr 33",
+          "sop_ref": "PK 381-383",
+          "issues": []
+        },
+        {
+          "day": 137,
+          "bible_raw": "2 Ki 22:1-2; 2 Chr 34:1-2; Hab 1:1-2:4",
+          "sop_raw": "PK 384-387b",
+          "bible_ref": "2 Ki 22:1-2; 2 Chr 34:1-2; Hab 1:1-2:4",
+          "sop_ref": "PK 384-387b",
+          "issues": []
+        },
+        {
+          "day": 138,
+          "bible_raw": "Hab 2:5-3:19",
+          "sop_raw": "PK 387c-388",
+          "bible_ref": "Hab 2:5-3:19",
+          "sop_ref": "PK 387c-388",
+          "issues": []
+        },
+        {
+          "day": 139,
+          "bible_raw": "Zeph 1-3",
+          "sop_raw": "PK 389-391",
+          "bible_ref": "Zeph 1-3",
+          "sop_ref": "PK 389-391",
+          "issues": []
+        },
+        {
+          "day": 140,
+          "bible_raw": "2 Ki 22:3-11; 2 Chr 34:3-19",
+          "sop_raw": "PK 392-398c",
+          "bible_ref": "2 Ki 22:3-11; 2 Chr 34:3-19",
+          "sop_ref": "PK 392-398c",
+          "issues": []
+        },
+        {
+          "day": 141,
+          "bible_raw": "2 Ki 22:12-23:1; 2 Chr 34:20-29",
+          "sop_raw": "PK 398d-400b",
+          "bible_ref": "2 Ki 22:12-23:1; 2 Chr 34:20-29",
+          "sop_ref": "PK 398d-400b",
+          "issues": []
+        },
+        {
+          "day": 142,
+          "bible_raw": "2 Ki 23:2-27; 2 Chr 34:30-35:19",
+          "sop_raw": "PK 400c-405b",
+          "bible_ref": "2 Ki 23:2-27; 2 Chr 34:30-35:19",
+          "sop_ref": "PK 400c-405b",
+          "issues": []
+        },
+        {
+          "day": 143,
+          "bible_raw": "2 Ki 23:28-30; 2 Chr 35:20-27",
+          "sop_raw": "PK 405c-406",
+          "bible_ref": "2 Ki 23:28-30; 2 Chr 35:20-27",
+          "sop_ref": "PK 405c-406",
+          "issues": [
+            {
+              "code": "page_present_rule",
+              "detail": "PK 405c-406 resolves to the single paragraph spanning pp. 405-406 under the page-present rule"
+            }
+          ]
+        },
+        {
+          "day": 144,
+          "bible_raw": "Jer 1-2",
+          "sop_raw": "PK 407-409c",
+          "bible_ref": "Jer 1-2",
+          "sop_ref": "PK 407-409c",
+          "issues": []
+        },
+        {
+          "day": 145,
+          "bible_raw": "Jer 3",
+          "sop_raw": "PK 409d-411a",
+          "bible_ref": "Jer 3",
+          "sop_ref": "PK 409d-411a",
+          "issues": []
+        },
+        {
+          "day": 146,
+          "bible_raw": "Jer 4; 6; 17",
+          "sop_raw": "PK 411b-412b",
+          "bible_ref": "Jer 4; 6; 17",
+          "sop_ref": "PK 411b-412b",
+          "issues": []
+        },
+        {
+          "day": 147,
+          "bible_raw": "2 Ki 23:31-34; 2 Chr 36:1-4; Jer 7:1-24",
+          "sop_raw": "PK 412c-414c",
+          "bible_ref": "2 Ki 23:31-34; 2 Chr 36:1-4; Jer 7:1-24",
+          "sop_ref": "PK 412c-414c",
+          "issues": []
+        },
+        {
+          "day": 148,
+          "bible_raw": "Jer 5; 7:25-34; 15",
+          "sop_raw": "PK 414d-415b",
+          "bible_ref": "Jer 5; 7:25-34; 15",
+          "sop_ref": "PK 414d-415b",
+          "issues": []
+        },
+        {
+          "day": 149,
+          "bible_raw": "Jer 26",
+          "sop_raw": "PK 415c-419a",
+          "bible_ref": "Jer 26",
+          "sop_ref": "PK 415c-419a",
+          "issues": []
+        },
+        {
+          "day": 150,
+          "bible_raw": "Jer 8-10",
+          "sop_raw": "PK 419b-420a",
+          "bible_ref": "Jer 8-10",
+          "sop_ref": "PK 419b-420a",
+          "issues": []
+        },
+        {
+          "day": 151,
+          "bible_raw": "Jer 11-13",
+          "sop_raw": "",
+          "bible_ref": "Jer 11-13",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 152,
+          "bible_raw": "Jer 14; 16; 20",
+          "sop_raw": "PK 420b-421",
+          "bible_ref": "Jer 14; 16; 20",
+          "sop_ref": "PK 420b-421",
+          "issues": []
+        },
+        {
+          "day": 153,
+          "bible_raw": "2 Ki 23:35-37; 2 Chr 36:5; Jer 21; 24; 35",
+          "sop_raw": "PK 422-426a",
+          "bible_ref": "2 Ki 23:35-37; 2 Chr 36:5; Jer 21; 24; 35",
+          "sop_ref": "PK 422-426a",
+          "issues": []
+        },
+        {
+          "day": 154,
+          "bible_raw": "Jer 23",
+          "sop_raw": "PK 426b-427b",
+          "bible_ref": "Jer 23",
+          "sop_ref": "PK 426b-427b",
+          "issues": []
+        },
+        {
+          "day": 155,
+          "bible_raw": "Jer 22",
+          "sop_raw": "PK 427c-430b",
+          "bible_ref": "Jer 22",
+          "sop_ref": "PK 427c-430b",
+          "issues": []
+        },
+        {
+          "day": 156,
+          "bible_raw": "Jer 19; 25",
+          "sop_raw": "PK 430c-432b",
+          "bible_ref": "Jer 19; 25",
+          "sop_ref": "PK 430c-432b",
+          "issues": []
+        },
+        {
+          "day": 157,
+          "bible_raw": "2 Ki 24:1-4; 2 Chr 36:6; Jer 36:1-26",
+          "sop_raw": "PK 432c-436a",
+          "bible_ref": "2 Ki 24:1-4; 2 Chr 36:6; Jer 36:1-26",
+          "sop_ref": "PK 432c-436a",
+          "issues": []
+        },
+        {
+          "day": 158,
+          "bible_raw": "2 Ki 24:5-17; 2 Chr 36:7-10; Jer 36:27-32",
+          "sop_raw": "PK 436b-439",
+          "bible_ref": "2 Ki 24:5-17; 2 Chr 36:7-10; Jer 36:27-32",
+          "sop_ref": "PK 436b-439",
+          "issues": []
+        },
+        {
+          "day": 159,
+          "bible_raw": "2 Ki 24:18; Jer 29; 52:1",
+          "sop_raw": "PK 440-442c",
+          "bible_ref": "2 Ki 24:18; Jer 29; 52:1",
+          "sop_ref": "PK 440-442c",
+          "issues": []
+        },
+        {
+          "day": 160,
+          "bible_raw": "Jer 27-28",
+          "sop_raw": "PK 442d-446",
+          "bible_ref": "Jer 27-28",
+          "sop_ref": "PK 442d-446",
+          "issues": []
+        },
+        {
+          "day": 161,
+          "bible_raw": "2 Ki 24:19-20; 2 Chr 36:11-14; Jer 52:2-3; Ezek 8",
+          "sop_raw": "PK 447-449",
+          "bible_ref": "2 Ki 24:19-20; 2 Chr 36:11-14; Jer 52:2-3; Ezek 8",
+          "sop_ref": "PK 447-449",
+          "issues": []
+        },
+        {
+          "day": 162,
+          "bible_raw": "2 Chr 36:15-16; Ezek 12",
+          "sop_raw": "PK 450-451",
+          "bible_ref": "2 Chr 36:15-16; Ezek 12",
+          "sop_ref": "PK 450-451",
+          "issues": []
+        },
+        {
+          "day": 163,
+          "bible_raw": "Jer 18; 34",
+          "sop_raw": "",
+          "bible_ref": "Jer 18; 34",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 164,
+          "bible_raw": "2 Ki 25:1; Jer 37:1-16; Ezek 21",
+          "sop_raw": "PK 452-454a",
+          "bible_ref": "2 Ki 25:1; Jer 37:1-16; Ezek 21",
+          "sop_ref": "PK 452-454a",
+          "issues": []
+        },
+        {
+          "day": 165,
+          "bible_raw": "Jer 37:17-21; Ezek 29-30",
+          "sop_raw": "PK 454b-455c",
+          "bible_ref": "Jer 37:17-21; Ezek 29-30",
+          "sop_ref": "PK 454b-455c",
+          "issues": []
+        },
+        {
+          "day": 166,
+          "bible_raw": "Jer 38",
+          "sop_raw": "PK 455d-458c",
+          "bible_ref": "Jer 38",
+          "sop_ref": "PK 455d-458c",
+          "issues": []
+        },
+        {
+          "day": 167,
+          "bible_raw": "2 Ki 25:2-21; 2 Chr 36:17-21; Jer 39:1-10; 52:4-30",
+          "sop_raw": "PK 458d-459a",
+          "bible_ref": "2 Ki 25:2-21; 2 Chr 36:17-21; Jer 39:1-10; 52:4-30",
+          "sop_ref": "PK 458d-459a",
+          "issues": []
+        },
+        {
+          "day": 168,
+          "bible_raw": "2 Ki 25:22-30; 2 Chr 36:22-23; Jer 39:11-18; 52:31-34",
+          "sop_raw": "PK 459b-460b",
+          "bible_ref": "2 Ki 25:22-30; 2 Chr 36:22-23; Jer 39:11-18; 52:31-34",
+          "sop_ref": "PK 459b-460b",
+          "issues": []
+        },
+        {
+          "day": 169,
+          "bible_raw": "Jer 40-43",
+          "sop_raw": "",
+          "bible_ref": "Jer 40-43",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 170,
+          "bible_raw": "Jer 44",
+          "sop_raw": "PK 460c-461a",
+          "bible_ref": "Jer 44",
+          "sop_ref": "PK 460c-461a",
+          "issues": []
+        },
+        {
+          "day": 171,
+          "bible_raw": "Lam 1-2",
+          "sop_raw": "PK 461b-463b",
+          "bible_ref": "Lam 1-2",
+          "sop_ref": "PK 461b-463b",
+          "issues": []
+        },
+        {
+          "day": 172,
+          "bible_raw": "Ps 137; Lam 3-5",
+          "sop_raw": "PK 463c-e",
+          "bible_ref": "Ps 137; Lam 3-5",
+          "sop_ref": "PK 463c-e",
+          "issues": [
+            {
+              "code": "end_letter_clamped",
+              "detail": "PK 463c-e: end letter e past page 463's last paragraph (a-d); resolver clamps to last on page"
+            }
+          ]
+        },
+        {
+          "day": 173,
+          "bible_raw": "Jer 32",
+          "sop_raw": "PK 464-472c",
+          "bible_ref": "Jer 32",
+          "sop_ref": "PK 464-472c",
+          "issues": []
+        },
+        {
+          "day": 174,
+          "bible_raw": "Jer 30; 33",
+          "sop_raw": "PK 472d-474d",
+          "bible_ref": "Jer 30; 33",
+          "sop_ref": "PK 472d-474d",
+          "issues": []
+        },
+        {
+          "day": 175,
+          "bible_raw": "Jer 31",
+          "sop_raw": "PK 474e-476",
+          "bible_ref": "Jer 31",
+          "sop_ref": "PK 474e-476",
+          "issues": []
+        },
+        {
+          "day": 176,
+          "bible_raw": "Jer 45-49",
+          "sop_raw": "",
+          "bible_ref": "Jer 45-49",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 177,
+          "bible_raw": "Ezek 1-3",
+          "sop_raw": "",
+          "bible_ref": "Ezek 1-3",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 178,
+          "bible_raw": "Ezek 4-7",
+          "sop_raw": "",
+          "bible_ref": "Ezek 4-7",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 179,
+          "bible_raw": "Ezek 9-11; 13",
+          "sop_raw": "",
+          "bible_ref": "Ezek 9-11; 13",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 180,
+          "bible_raw": "Ezek 14-16",
+          "sop_raw": "",
+          "bible_ref": "Ezek 14-16",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 181,
+          "bible_raw": "Ezek 17-19",
+          "sop_raw": "",
+          "bible_ref": "Ezek 17-19",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 182,
+          "bible_raw": "Ezek 20; 22",
+          "sop_raw": "",
+          "bible_ref": "Ezek 20; 22",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 183,
+          "bible_raw": "Ezek 23-24",
+          "sop_raw": "",
+          "bible_ref": "Ezek 23-24",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 184,
+          "bible_raw": "Ezek 25-27",
+          "sop_raw": "",
+          "bible_ref": "Ezek 25-27",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 185,
+          "bible_raw": "Ezek 28; 32",
+          "sop_raw": "",
+          "bible_ref": "Ezek 28; 32",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 186,
+          "bible_raw": "Ezek 33-34; Obadiah",
+          "sop_raw": "",
+          "bible_ref": "Ezek 33-34; Obadiah",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 187,
+          "bible_raw": "Ezek 35-37",
+          "sop_raw": "",
+          "bible_ref": "Ezek 35-37",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 188,
+          "bible_raw": "Ezek 38-40",
+          "sop_raw": "",
+          "bible_ref": "Ezek 38-40",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 189,
+          "bible_raw": "Ezek 41-43",
+          "sop_raw": "",
+          "bible_ref": "Ezek 41-43",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 190,
+          "bible_raw": "Ezek 44-46",
+          "sop_raw": "",
+          "bible_ref": "Ezek 44-46",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 191,
+          "bible_raw": "Ezek 47-48",
+          "sop_raw": "",
+          "bible_ref": "Ezek 47-48",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 192,
+          "bible_raw": "Dan 1:1-8",
+          "sop_raw": "PK 479-483b",
+          "bible_ref": "Dan 1:1-8",
+          "sop_ref": "PK 479-483b",
+          "issues": []
+        },
+        {
+          "day": 193,
+          "bible_raw": "Dan 1:9-20",
+          "sop_raw": "PK 483c-485b",
+          "bible_ref": "Dan 1:9-20",
+          "sop_ref": "PK 483c-485b",
+          "issues": []
+        },
+        {
+          "day": 194,
+          "bible_raw": "Dan 1:21",
+          "sop_raw": "PK 485c-490",
+          "bible_ref": "Dan 1:21",
+          "sop_ref": "PK 485c-490",
+          "issues": []
+        },
+        {
+          "day": 195,
+          "bible_raw": "Dan 2:1-23",
+          "sop_raw": "PK 491-494b",
+          "bible_ref": "Dan 2:1-23",
+          "sop_ref": "PK 491-494b",
+          "issues": []
+        },
+        {
+          "day": 196,
+          "bible_raw": "Dan 2:24-47",
+          "sop_raw": "PK 494c-499c",
+          "bible_ref": "Dan 2:24-47",
+          "sop_ref": "PK 494c-499c",
+          "issues": []
+        },
+        {
+          "day": 197,
+          "bible_raw": "Dan 2:48-49",
+          "sop_raw": "PK 499d-502",
+          "bible_ref": "Dan 2:48-49",
+          "sop_ref": "PK 499d-502",
+          "issues": []
+        },
+        {
+          "day": 198,
+          "bible_raw": "Dan 3:1-2",
+          "sop_raw": "PK 503-506a",
+          "bible_ref": "Dan 3:1-2",
+          "sop_ref": "PK 503-506a",
+          "issues": []
+        },
+        {
+          "day": 199,
+          "bible_raw": "Dan 3:3-25",
+          "sop_raw": "PK 506b-509b",
+          "bible_ref": "Dan 3:3-25",
+          "sop_ref": "PK 506b-509b",
+          "issues": []
+        },
+        {
+          "day": 200,
+          "bible_raw": "Dan 3:26-30",
+          "sop_raw": "PK 509c-513",
+          "bible_ref": "Dan 3:26-30",
+          "sop_ref": "PK 509c-513",
+          "issues": []
+        },
+        {
+          "day": 201,
+          "bible_raw": "Dan 4:1-18",
+          "sop_raw": "PK 514-517a",
+          "bible_ref": "Dan 4:1-18",
+          "sop_ref": "PK 514-517a",
+          "issues": []
+        },
+        {
+          "day": 202,
+          "bible_raw": "Dan 4:19-37",
+          "sop_raw": "PK 517b-521",
+          "bible_ref": "Dan 4:19-37",
+          "sop_ref": "PK 517b-521",
+          "issues": []
+        },
+        {
+          "day": 203,
+          "bible_raw": "Dan 5:1-9",
+          "sop_raw": "PK 522-527b",
+          "bible_ref": "Dan 5:1-9",
+          "sop_ref": "PK 522-527b",
+          "issues": []
+        },
+        {
+          "day": 204,
+          "bible_raw": "Dan 5:10-29",
+          "sop_raw": "PK 527c-530",
+          "bible_ref": "Dan 5:10-29",
+          "sop_ref": "PK 527c-530",
+          "issues": []
+        },
+        {
+          "day": 205,
+          "bible_raw": "Jer 51; Dan 5:30-31",
+          "sop_raw": "PK 531-532b",
+          "bible_ref": "Jer 51; Dan 5:30-31",
+          "sop_ref": "PK 531-532b",
+          "issues": []
+        },
+        {
+          "day": 206,
+          "bible_raw": "Isa 47; Jer 50",
+          "sop_raw": "PK 532c-534",
+          "bible_ref": "Isa 47; Jer 50",
+          "sop_ref": "PK 532c-534",
+          "issues": []
+        },
+        {
+          "day": 207,
+          "bible_raw": "",
+          "sop_raw": "PK 535-538",
+          "bible_ref": "",
+          "sop_ref": "PK 535-538",
+          "issues": []
+        },
+        {
+          "day": 208,
+          "bible_raw": "Dan 6:1-18",
+          "sop_raw": "PK 539-544a",
+          "bible_ref": "Dan 6:1-18",
+          "sop_ref": "PK 539-544a",
+          "issues": []
+        },
+        {
+          "day": 209,
+          "bible_raw": "Dan 6:19-28",
+          "sop_raw": "PK 544b-548",
+          "bible_ref": "Dan 6:19-28",
+          "sop_ref": "PK 544b-548",
+          "issues": []
+        },
+        {
+          "day": 210,
+          "bible_raw": "Dan 7",
+          "sop_raw": "PK 551-554a",
+          "bible_ref": "Dan 7",
+          "sop_ref": "PK 551-554a",
+          "issues": []
+        },
+        {
+          "day": 211,
+          "bible_raw": "Dan 8",
+          "sop_raw": "PK 554b",
+          "bible_ref": "Dan 8",
+          "sop_ref": "PK 554b",
+          "issues": []
+        },
+        {
+          "day": 212,
+          "bible_raw": "Dan 9:1-11:2",
+          "sop_raw": "PK 554c-557b",
+          "bible_ref": "Dan 9:1-11:2",
+          "sop_ref": "PK 554c-557b",
+          "issues": []
+        },
+        {
+          "day": 213,
+          "bible_raw": "Dan 11:3-12:13",
+          "sop_raw": "",
+          "bible_ref": "Dan 11:3-12:13",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 214,
+          "bible_raw": "Ezra 1; Ps 126; Isa 44:28-45:13",
+          "sop_raw": "PK 557c-559c",
+          "bible_ref": "Ezra 1; Ps 126; Isa 44:28-45:13",
+          "sop_ref": "PK 557c-559c",
+          "issues": []
+        },
+        {
+          "day": 215,
+          "bible_raw": "Ezra 2; Neh 7",
+          "sop_raw": "",
+          "bible_ref": "Ezra 2; Neh 7",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 216,
+          "bible_raw": "Ezra 3:1-11",
+          "sop_raw": "PK 559d-563b",
+          "bible_ref": "Ezra 3:1-11",
+          "sop_ref": "PK 559d-563b",
+          "issues": []
+        },
+        {
+          "day": 217,
+          "bible_raw": "Ezra 3:12-13; Ps 105",
+          "sop_raw": "PK 563c-566",
+          "bible_ref": "Ezra 3:12-13; Ps 105",
+          "sop_ref": "PK 563c-566",
+          "issues": []
+        },
+        {
+          "day": 218,
+          "bible_raw": "Joel 1-3",
+          "sop_raw": "",
+          "bible_ref": "Joel 1-3",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 219,
+          "bible_raw": "Ezra 4:1-3",
+          "sop_raw": "PK 567-571a",
+          "bible_ref": "Ezra 4:1-3",
+          "sop_ref": "PK 567-571a",
+          "issues": []
+        },
+        {
+          "day": 220,
+          "bible_raw": "Ezra 4:4-24; Haggai 1",
+          "sop_raw": "PK 571b-575c",
+          "bible_ref": "Ezra 4:4-24; Haggai 1",
+          "sop_ref": "PK 571b-575c",
+          "issues": []
+        },
+        {
+          "day": 221,
+          "bible_raw": "Ezra 5; Haggai 2",
+          "sop_raw": "PK 575d-578",
+          "bible_ref": "Ezra 5; Haggai 2",
+          "sop_ref": "PK 575d-578",
+          "issues": []
+        },
+        {
+          "day": 222,
+          "bible_raw": "Ezra 6:1-12; Zech 1-2",
+          "sop_raw": "PK 579a-581",
+          "bible_ref": "Ezra 6:1-12; Zech 1-2",
+          "sop_ref": "PK 579a-581",
+          "issues": []
+        },
+        {
+          "day": 223,
+          "bible_raw": "Zech 3",
+          "sop_raw": "PK 582-587b",
+          "bible_ref": "Zech 3",
+          "sop_ref": "PK 582-587b",
+          "issues": []
+        },
+        {
+          "day": 224,
+          "bible_raw": "",
+          "sop_raw": "PK 587c-592",
+          "bible_ref": "",
+          "sop_ref": "PK 587c-592",
+          "issues": []
+        },
+        {
+          "day": 225,
+          "bible_raw": "Ezra 6:13-22; Zech 4",
+          "sop_raw": "PK 593-597",
+          "bible_ref": "Ezra 6:13-22; Zech 4",
+          "sop_ref": "PK 593-597",
+          "issues": []
+        },
+        {
+          "day": 226,
+          "bible_raw": "Zech 5-9",
+          "sop_raw": "",
+          "bible_ref": "Zech 5-9",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 227,
+          "bible_raw": "Zech 10-14",
+          "sop_raw": "",
+          "bible_ref": "Zech 10-14",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 228,
+          "bible_raw": "Esther 1-2",
+          "sop_raw": "PK 598-600b",
+          "bible_ref": "Esther 1-2",
+          "sop_ref": "PK 598-600b",
+          "issues": []
+        },
+        {
+          "day": 229,
+          "bible_raw": "Esther 3-4",
+          "sop_raw": "PK 600c-601",
+          "bible_ref": "Esther 3-4",
+          "sop_ref": "PK 600c-601",
+          "issues": []
+        },
+        {
+          "day": 230,
+          "bible_raw": "Esther 5-8",
+          "sop_raw": "PK 602a",
+          "bible_ref": "Esther 5-8",
+          "sop_ref": "PK 602a",
+          "issues": []
+        },
+        {
+          "day": 231,
+          "bible_raw": "Esther 9-10",
+          "sop_raw": "PK 602b-606",
+          "bible_ref": "Esther 9-10",
+          "sop_ref": "PK 602b-606",
+          "issues": []
+        },
+        {
+          "day": 232,
+          "bible_raw": "Ezra 7",
+          "sop_raw": "PK 607-612a",
+          "bible_ref": "Ezra 7",
+          "sop_ref": "PK 607-612a",
+          "issues": []
+        },
+        {
+          "day": 233,
+          "bible_raw": "Ezra 8:1-31",
+          "sop_raw": "PK 612b-617",
+          "bible_ref": "Ezra 8:1-31",
+          "sop_ref": "PK 612b-617",
+          "issues": []
+        },
+        {
+          "day": 234,
+          "bible_raw": "Ezra 8:32-9:15",
+          "sop_raw": "PK 618-621",
+          "bible_ref": "Ezra 8:32-9:15",
+          "sop_ref": "PK 618-621",
+          "issues": []
+        },
+        {
+          "day": 235,
+          "bible_raw": "Ezra 10",
+          "sop_raw": "PK 622",
+          "bible_ref": "Ezra 10",
+          "sop_ref": "PK 622",
+          "issues": []
+        },
+        {
+          "day": 236,
+          "bible_raw": "",
+          "sop_raw": "PK 623-627",
+          "bible_ref": "",
+          "sop_ref": "PK 623-627",
+          "issues": []
+        },
+        {
+          "day": 237,
+          "bible_raw": "Neh 1:1-2:9",
+          "sop_raw": "PK 628-634",
+          "bible_ref": "Neh 1:1-2:9",
+          "sop_ref": "PK 628-634",
+          "issues": []
+        },
+        {
+          "day": 238,
+          "bible_raw": "Neh 2:10-18",
+          "sop_raw": "PK 635-638c",
+          "bible_ref": "Neh 2:10-18",
+          "sop_ref": "PK 635-638c",
+          "issues": []
+        },
+        {
+          "day": 239,
+          "bible_raw": "Neh 2:19-4:3",
+          "sop_raw": "PK 638d-642a",
+          "bible_ref": "Neh 2:19-4:3",
+          "sop_ref": "PK 638d-642a",
+          "issues": []
+        },
+        {
+          "day": 240,
+          "bible_raw": "Neh 4:4-23",
+          "sop_raw": "PK 642b-645",
+          "bible_ref": "Neh 4:4-23",
+          "sop_ref": "PK 642b-645",
+          "issues": []
+        },
+        {
+          "day": 241,
+          "bible_raw": "Neh 5:1-11",
+          "sop_raw": "PK 646-650b",
+          "bible_ref": "Neh 5:1-11",
+          "sop_ref": "PK 646-650b",
+          "issues": []
+        },
+        {
+          "day": 242,
+          "bible_raw": "Neh 5:12-19",
+          "sop_raw": "PK 650c-652",
+          "bible_ref": "Neh 5:12-19",
+          "sop_ref": "PK 650c-652",
+          "issues": []
+        },
+        {
+          "day": 243,
+          "bible_raw": "Neh 6:1-14",
+          "sop_raw": "PK 653-656",
+          "bible_ref": "Neh 6:1-14",
+          "sop_ref": "PK 653-656",
+          "issues": []
+        },
+        {
+          "day": 244,
+          "bible_raw": "Neh 6:15-19",
+          "sop_raw": "PK 657-660",
+          "bible_ref": "Neh 6:15-19",
+          "sop_ref": "PK 657-660",
+          "issues": []
+        },
+        {
+          "day": 245,
+          "bible_raw": "Neh 8",
+          "sop_raw": "PK 661-665b",
+          "bible_ref": "Neh 8",
+          "sop_ref": "PK 661-665b",
+          "issues": []
+        },
+        {
+          "day": 246,
+          "bible_raw": "Neh 9",
+          "sop_raw": "PK 665c-666b",
+          "bible_ref": "Neh 9",
+          "sop_ref": "PK 665c-666b",
+          "issues": []
+        },
+        {
+          "day": 247,
+          "bible_raw": "Neh 10",
+          "sop_raw": "PK 666c-668",
+          "bible_ref": "Neh 10",
+          "sop_ref": "PK 666c-668",
+          "issues": []
+        },
+        {
+          "day": 248,
+          "bible_raw": "Neh 11-12",
+          "sop_raw": "",
+          "bible_ref": "Neh 11-12",
+          "sop_ref": "",
+          "issues": []
+        },
+        {
+          "day": 249,
+          "bible_raw": "Neh 13:1-22",
+          "sop_raw": "PK 669-673a",
+          "bible_ref": "Neh 13:1-22",
+          "sop_ref": "PK 669-673a",
+          "issues": []
+        },
+        {
+          "day": 250,
+          "bible_raw": "Neh 13:23-31",
+          "sop_raw": "PK 673b-678",
+          "bible_ref": "Neh 13:23-31",
+          "sop_ref": "PK 673b-678",
+          "issues": []
+        },
+        {
+          "day": 251,
+          "bible_raw": "",
+          "sop_raw": "PK 681-688a",
+          "bible_ref": "",
+          "sop_ref": "PK 681-688a",
+          "issues": []
+        },
+        {
+          "day": 252,
+          "bible_raw": "Isa 53",
+          "sop_raw": "PK 688b-692b",
+          "bible_ref": "Isa 53",
+          "sop_ref": "PK 688b-692b",
+          "issues": []
+        },
+        {
+          "day": 253,
+          "bible_raw": "Isa 42",
+          "sop_raw": "PK 692c-697",
+          "bible_ref": "Isa 42",
+          "sop_ref": "PK 692c-697",
+          "issues": []
+        },
+        {
+          "day": 254,
+          "bible_raw": "Dan 9:20-27",
+          "sop_raw": "PK 698-702",
+          "bible_ref": "Dan 9:20-27",
+          "sop_ref": "PK 698-702",
+          "issues": []
+        },
+        {
+          "day": 255,
+          "bible_raw": "Mal 1-2",
+          "sop_raw": "PK 703-706b",
+          "bible_ref": "Mal 1-2",
+          "sop_ref": "PK 703-706b",
+          "issues": []
+        },
+        {
+          "day": 256,
+          "bible_raw": "Mal 3:7-18",
+          "sop_raw": "PK 706c-710c",
+          "bible_ref": "Mal 3:7-18",
+          "sop_ref": "PK 706c-710c",
+          "issues": []
+        },
+        {
+          "day": 257,
+          "bible_raw": "Mal 3:1-6",
+          "sop_raw": "PK 710d-715",
+          "bible_ref": "Mal 3:1-6",
+          "sop_ref": "PK 710d-715",
+          "issues": []
+        },
+        {
+          "day": 258,
+          "bible_raw": "Mal 4",
+          "sop_raw": "PK 716-721",
+          "bible_ref": "Mal 4",
+          "sop_ref": "PK 716-721",
+          "issues": []
+        },
+        {
+          "day": 259,
+          "bible_raw": "",
+          "sop_raw": "PK 722-727c",
+          "bible_ref": "",
+          "sop_ref": "PK 722-727c",
+          "issues": []
+        },
+        {
+          "day": 260,
+          "bible_raw": "",
+          "sop_raw": "PK 727d-733",
+          "bible_ref": "",
+          "sop_ref": "PK 727d-733",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "Section 3",
+      "books": [
+        {
+          "code": "SC",
+          "name": "Steps to Christ"
+        },
+        {
+          "code": "DA",
+          "name": "The Desire of Ages"
+        },
+        {
+          "code": "MB",
+          "name": "Thoughts from the Mount of Blessing"
+        },
+        {
+          "code": "COL",
+          "name": "Christ's Object Lessons"
+        }
+      ],
+      "days": [
+        {
+          "day": 1,
+          "bible_raw": "",
+          "sop_raw": "SC 9-15",
+          "bible_ref": "",
+          "sop_ref": "SC 9-15",
+          "issues": []
+        },
+        {
+          "day": 2,
+          "bible_raw": "",
+          "sop_raw": "SC 17-22",
+          "bible_ref": "",
+          "sop_ref": "SC 17-22",
+          "issues": []
+        },
+        {
+          "day": 3,
+          "bible_raw": "",
+          "sop_raw": "SC 23-30a",
+          "bible_ref": "",
+          "sop_ref": "SC 23-30a",
+          "issues": []
+        },
+        {
+          "day": 4,
+          "bible_raw": "",
+          "sop_raw": "SC 30b-36",
+          "bible_ref": "",
+          "sop_ref": "SC 30b-36",
+          "issues": []
+        },
+        {
+          "day": 5,
+          "bible_raw": "",
+          "sop_raw": "SC 37-41",
+          "bible_ref": "",
+          "sop_ref": "SC 37-41",
+          "issues": []
+        },
+        {
+          "day": 6,
+          "bible_raw": "",
+          "sop_raw": "SC 43-48",
+          "bible_ref": "",
+          "sop_ref": "SC 43-48",
+          "issues": []
+        },
+        {
+          "day": 7,
+          "bible_raw": "",
+          "sop_raw": "SC 49-55",
+          "bible_ref": "",
+          "sop_ref": "SC 49-55",
+          "issues": []
+        },
+        {
+          "day": 8,
+          "bible_raw": "",
+          "sop_raw": "SC 57-65",
+          "bible_ref": "",
+          "sop_ref": "SC 57-65",
+          "issues": []
+        },
+        {
+          "day": 9,
+          "bible_raw": "",
+          "sop_raw": "SC 67-75",
+          "bible_ref": "",
+          "sop_ref": "SC 67-75",
+          "issues": []
+        },
+        {
+          "day": 10,
+          "bible_raw": "",
+          "sop_raw": "SC 77-83",
+          "bible_ref": "",
+          "sop_ref": "SC 77-83",
+          "issues": []
+        },
+        {
+          "day": 11,
+          "bible_raw": "",
+          "sop_raw": "SC 85-91",
+          "bible_ref": "",
+          "sop_ref": "SC 85-91",
+          "issues": []
+        },
+        {
+          "day": 12,
+          "bible_raw": "",
+          "sop_raw": "SC 93-99b",
+          "bible_ref": "",
+          "sop_ref": "SC 93-99b",
+          "issues": []
+        },
+        {
+          "day": 13,
+          "bible_raw": "",
+          "sop_raw": "SC 99c-104",
+          "bible_ref": "",
+          "sop_ref": "SC 99c-104",
+          "issues": []
+        },
+        {
+          "day": 14,
+          "bible_raw": "",
+          "sop_raw": "SC 105-113",
+          "bible_ref": "",
+          "sop_ref": "SC 105-113",
+          "issues": []
+        },
+        {
+          "day": 15,
+          "bible_raw": "",
+          "sop_raw": "SC 115-121b",
+          "bible_ref": "",
+          "sop_ref": "SC 115-121b",
+          "issues": []
+        },
+        {
+          "day": 16,
+          "bible_raw": "",
+          "sop_raw": "SC 121c-126",
+          "bible_ref": "",
+          "sop_ref": "SC 121c-126",
+          "issues": []
+        },
+        {
+          "day": 17,
+          "bible_raw": "Matt 1:18-23; Luke 1:26-38",
+          "sop_raw": "DA 19-22c",
+          "bible_ref": "Matt 1:18-23; Luke 1:26-38",
+          "sop_ref": "DA 19-22c",
+          "issues": []
+        },
+        {
+          "day": 18,
+          "bible_raw": "Luke 1:39-56",
+          "sop_raw": "DA 22d-26",
+          "bible_ref": "Luke 1:39-56",
+          "sop_ref": "DA 22d-26",
+          "issues": []
+        },
+        {
+          "day": 19,
+          "bible_raw": "Matt 1:1-17; Luke 3:23-38",
+          "sop_raw": "DA 27-30",
+          "bible_ref": "Matt 1:1-17; Luke 3:23-38",
+          "sop_ref": "DA 27-30",
+          "issues": []
+        },
+        {
+          "day": 20,
+          "bible_raw": "",
+          "sop_raw": "DA 31-38",
+          "bible_ref": "",
+          "sop_ref": "DA 31-38",
+          "issues": []
+        },
+        {
+          "day": 21,
+          "bible_raw": "Matt 1:24-25; Luke 2:1-20",
+          "sop_raw": "DA 43-49",
+          "bible_ref": "Matt 1:24-25; Luke 2:1-20",
+          "sop_ref": "DA 43-49",
+          "issues": []
+        },
+        {
+          "day": 22,
+          "bible_raw": "Luke 2:21-24",
+          "sop_raw": "DA 50-55a",
+          "bible_ref": "Luke 2:21-24",
+          "sop_ref": "DA 50-55a",
+          "issues": []
+        },
+        {
+          "day": 23,
+          "bible_raw": "Luke 2:25-38",
+          "sop_raw": "DA 55b-58",
+          "bible_ref": "Luke 2:25-38",
+          "sop_ref": "DA 55b-58",
+          "issues": []
+        },
+        {
+          "day": 24,
+          "bible_raw": "Matt 2:1-8",
+          "sop_raw": "DA 59-63a",
+          "bible_ref": "Matt 2:1-8",
+          "sop_ref": "DA 59-63a",
+          "issues": []
+        },
+        {
+          "day": 25,
+          "bible_raw": "Matt 2:9-23",
+          "sop_raw": "DA 63b-67",
+          "bible_ref": "Matt 2:9-23",
+          "sop_ref": "DA 63b-67",
+          "issues": []
+        },
+        {
+          "day": 26,
+          "bible_raw": "Luke 2:39-40",
+          "sop_raw": "DA 68-74",
+          "bible_ref": "Luke 2:39-40",
+          "sop_ref": "DA 68-74",
+          "issues": []
+        },
+        {
+          "day": 27,
+          "bible_raw": "Luke 2:41-44",
+          "sop_raw": "DA 75-80",
+          "bible_ref": "Luke 2:41-44",
+          "sop_ref": "DA 75-80",
+          "issues": []
+        },
+        {
+          "day": 28,
+          "bible_raw": "Luke 2:45-52",
+          "sop_raw": "DA 81-83",
+          "bible_ref": "Luke 2:45-52",
+          "sop_ref": "DA 81-83",
+          "issues": []
+        },
+        {
+          "day": 29,
+          "bible_raw": "",
+          "sop_raw": "DA 84-88b",
+          "bible_ref": "",
+          "sop_ref": "DA 84-88b",
+          "issues": []
+        },
+        {
+          "day": 30,
+          "bible_raw": "",
+          "sop_raw": "DA 88c-92",
+          "bible_ref": "",
+          "sop_ref": "DA 88c-92",
+          "issues": []
+        },
+        {
+          "day": 31,
+          "bible_raw": "Luke 1:1-25, 57-79",
+          "sop_raw": "DA 97-100b",
+          "bible_ref": "Luke 1:1-25, 57-79",
+          "sop_ref": "DA 97-100b",
+          "issues": []
+        },
+        {
+          "day": 32,
+          "bible_raw": "Matt 3:1-6; Mark 1:1-6; Luke 1:80; 3:1-6",
+          "sop_raw": "DA 100c-104",
+          "bible_ref": "Matt 3:1-6; Mark 1:1-6; Luke 1:80; 3:1-6",
+          "sop_ref": "DA 100c-104",
+          "issues": []
+        },
+        {
+          "day": 33,
+          "bible_raw": "Matt 3:7-12; Mark 1:7-8; Luke 3:7-18",
+          "sop_raw": "DA 105-108",
+          "bible_ref": "Matt 3:7-12; Mark 1:7-8; Luke 3:7-18",
+          "sop_ref": "DA 105-108",
+          "issues": []
+        },
+        {
+          "day": 34,
+          "bible_raw": "Matt 3:13-17; Mark 1:9-11; Luke 3:21-22",
+          "sop_raw": "DA 109-113",
+          "bible_ref": "Matt 3:13-17; Mark 1:9-11; Luke 3:21-22",
+          "sop_ref": "DA 109-113",
+          "issues": []
+        },
+        {
+          "day": 35,
+          "bible_raw": "Matt 4:1-3; Mark 1:12-13; Luke 4:1-3",
+          "sop_raw": "DA 114-120a",
+          "bible_ref": "Matt 4:1-3; Mark 1:12-13; Luke 4:1-3",
+          "sop_ref": "DA 114-120a",
+          "issues": []
+        },
+        {
+          "day": 36,
+          "bible_raw": "Matt 4:4; Luke 4:4",
+          "sop_raw": "DA 120b-123",
+          "bible_ref": "Matt 4:4; Luke 4:4",
+          "sop_ref": "DA 120b-123",
+          "issues": []
+        },
+        {
+          "day": 37,
+          "bible_raw": "Matt 4:5-11; Luke 4:5-13",
+          "sop_raw": "DA 124-131",
+          "bible_ref": "Matt 4:5-11; Luke 4:5-13",
+          "sop_ref": "DA 124-131",
+          "issues": []
+        },
+        {
+          "day": 38,
+          "bible_raw": "John 1:1-34",
+          "sop_raw": "DA 132-138d",
+          "bible_ref": "John 1:1-34",
+          "sop_ref": "DA 132-138d",
+          "issues": []
+        },
+        {
+          "day": 39,
+          "bible_raw": "John 1:35-51",
+          "sop_raw": "DA 138e-143",
+          "bible_ref": "John 1:35-51",
+          "sop_ref": "DA 138e-143",
+          "issues": []
+        },
+        {
+          "day": 40,
+          "bible_raw": "John 2:1-10",
+          "sop_raw": "DA 144-148c",
+          "bible_ref": "John 2:1-10",
+          "sop_ref": "DA 144-148c",
+          "issues": []
+        },
+        {
+          "day": 41,
+          "bible_raw": "John 2:11",
+          "sop_raw": "DA 148d-153",
+          "bible_ref": "John 2:11",
+          "sop_ref": "DA 148d-153",
+          "issues": []
+        },
+        {
+          "day": 42,
+          "bible_raw": "John 2:12-17",
+          "sop_raw": "DA 154-161a",
+          "bible_ref": "John 2:12-17",
+          "sop_ref": "DA 154-161a",
+          "issues": []
+        },
+        {
+          "day": 43,
+          "bible_raw": "John 2:18-25",
+          "sop_raw": "DA 161b-166",
+          "bible_ref": "John 2:18-25",
+          "sop_ref": "DA 161b-166",
+          "issues": []
+        },
+        {
+          "day": 44,
+          "bible_raw": "John 3:1-8",
+          "sop_raw": "DA 167-173b",
+          "bible_ref": "John 3:1-8",
+          "sop_ref": "DA 167-173b",
+          "issues": []
+        },
+        {
+          "day": 45,
+          "bible_raw": "John 3:9-21",
+          "sop_raw": "DA 173c-177",
+          "bible_ref": "John 3:9-21",
+          "sop_ref": "DA 173c-177",
+          "issues": []
+        },
+        {
+          "day": 46,
+          "bible_raw": "John 3:22-4:3",
+          "sop_raw": "DA 178-182",
+          "bible_ref": "John 3:22-4:3",
+          "sop_ref": "DA 178-182",
+          "issues": []
+        },
+        {
+          "day": 47,
+          "bible_raw": "John 4:4-26",
+          "sop_raw": "DA 183-190d",
+          "bible_ref": "John 4:4-26",
+          "sop_ref": "DA 183-190d",
+          "issues": []
+        },
+        {
+          "day": 48,
+          "bible_raw": "John 4:27-42",
+          "sop_raw": "DA 190e-195",
+          "bible_ref": "John 4:27-42",
+          "sop_ref": "DA 190e-195",
+          "issues": []
+        },
+        {
+          "day": 49,
+          "bible_raw": "John 4:43-54",
+          "sop_raw": "DA 196-200",
+          "bible_ref": "John 4:43-54",
+          "sop_ref": "DA 196-200",
+          "issues": []
+        },
+        {
+          "day": 50,
+          "bible_raw": "John 5:1-16",
+          "sop_raw": "DA 201-204d",
+          "bible_ref": "John 5:1-16",
+          "sop_ref": "DA 201-204d",
+          "issues": []
+        },
+        {
+          "day": 51,
+          "bible_raw": "John 5:17-21",
+          "sop_raw": "DA 204e-210a",
+          "bible_ref": "John 5:17-21",
+          "sop_ref": "DA 204e-210a",
+          "issues": []
+        },
+        {
+          "day": 52,
+          "bible_raw": "John 5:22-47",
+          "sop_raw": "DA 201b-213",
+          "bible_ref": "John 5:22-47",
+          "sop_ref": "DA 201b-213",
+          "issues": []
+        },
+        {
+          "day": 53,
+          "bible_raw": "Matt 11:1-6; 14:1-5; Mark 6:17-19; Luke 3:19-20; 7:18-23",
+          "sop_raw": "DA 214-218b",
+          "bible_ref": "Matt 11:1-6; 14:1-5; Mark 6:17-19; Luke 3:19-20; 7:18-23",
+          "sop_ref": "DA 214-218b",
+          "issues": []
+        },
+        {
+          "day": 54,
+          "bible_raw": "Matt 11:7-24; Luke 7:24-35",
+          "sop_raw": "DA 218c-220e",
+          "bible_ref": "Matt 11:7-24; Luke 7:24-35",
+          "sop_ref": "DA 218c-220e",
+          "issues": []
+        },
+        {
+          "day": 55,
+          "bible_raw": "Matt 14:6-12; Mark 6:20-29",
+          "sop_raw": "DA 220f-225",
+          "bible_ref": "Matt 14:6-12; Mark 6:20-29",
+          "sop_ref": "DA 220f-225",
+          "issues": []
+        },
+        {
+          "day": 56,
+          "bible_raw": "Mark 1:14-15; Luke 4:14-15",
+          "sop_raw": "DA 231-235",
+          "bible_ref": "Mark 1:14-15; Luke 4:14-15",
+          "sop_ref": "DA 231-235",
+          "issues": []
+        },
+        {
+          "day": 57,
+          "bible_raw": "Matt 13:53-56; Mark 6:1-3; Luke 4:16-27",
+          "sop_raw": "DA 236-240a",
+          "bible_ref": "Matt 13:53-56; Mark 6:1-3; Luke 4:16-27",
+          "sop_ref": "DA 236-240a",
+          "issues": []
+        },
+        {
+          "day": 58,
+          "bible_raw": "Matt 13:57-58; Mark 6:4-6; Luke 4:28-30",
+          "sop_raw": "DA 240b-243",
+          "bible_ref": "Matt 13:57-58; Mark 6:4-6; Luke 4:28-30",
+          "sop_ref": "DA 240b-243",
+          "issues": []
+        },
+        {
+          "day": 59,
+          "bible_raw": "Matt 4:12-25; Mark 1:16-20; Luke 5:1-11",
+          "sop_raw": "DA 244-251",
+          "bible_ref": "Matt 4:12-25; Mark 1:16-20; Luke 5:1-11",
+          "sop_ref": "DA 244-251",
+          "issues": []
+        },
+        {
+          "day": 60,
+          "bible_raw": "Mark 1:21-28; Luke 4:31-37",
+          "sop_raw": "DA 252-256",
+          "bible_ref": "Mark 1:21-28; Luke 4:31-37",
+          "sop_ref": "DA 252-256",
+          "issues": []
+        },
+        {
+          "day": 61,
+          "bible_raw": "Matt 8:14-17; Mark 1:29-39; Luke 4:38-44",
+          "sop_raw": "DA 257-261",
+          "bible_ref": "Matt 8:14-17; Mark 1:29-39; Luke 4:38-44",
+          "sop_ref": "DA 257-261",
+          "issues": []
+        },
+        {
+          "day": 62,
+          "bible_raw": "Matt 8:1-4; 9:32-34; Mark 1:40-45; Luke 5:12-16",
+          "sop_raw": "DA 262-266",
+          "bible_ref": "Matt 8:1-4; 9:32-34; Mark 1:40-45; Luke 5:12-16",
+          "sop_ref": "DA 262-266",
+          "issues": []
+        },
+        {
+          "day": 63,
+          "bible_raw": "Matt 9:1-8; Mark 2:1-12; Luke 5:17-26",
+          "sop_raw": "DA 267-271",
+          "bible_ref": "Matt 9:1-8; Mark 2:1-12; Luke 5:17-26",
+          "sop_ref": "DA 267-271",
+          "issues": []
+        },
+        {
+          "day": 64,
+          "bible_raw": "Matt 9:9-13; Mark 2:13-17; Luke 5:27-32",
+          "sop_raw": "DA 272-275e",
+          "bible_ref": "Matt 9:9-13; Mark 2:13-17; Luke 5:27-32",
+          "sop_ref": "DA 272-275e",
+          "issues": []
+        },
+        {
+          "day": 65,
+          "bible_raw": "Matt 9:14-17; Mark 2:18-22; Luke 5:33-39",
+          "sop_raw": "DA 275f-280",
+          "bible_ref": "Matt 9:14-17; Mark 2:18-22; Luke 5:33-39",
+          "sop_ref": "DA 275f-280",
+          "issues": []
+        },
+        {
+          "day": 66,
+          "bible_raw": "Matt 12:1-8; Mark 2:23-28; Luke 6:1-5",
+          "sop_raw": "DA 281-286b",
+          "bible_ref": "Matt 12:1-8; Mark 2:23-28; Luke 6:1-5",
+          "sop_ref": "DA 281-286b",
+          "issues": []
+        },
+        {
+          "day": 67,
+          "bible_raw": "Matt 12:9-21; Mark 3:1-12; Luke 6:6-11",
+          "sop_raw": "DA 286c-289",
+          "bible_ref": "Matt 12:9-21; Mark 3:1-12; Luke 6:6-11",
+          "sop_ref": "DA 286c-289",
+          "issues": []
+        },
+        {
+          "day": 68,
+          "bible_raw": "Mark 3:13-18; Luke 6:12-15",
+          "sop_raw": "DA 290-293b",
+          "bible_ref": "Mark 3:13-18; Luke 6:12-15",
+          "sop_ref": "DA 290-293b",
+          "issues": []
+        },
+        {
+          "day": 69,
+          "bible_raw": "Matt 8:18-22; Mark 3:19; Luke 6:16; 9:57-62",
+          "sop_raw": "DA 293c-297",
+          "bible_ref": "Matt 8:18-22; Mark 3:19; Luke 6:16; 9:57-62",
+          "sop_ref": "DA 293c-297",
+          "issues": []
+        },
+        {
+          "day": 70,
+          "bible_raw": "Matt 5:1-2; Luke 6:17-19",
+          "sop_raw": "DA 298-299c; MB vii, viii, 1-5",
+          "bible_ref": "Matt 5:1-2; Luke 6:17-19",
+          "sop_ref": "DA 298-299c; MB vii, viii, 1-5",
+          "issues": []
+        },
+        {
+          "day": 71,
+          "bible_raw": "Matt 5:3; Luke 6:20",
+          "sop_raw": "DA 299d-300b; MB 6-9b",
+          "bible_ref": "Matt 5:3; Luke 6:20",
+          "sop_ref": "DA 299d-300b; MB 6-9b",
+          "issues": []
+        },
+        {
+          "day": 72,
+          "bible_raw": "Matt 5:4; Luke 6:21b",
+          "sop_raw": "DA 300c-301c; MB 9c-13b",
+          "bible_ref": "Matt 5:4; Luke 6:21b",
+          "sop_ref": "DA 300c-301c; MB 9c-13b",
+          "issues": []
+        },
+        {
+          "day": 73,
+          "bible_raw": "Matt 5:5-6; Luke 6:21a",
+          "sop_raw": "DA 301d-302b; MB 13c-21c",
+          "bible_ref": "Matt 5:5-6; Luke 6:21a",
+          "sop_ref": "DA 301d-302b; MB 13c-21c",
+          "issues": []
+        },
+        {
+          "day": 74,
+          "bible_raw": "Matt 5:7-8",
+          "sop_raw": "DA 302c, d; MB 21d-27b",
+          "bible_ref": "Matt 5:7-8",
+          "sop_ref": "DA 302c, d; MB 21d-27b",
+          "issues": []
+        },
+        {
+          "day": 75,
+          "bible_raw": "Matt 5: 9-10",
+          "sop_raw": "DA 302e-305b; MB 27c-31a",
+          "bible_ref": "Matt 5: 9-10",
+          "sop_ref": "DA 302e-305b; MB 27c-31a",
+          "issues": []
+        },
+        {
+          "day": 76,
+          "bible_raw": "Matt 5:11-13; Luke 6:22-26",
+          "sop_raw": "DA 305c-306e; MB 31b-38b",
+          "bible_ref": "Matt 5:11-13; Luke 6:22-26",
+          "sop_ref": "DA 305c-306e; MB 31b-38b",
+          "issues": []
+        },
+        {
+          "day": 77,
+          "bible_raw": "Matt 5:14-16",
+          "sop_raw": "DA 306f-307b; MB 38c-44",
+          "bible_ref": "Matt 5:14-16",
+          "sop_ref": "DA 306f-307b; MB 38c-44",
+          "issues": []
+        },
+        {
+          "day": 78,
+          "bible_raw": "Matt 5:17-18",
+          "sop_raw": "DA 307c-310a; MB 45-51b",
+          "bible_ref": "Matt 5:17-18",
+          "sop_ref": "DA 307c-310a; MB 45-51b",
+          "issues": []
+        },
+        {
+          "day": 79,
+          "bible_raw": "Matt 5:19-24",
+          "sop_raw": "DA 310b-311b; MB 51c-59c",
+          "bible_ref": "Matt 5:19-24",
+          "sop_ref": "DA 310b-311b; MB 51c-59c",
+          "issues": []
+        },
+        {
+          "day": 80,
+          "bible_raw": "Matt 5:25-32; 19:1-12; Mark 10:1-12",
+          "sop_raw": "MB 59d-65",
+          "bible_ref": "Matt 5:25-32; 19:1-12; Mark 10:1-12",
+          "sop_ref": "MB 59d-65",
+          "issues": []
+        },
+        {
+          "day": 81,
+          "bible_raw": "Matt 5:33-42; Luke 6:29-30",
+          "sop_raw": "MB 66-73a",
+          "bible_ref": "Matt 5:33-42; Luke 6:29-30",
+          "sop_ref": "MB 66-73a",
+          "issues": []
+        },
+        {
+          "day": 82,
+          "bible_raw": "Matt 5:43-48; Luke 6:27-28, 31-36",
+          "sop_raw": "DA 311c-312a; MB 73b-78",
+          "bible_ref": "Matt 5:43-48; Luke 6:27-28, 31-36",
+          "sop_ref": "DA 311c-312a; MB 73b-78",
+          "issues": []
+        },
+        {
+          "day": 83,
+          "bible_raw": "Matt 6:1-8",
+          "sop_raw": "DA 312b, c; MB 79-87a",
+          "bible_ref": "Matt 6:1-8",
+          "sop_ref": "DA 312b, c; MB 79-87a",
+          "issues": []
+        },
+        {
+          "day": 84,
+          "bible_raw": "Matt 6:16-24; Luke 12:32-34",
+          "sop_raw": "DA 312d-313b; MB 87b-95b",
+          "bible_ref": "Matt 6:16-24; Luke 12:32-34",
+          "sop_ref": "DA 312d-313b; MB 87b-95b",
+          "issues": []
+        },
+        {
+          "day": 85,
+          "bible_raw": "Matt 6:25-34; Luke 12:22-31",
+          "sop_raw": "DA 313c-e; MB 95c-101",
+          "bible_ref": "Matt 6:25-34; Luke 12:22-31",
+          "sop_ref": "DA 313c-e; MB 95c-101",
+          "issues": []
+        },
+        {
+          "day": 86,
+          "bible_raw": "Matt 6:9-10; Luke 11:1-2",
+          "sop_raw": "MB 102-110a",
+          "bible_ref": "Matt 6:9-10; Luke 11:1-2",
+          "sop_ref": "MB 102-110a",
+          "issues": []
+        },
+        {
+          "day": 87,
+          "bible_raw": "Matt 6:11-12; Luke 11:3-4",
+          "sop_raw": "MB 110b-116b",
+          "bible_ref": "Matt 6:11-12; Luke 11:3-4",
+          "sop_ref": "MB 110b-116b",
+          "issues": []
+        },
+        {
+          "day": 88,
+          "bible_raw": "Matt 6:13-15",
+          "sop_raw": "MB 116c-122",
+          "bible_ref": "Matt 6:13-15",
+          "sop_ref": "MB 116c-122",
+          "issues": []
+        },
+        {
+          "day": 89,
+          "bible_raw": "Matt 7:1-5; Luke 6:37, 41-42",
+          "sop_raw": "DA 314a; MB 123-129a",
+          "bible_ref": "Matt 7:1-5; Luke 6:37, 41-42",
+          "sop_ref": "DA 314a; MB 123-129a",
+          "issues": []
+        },
+        {
+          "day": 90,
+          "bible_raw": "Matt 7:6-11; Luke 6:38-40",
+          "sop_raw": "MB 129b-134a",
+          "bible_ref": "Matt 7:6-11; Luke 6:38-40",
+          "sop_ref": "MB 129b-134a",
+          "issues": []
+        },
+        {
+          "day": 91,
+          "bible_raw": "Matt 7:12-14",
+          "sop_raw": "MB 134b-141a",
+          "bible_ref": "Matt 7:12-14",
+          "sop_ref": "MB 134b-141a",
+          "issues": []
+        },
+        {
+          "day": 92,
+          "bible_raw": "Matt 7:15-23; Luke 6:43-45; 13:24",
+          "sop_raw": "DA 314b; MB 141b-147a",
+          "bible_ref": "Matt 7:15-23; Luke 6:43-45; 13:24",
+          "sop_ref": "DA 314b; MB 141b-147a",
+          "issues": []
+        },
+        {
+          "day": 93,
+          "bible_raw": "Matt 7:24-29; Luke 6:46-49",
+          "sop_raw": "DA 314c,d; MB 147b-152",
+          "bible_ref": "Matt 7:24-29; Luke 6:46-49",
+          "sop_ref": "DA 314c,d; MB 147b-152",
+          "issues": []
+        },
+        {
+          "day": 94,
+          "bible_raw": "Matt 8:5-13; Luke 7:1-17",
+          "sop_raw": "DA 315-320",
+          "bible_ref": "Matt 8:5-13; Luke 7:1-17",
+          "sop_ref": "DA 315-320",
+          "issues": []
+        },
+        {
+          "day": 95,
+          "bible_raw": "",
+          "sop_raw": "COL 17-27",
+          "bible_ref": "",
+          "sop_ref": "COL 17-27",
+          "issues": []
+        },
+        {
+          "day": 96,
+          "bible_raw": "Matt 13:1-17; Mark 4:1-13; Luke 8:1-11",
+          "sop_raw": "COL 33-37a",
+          "bible_ref": "Matt 13:1-17; Mark 4:1-13; Luke 8:1-11",
+          "sop_ref": "COL 33-37a",
+          "issues": []
+        },
+        {
+          "day": 97,
+          "bible_raw": "Mark 4:14",
+          "sop_raw": "COL 37b-43b",
+          "bible_ref": "Mark 4:14",
+          "sop_ref": "COL 37b-43b",
+          "issues": []
+        },
+        {
+          "day": 98,
+          "bible_raw": "Matt 13:18-21; Mark 4:15-17; Luke 8:12-13",
+          "sop_raw": "COL 43c-50b",
+          "bible_ref": "Matt 13:18-21; Mark 4:15-17; Luke 8:12-13",
+          "sop_ref": "COL 43c-50b",
+          "issues": []
+        },
+        {
+          "day": 99,
+          "bible_raw": "Matt 13:22; Mark 4:18-19; Luke 8:14",
+          "sop_raw": "COL 50c-56a",
+          "bible_ref": "Matt 13:22; Mark 4:18-19; Luke 8:14",
+          "sop_ref": "COL 50c-56a",
+          "issues": []
+        },
+        {
+          "day": 100,
+          "bible_raw": "Matt 13:23; Mark 4:20-25; Luke 8:15-18",
+          "sop_raw": "COL 56b-61",
+          "bible_ref": "Matt 13:23; Mark 4:20-25; Luke 8:15-18",
+          "sop_ref": "COL 56b-61",
+          "issues": []
+        },
+        {
+          "day": 101,
+          "bible_raw": "Mark 4:26-29",
+          "sop_raw": "COL 62-69",
+          "bible_ref": "Mark 4:26-29",
+          "sop_ref": "COL 62-69",
+          "issues": []
+        },
+        {
+          "day": 102,
+          "bible_raw": "Matt 13:24-30, 34-43",
+          "sop_raw": "COL 70-75",
+          "bible_ref": "Matt 13:24-30, 34-43",
+          "sop_ref": "COL 70-75",
+          "issues": []
+        },
+        {
+          "day": 103,
+          "bible_raw": "Matt 13:31-32; Mark 4:30-34; Luke 13:18-19",
+          "sop_raw": "COL 76-79",
+          "bible_ref": "Matt 13:31-32; Mark 4:30-34; Luke 13:18-19",
+          "sop_ref": "COL 76-79",
+          "issues": []
+        },
+        {
+          "day": 104,
+          "bible_raw": "",
+          "sop_raw": "COL 80-89",
+          "bible_ref": "",
+          "sop_ref": "COL 80-89",
+          "issues": []
+        },
+        {
+          "day": 105,
+          "bible_raw": "Matt 13:33; Luke 13:20-21",
+          "sop_raw": "COL 95-102",
+          "bible_ref": "Matt 13:33; Luke 13:20-21",
+          "sop_ref": "COL 95-102",
+          "issues": []
+        },
+        {
+          "day": 106,
+          "bible_raw": "Matt 13:44",
+          "sop_raw": "COL 103-108a",
+          "bible_ref": "Matt 13:44",
+          "sop_ref": "COL 103-108a",
+          "issues": []
+        },
+        {
+          "day": 107,
+          "bible_raw": "",
+          "sop_raw": "COL 108b-114",
+          "bible_ref": "",
+          "sop_ref": "COL 108b-114",
+          "issues": []
+        },
+        {
+          "day": 108,
+          "bible_raw": "Matt 13:45-50",
+          "sop_raw": "COL 115-123",
+          "bible_ref": "Matt 13:45-50",
+          "sop_ref": "COL 115-123",
+          "issues": []
+        },
+        {
+          "day": 109,
+          "bible_raw": "Matt 13:51-52",
+          "sop_raw": "COL 124-129c",
+          "bible_ref": "Matt 13:51-52",
+          "sop_ref": "COL 124-129c",
+          "issues": []
+        },
+        {
+          "day": 110,
+          "bible_raw": "",
+          "sop_raw": "COL 129d-134",
+          "bible_ref": "",
+          "sop_ref": "COL 129d-134",
+          "issues": []
+        },
+        {
+          "day": 111,
+          "bible_raw": "Matt 12:22-35; Mark 3:20-27; Luke 11:14-23",
+          "sop_raw": "DA 321-323a",
+          "bible_ref": "Matt 12:22-35; Mark 3:20-27; Luke 11:14-23",
+          "sop_ref": "DA 321-323a",
+          "issues": []
+        },
+        {
+          "day": 112,
+          "bible_raw": "Matt 12:26-50; Mark 3:28-35; Luke 8:19-21; 11:24-36",
+          "sop_raw": "DA 323b-327",
+          "bible_ref": "Matt 12:26-50; Mark 3:28-35; Luke 8:19-21; 11:24-36",
+          "sop_ref": "DA 323b-327",
+          "issues": []
+        },
+        {
+          "day": 113,
+          "bible_raw": "Matt 11:25-30",
+          "sop_raw": "DA 328-332",
+          "bible_ref": "Matt 11:25-30",
+          "sop_ref": "DA 328-332",
+          "issues": []
+        },
+        {
+          "day": 114,
+          "bible_raw": "Matt 8:23-27; Mark 4:35-41; Luke 8:22-25",
+          "sop_raw": "DA 333-337a",
+          "bible_ref": "Matt 8:23-27; Mark 4:35-41; Luke 8:22-25",
+          "sop_ref": "DA 333-337a",
+          "issues": []
+        },
+        {
+          "day": 115,
+          "bible_raw": "Matt 8:28-34; Mark 5:1-20; Luke 8:26-39",
+          "sop_raw": "DA 337b-341",
+          "bible_ref": "Matt 8:28-34; Mark 5:1-20; Luke 8:26-39",
+          "sop_ref": "DA 337b-341",
+          "issues": []
+        },
+        {
+          "day": 116,
+          "bible_raw": "Matt 9:18-19, 23-31; Mark 5:21-24, 35-43; Luke 8:40-42, 48-56",
+          "sop_raw": "DA 342-343d",
+          "bible_ref": "Matt 9:18-19, 23-31; Mark 5:21-24, 35-43; Luke 8:40-42, 48-56",
+          "sop_ref": "DA 342-343d",
+          "issues": []
+        },
+        {
+          "day": 117,
+          "bible_raw": "Matt 9:20-22; Mark 5:25-34; Luke 8:43-47; 17:11-19",
+          "sop_raw": "DA 343e-348",
+          "bible_ref": "Matt 9:20-22; Mark 5:25-34; Luke 8:43-47; 17:11-19",
+          "sop_ref": "DA 343e-348",
+          "issues": []
+        },
+        {
+          "day": 118,
+          "bible_raw": "Matt 10:1-16; Mark 6:7-13; Luke 9:1-6",
+          "sop_raw": "DA 349-353",
+          "bible_ref": "Matt 10:1-16; Mark 6:7-13; Luke 9:1-6",
+          "sop_ref": "DA 349-353",
+          "issues": []
+        },
+        {
+          "day": 119,
+          "bible_raw": "Matt 10:17-42",
+          "sop_raw": "DA 354-358",
+          "bible_ref": "Matt 10:17-42",
+          "sop_ref": "DA 354-358",
+          "issues": []
+        },
+        {
+          "day": 120,
+          "bible_raw": "Matt 9:35-38; 14:1-2; Mark 6:14-16, 30-32; Luke 9:7-10",
+          "sop_raw": "DA 359-363",
+          "bible_ref": "Matt 9:35-38; 14:1-2; Mark 6:14-16, 30-32; Luke 9:7-10",
+          "sop_ref": "DA 359-363",
+          "issues": []
+        },
+        {
+          "day": 121,
+          "bible_raw": "Matt 14:13-21; Mark 6:33-44; Luke 9:11-17; John 6:1-13",
+          "sop_raw": "DA 364-366a",
+          "bible_ref": "Matt 14:13-21; Mark 6:33-44; Luke 9:11-17; John 6:1-13",
+          "sop_ref": "DA 364-366a",
+          "issues": []
+        },
+        {
+          "day": 122,
+          "bible_raw": "",
+          "sop_raw": "DA 366b-371",
+          "bible_ref": "",
+          "sop_ref": "DA 366b-371",
+          "issues": []
+        },
+        {
+          "day": 123,
+          "bible_raw": "Matt 14:22-23; Mark 6:45-46; John 6:14-17",
+          "sop_raw": "DA 377-380a",
+          "bible_ref": "Matt 14:22-23; Mark 6:45-46; John 6:14-17",
+          "sop_ref": "DA 377-380a",
+          "issues": []
+        },
+        {
+          "day": 124,
+          "bible_raw": "Matt 14:24-33; Mark 6:47-53; John 6:18-21",
+          "sop_raw": "DA 380b-382",
+          "bible_ref": "Matt 14:24-33; Mark 6:47-53; John 6:18-21",
+          "sop_ref": "DA 380b-382",
+          "issues": []
+        },
+        {
+          "day": 125,
+          "bible_raw": "Matt 14:34-36; Mark 6:54-56; John 6:22-42",
+          "sop_raw": "DA 383-387d",
+          "bible_ref": "Matt 14:34-36; Mark 6:54-56; John 6:22-42",
+          "sop_ref": "DA 383-387d",
+          "issues": []
+        },
+        {
+          "day": 126,
+          "bible_raw": "John 6:43-63",
+          "sop_raw": "DA 387e-391b",
+          "bible_ref": "John 6:43-63",
+          "sop_ref": "DA 387e-391b",
+          "issues": []
+        },
+        {
+          "day": 127,
+          "bible_raw": "John 6:64-71",
+          "sop_raw": "DA 391c-394",
+          "bible_ref": "John 6:64-71",
+          "sop_ref": "DA 391c-394",
+          "issues": []
+        },
+        {
+          "day": 128,
+          "bible_raw": "Matt 15:1-7; Mark 7:1-8; Luke 11:37-38",
+          "sop_raw": "DA 395-397d",
+          "bible_ref": "Matt 15:1-7; Mark 7:1-8; Luke 11:37-38",
+          "sop_ref": "DA 395-397d",
+          "issues": []
+        },
+        {
+          "day": 129,
+          "bible_raw": "Matt 15:8-20; Mark 7:9-23; Luke 11:39-54",
+          "sop_raw": "DA 397e-398",
+          "bible_ref": "Matt 15:8-20; Mark 7:9-23; Luke 11:39-54",
+          "sop_ref": "DA 397e-398",
+          "issues": []
+        },
+        {
+          "day": 130,
+          "bible_raw": "Matt 15:21-28; Mark 7:24-30",
+          "sop_raw": "DA 399-403",
+          "bible_ref": "Matt 15:21-28; Mark 7:24-30",
+          "sop_ref": "DA 399-403",
+          "issues": []
+        },
+        {
+          "day": 131,
+          "bible_raw": "Matt 15:29-16:4; Mark 7:31-8:13",
+          "sop_raw": "DA 404-407c",
+          "bible_ref": "Matt 15:29-16:4; Mark 7:31-8:13",
+          "sop_ref": "DA 404-407c",
+          "issues": []
+        },
+        {
+          "day": 132,
+          "bible_raw": "Matt 16:5-12; Mark 8:14-26",
+          "sop_raw": "DA 407d-409",
+          "bible_ref": "Matt 16:5-12; Mark 8:14-26",
+          "sop_ref": "DA 407d-409",
+          "issues": []
+        },
+        {
+          "day": 133,
+          "bible_raw": "Matt 16:13-20; Mark 8:27-30; Luke 9:18-21",
+          "sop_raw": "DA 410-414",
+          "bible_ref": "Matt 16:13-20; Mark 8:27-30; Luke 9:18-21",
+          "sop_ref": "DA 410-414",
+          "issues": []
+        },
+        {
+          "day": 134,
+          "bible_raw": "Matt 16:21-28; Mark 8:31-9:1; Luke 9:22-27",
+          "sop_raw": "DA 415-418",
+          "bible_ref": "Matt 16:21-28; Mark 8:31-9:1; Luke 9:22-27",
+          "sop_ref": "DA 415-418",
+          "issues": []
+        },
+        {
+          "day": 135,
+          "bible_raw": "Matt 17:1-13; Mark 9:2-13; Luke 9:28-36",
+          "sop_raw": "DA 419-425",
+          "bible_ref": "Matt 17:1-13; Mark 9:2-13; Luke 9:28-36",
+          "sop_ref": "DA 419-425",
+          "issues": []
+        },
+        {
+          "day": 136,
+          "bible_raw": "Matt 17:14-17; Mark 9:14-20; Luke 9:37-41",
+          "sop_raw": "DA 426-428d",
+          "bible_ref": "Matt 17:14-17; Mark 9:14-20; Luke 9:37-41",
+          "sop_ref": "DA 426-428d",
+          "issues": []
+        },
+        {
+          "day": 137,
+          "bible_raw": "Matt 17:18-21; Mark 9:21-29; Luke 9:42-45",
+          "sop_raw": "DA 428e-431",
+          "bible_ref": "Matt 17:18-21; Mark 9:21-29; Luke 9:42-45",
+          "sop_ref": "DA 428e-431",
+          "issues": []
+        },
+        {
+          "day": 138,
+          "bible_raw": "Matt 17:22-27; Mark 9:30-32",
+          "sop_raw": "DA 432-434e",
+          "bible_ref": "Matt 17:22-27; Mark 9:30-32",
+          "sop_ref": "DA 432-434e",
+          "issues": []
+        },
+        {
+          "day": 139,
+          "bible_raw": "Matt 18:1-5; Mark 9:33-40; Luke 9:46-50",
+          "sop_raw": "DA 434f-438b",
+          "bible_ref": "Matt 18:1-5; Mark 9:33-40; Luke 9:46-50",
+          "sop_ref": "DA 434f-438b",
+          "issues": []
+        },
+        {
+          "day": 140,
+          "bible_raw": "Matt 18:6-20; Mark 9:41-50",
+          "sop_raw": "DA 438c-442",
+          "bible_ref": "Matt 18:6-20; Mark 9:41-50",
+          "sop_ref": "DA 438c-442",
+          "issues": []
+        },
+        {
+          "day": 141,
+          "bible_raw": "Matt 18:21-35",
+          "sop_raw": "COL 243-251",
+          "bible_ref": "Matt 18:21-35",
+          "sop_ref": "COL 243-251",
+          "issues": []
+        },
+        {
+          "day": 142,
+          "bible_raw": "John 7:1-5",
+          "sop_raw": "DA 447-450",
+          "bible_ref": "John 7:1-5",
+          "sop_ref": "DA 447-450",
+          "issues": []
+        },
+        {
+          "day": 143,
+          "bible_raw": "John 7:6-15, 37-39",
+          "sop_raw": "DA 451-454",
+          "bible_ref": "John 7:6-15, 37-39",
+          "sop_ref": "DA 451-454",
+          "issues": []
+        },
+        {
+          "day": 144,
+          "bible_raw": "John 7:16-36",
+          "sop_raw": "DA 455-458",
+          "bible_ref": "John 7:16-36",
+          "sop_ref": "DA 455-458",
+          "issues": []
+        },
+        {
+          "day": 145,
+          "bible_raw": "John 7:40-8:11",
+          "sop_raw": "DA 459-462",
+          "bible_ref": "John 7:40-8:11",
+          "sop_ref": "DA 459-462",
+          "issues": []
+        },
+        {
+          "day": 146,
+          "bible_raw": "John 8:12-29",
+          "sop_raw": "DA 463-465",
+          "bible_ref": "John 8:12-29",
+          "sop_ref": "DA 463-465",
+          "issues": []
+        },
+        {
+          "day": 147,
+          "bible_raw": "John 8:30-59; 10:31-42",
+          "sop_raw": "DA 466-470c",
+          "bible_ref": "John 8:30-59; 10:31-42",
+          "sop_ref": "DA 466-470c",
+          "issues": []
+        },
+        {
+          "day": 148,
+          "bible_raw": "John 9:1-25",
+          "sop_raw": "DA 470d-473d",
+          "bible_ref": "John 9:1-25",
+          "sop_ref": "DA 470d-473d",
+          "issues": []
+        },
+        {
+          "day": 149,
+          "bible_raw": "John 9:26-41",
+          "sop_raw": "DA 473e-475",
+          "bible_ref": "John 9:26-41",
+          "sop_ref": "DA 473e-475",
+          "issues": []
+        },
+        {
+          "day": 150,
+          "bible_raw": "John 10:1-30",
+          "sop_raw": "DA 476-478d",
+          "bible_ref": "John 10:1-30",
+          "sop_ref": "DA 476-478d",
+          "issues": []
+        },
+        {
+          "day": 151,
+          "bible_raw": "",
+          "sop_raw": "DA 478e-484",
+          "bible_ref": "",
+          "sop_ref": "DA 478e-484",
+          "issues": []
+        },
+        {
+          "day": 152,
+          "bible_raw": "Luke 9:51-56; 10:1-16",
+          "sop_raw": "DA 485-490a",
+          "bible_ref": "Luke 9:51-56; 10:1-16",
+          "sop_ref": "DA 485-490a",
+          "issues": []
+        },
+        {
+          "day": 153,
+          "bible_raw": "Luke 10:17-24",
+          "sop_raw": "DA 490b-496",
+          "bible_ref": "Luke 10:17-24",
+          "sop_ref": "DA 490b-496",
+          "issues": []
+        },
+        {
+          "day": 154,
+          "bible_raw": "Luke 10:25-32",
+          "sop_raw": "COL 376-379c; DA 497-503a",
+          "bible_ref": "Luke 10:25-32",
+          "sop_ref": "COL 376-379c; DA 497-503a",
+          "issues": []
+        },
+        {
+          "day": 155,
+          "bible_raw": "Luke 10:33-37",
+          "sop_raw": "COL 379d-382c; DA 503b-505",
+          "bible_ref": "Luke 10:33-37",
+          "sop_ref": "COL 379d-382c; DA 503b-505",
+          "issues": []
+        },
+        {
+          "day": 156,
+          "bible_raw": "",
+          "sop_raw": "COL 382d-389",
+          "bible_ref": "",
+          "sop_ref": "COL 382d-389",
+          "issues": []
+        },
+        {
+          "day": 157,
+          "bible_raw": "Luke 11:5-13",
+          "sop_raw": "COL 139-144b",
+          "bible_ref": "Luke 11:5-13",
+          "sop_ref": "COL 139-144b",
+          "issues": []
+        },
+        {
+          "day": 158,
+          "bible_raw": "",
+          "sop_raw": "COL 144c-149",
+          "bible_ref": "",
+          "sop_ref": "COL 144c-149",
+          "issues": []
+        },
+        {
+          "day": 159,
+          "bible_raw": "Luke 12:1-21",
+          "sop_raw": "COL 252-259",
+          "bible_ref": "Luke 12:1-21",
+          "sop_ref": "COL 252-259",
+          "issues": []
+        },
+        {
+          "day": 160,
+          "bible_raw": "Luke 12:49-13:9",
+          "sop_raw": "COL 212-218",
+          "bible_ref": "Luke 12:49-13:9",
+          "sop_ref": "COL 212-218",
+          "issues": []
+        },
+        {
+          "day": 161,
+          "bible_raw": "Luke 13:10-17, 22-35; Luke 14:1-20",
+          "sop_raw": "COL 219-225b",
+          "bible_ref": "Luke 13:10-17, 22-35; Luke 14:1-20",
+          "sop_ref": "COL 219-225b",
+          "issues": []
+        },
+        {
+          "day": 162,
+          "bible_raw": "Luke 14:21-24",
+          "sop_raw": "COL 225c-231",
+          "bible_ref": "Luke 14:21-24",
+          "sop_ref": "COL 225c-231",
+          "issues": []
+        },
+        {
+          "day": 163,
+          "bible_raw": "",
+          "sop_raw": "COL 232-237",
+          "bible_ref": "",
+          "sop_ref": "COL 232-237",
+          "issues": []
+        },
+        {
+          "day": 164,
+          "bible_raw": "Luke 14:25-35; Luke 15:1-7",
+          "sop_raw": "COL 185-192c",
+          "bible_ref": "Luke 14:25-35; Luke 15:1-7",
+          "sop_ref": "COL 185-192c",
+          "issues": []
+        },
+        {
+          "day": 165,
+          "bible_raw": "Luke 15:8-10",
+          "sop_raw": "COL 192d-197",
+          "bible_ref": "Luke 15:8-10",
+          "sop_ref": "COL 192d-197",
+          "issues": []
+        },
+        {
+          "day": 166,
+          "bible_raw": "Luke 15:11-20",
+          "sop_raw": "COL 198-203b",
+          "bible_ref": "Luke 15:11-20",
+          "sop_ref": "COL 198-203b",
+          "issues": []
+        },
+        {
+          "day": 167,
+          "bible_raw": "Luke 15:21-32",
+          "sop_raw": "COL 203c-211",
+          "bible_ref": "Luke 15:21-32",
+          "sop_ref": "COL 203c-211",
+          "issues": []
+        },
+        {
+          "day": 168,
+          "bible_raw": "Luke 16:1-9",
+          "sop_raw": "COL 366-371a",
+          "bible_ref": "Luke 16:1-9",
+          "sop_ref": "COL 366-371a",
+          "issues": []
+        },
+        {
+          "day": 169,
+          "bible_raw": "Luke 16:10-18",
+          "sop_raw": "COL 371b-375",
+          "bible_ref": "Luke 16:10-18",
+          "sop_ref": "COL 371b-375",
+          "issues": []
+        },
+        {
+          "day": 170,
+          "bible_raw": "Luke 16:19-31",
+          "sop_raw": "COL 160-165d",
+          "bible_ref": "Luke 16:19-31",
+          "sop_ref": "COL 160-165d",
+          "issues": [
+            {
+              "code": "end_letter_clamped",
+              "detail": "COL 160-165d: end letter d past page 165's last paragraph (a-c); resolver clamps to last on page"
+            }
+          ]
+        },
+        {
+          "day": 171,
+          "bible_raw": "",
+          "sop_raw": "COL 265e-271",
+          "bible_ref": "",
+          "sop_ref": "COL 265e-271",
+          "issues": []
+        },
+        {
+          "day": 172,
+          "bible_raw": "Luke 17:1-10; 17:20-22",
+          "sop_raw": "DA 506-510",
+          "bible_ref": "Luke 17:1-10; 17:20-22",
+          "sop_ref": "DA 506-510",
+          "issues": []
+        },
+        {
+          "day": 173,
+          "bible_raw": "Luke 18:1-8",
+          "sop_raw": "COL 164-171c",
+          "bible_ref": "Luke 18:1-8",
+          "sop_ref": "COL 164-171c",
+          "issues": []
+        },
+        {
+          "day": 174,
+          "bible_raw": "",
+          "sop_raw": "COL 171d-180",
+          "bible_ref": "",
+          "sop_ref": "COL 171d-180",
+          "issues": []
+        },
+        {
+          "day": 175,
+          "bible_raw": "Luke 18:9-14",
+          "sop_raw": "COL 150-156",
+          "bible_ref": "Luke 18:9-14",
+          "sop_ref": "COL 150-156",
+          "issues": []
+        },
+        {
+          "day": 176,
+          "bible_raw": "",
+          "sop_raw": "COL 157-163",
+          "bible_ref": "",
+          "sop_ref": "COL 157-163",
+          "issues": []
+        },
+        {
+          "day": 177,
+          "bible_raw": "Matt 19:13-15; Mark 10:13-16; Luke 18:15-17",
+          "sop_raw": "DA 511-517",
+          "bible_ref": "Matt 19:13-15; Mark 10:13-16; Luke 18:15-17",
+          "sop_ref": "DA 511-517",
+          "issues": []
+        },
+        {
+          "day": 178,
+          "bible_raw": "Matt 19:16-22; Mark 10:17-22: Luke 18:18-23",
+          "sop_raw": "DA 518-523; COL 390-393a",
+          "bible_ref": "Matt 19:16-22; Mark 10:17-22: Luke 18:18-23",
+          "sop_ref": "DA 518-523; COL 390-393a",
+          "issues": []
+        },
+        {
+          "day": 179,
+          "bible_raw": "Matt 19:23-30; Mark 10:23-31; Luke 18:24-30",
+          "sop_raw": "COL 393b-396a",
+          "bible_ref": "Matt 19:23-30; Mark 10:23-31; Luke 18:24-30",
+          "sop_ref": "COL 393b-396a",
+          "issues": []
+        },
+        {
+          "day": 180,
+          "bible_raw": "Matt 20:1-16",
+          "sop_raw": "COL 396b-404",
+          "bible_ref": "Matt 20:1-16",
+          "sop_ref": "COL 396b-404",
+          "issues": []
+        },
+        {
+          "day": 181,
+          "bible_raw": "Luke 10:38-42; John 11:1-16",
+          "sop_raw": "DA 524-529a",
+          "bible_ref": "Luke 10:38-42; John 11:1-16",
+          "sop_ref": "DA 524-529a",
+          "issues": []
+        },
+        {
+          "day": 182,
+          "bible_raw": "John 11:17-37",
+          "sop_raw": "DA 529b-534a",
+          "bible_ref": "John 11:17-37",
+          "sop_ref": "DA 529b-534a",
+          "issues": []
+        },
+        {
+          "day": 183,
+          "bible_raw": "John 11:38-44",
+          "sop_raw": "DA 534b-536",
+          "bible_ref": "John 11:38-44",
+          "sop_ref": "DA 534b-536",
+          "issues": []
+        },
+        {
+          "day": 184,
+          "bible_raw": "John 11:45-54",
+          "sop_raw": "DA 537-542",
+          "bible_ref": "John 11:45-54",
+          "sop_ref": "DA 537-542",
+          "issues": []
+        },
+        {
+          "day": 185,
+          "bible_raw": "Matt 20:17-28; Mark 10:32-45; Luke 18:31-34",
+          "sop_raw": "DA 547-551",
+          "bible_ref": "Matt 20:17-28; Mark 10:32-45; Luke 18:31-34",
+          "sop_ref": "DA 547-551",
+          "issues": []
+        },
+        {
+          "day": 186,
+          "bible_raw": "Matt 20:29-34; Mark 10:46-52; Luke 18:35-43; 19:1-10",
+          "sop_raw": "DA 552-556",
+          "bible_ref": "Matt 20:29-34; Mark 10:46-52; Luke 18:35-43; 19:1-10",
+          "sop_ref": "DA 552-556",
+          "issues": []
+        },
+        {
+          "day": 187,
+          "bible_raw": "Matt 25:14-16; Luke 19: 11-14",
+          "sop_raw": "COL 325-333a",
+          "bible_ref": "Matt 25:14-16; Luke 19: 11-14",
+          "sop_ref": "COL 325-333a",
+          "issues": []
+        },
+        {
+          "day": 188,
+          "bible_raw": "",
+          "sop_raw": "COL 333b-339a",
+          "bible_ref": "",
+          "sop_ref": "COL 333b-339a",
+          "issues": []
+        },
+        {
+          "day": 189,
+          "bible_raw": "",
+          "sop_raw": "COL 339b-346a",
+          "bible_ref": "",
+          "sop_ref": "COL 339b-346a",
+          "issues": []
+        },
+        {
+          "day": 190,
+          "bible_raw": "",
+          "sop_raw": "COL 346b-353a",
+          "bible_ref": "",
+          "sop_ref": "COL 346b-353a",
+          "issues": []
+        },
+        {
+          "day": 191,
+          "bible_raw": "Matt 25:17-18",
+          "sop_raw": "COL 353b-360d",
+          "bible_ref": "Matt 25:17-18",
+          "sop_ref": "COL 353b-360d",
+          "issues": []
+        },
+        {
+          "day": 192,
+          "bible_raw": "Matt 25:19-30; Luke 19:15-28",
+          "sop_raw": "COL 360e-365",
+          "bible_ref": "Matt 25:19-30; Luke 19:15-28",
+          "sop_ref": "COL 360e-365",
+          "issues": []
+        },
+        {
+          "day": 193,
+          "bible_raw": "Matt 26:6-9; Mark 14:3-5; Luke 7:36-38; John 11:55-12:6",
+          "sop_raw": "DA 557-560a",
+          "bible_ref": "Matt 26:6-9; Mark 14:3-5; Luke 7:36-38; John 11:55-12:6",
+          "sop_ref": "DA 557-560a",
+          "issues": []
+        },
+        {
+          "day": 194,
+          "bible_raw": "Matt 26:10-13; Mark 14:6-11; John 12:7-11",
+          "sop_raw": "DA 560b-566a",
+          "bible_ref": "Matt 26:10-13; Mark 14:6-11; John 12:7-11",
+          "sop_ref": "DA 560b-566a",
+          "issues": []
+        },
+        {
+          "day": 195,
+          "bible_raw": "Luke 7:39-50",
+          "sop_raw": "DA 566b-568",
+          "bible_ref": "Luke 7:39-50",
+          "sop_ref": "DA 566b-568",
+          "issues": []
+        },
+        {
+          "day": 196,
+          "bible_raw": "Matt 21:1-9; Mark 11:1-10; Luke 19:29-40; John 12:12-19",
+          "sop_raw": "DA 569-575a",
+          "bible_ref": "Matt 21:1-9; Mark 11:1-10; Luke 19:29-40; John 12:12-19",
+          "sop_ref": "DA 569-575a",
+          "issues": []
+        },
+        {
+          "day": 197,
+          "bible_raw": "Matt 21:10-11; Luke 19:41-44",
+          "sop_raw": "DA 575b-579",
+          "bible_ref": "Matt 21:10-11; Luke 19:41-44",
+          "sop_ref": "DA 575b-579",
+          "issues": []
+        },
+        {
+          "day": 198,
+          "bible_raw": "Matt 21:17-20; Mark 11:11-14, 20-21",
+          "sop_raw": "DA 580-582c",
+          "bible_ref": "Matt 21:17-20; Mark 11:11-14, 20-21",
+          "sop_ref": "DA 580-582c",
+          "issues": []
+        },
+        {
+          "day": 199,
+          "bible_raw": "Matt 21:21-22; Mark 11:22-26",
+          "sop_raw": "DA 582d-588",
+          "bible_ref": "Matt 21:21-22; Mark 11:22-26",
+          "sop_ref": "DA 582d-588",
+          "issues": []
+        },
+        {
+          "day": 200,
+          "bible_raw": "Matt 21:12-16; Mark 11:15-19; Luke 19:45-48",
+          "sop_raw": "DA 589-593b",
+          "bible_ref": "Matt 21:12-16; Mark 11:15-19; Luke 19:45-48",
+          "sop_ref": "DA 589-593b",
+          "issues": []
+        },
+        {
+          "day": 201,
+          "bible_raw": "Matt 21:23-31; Mark 11:27-33; Luke 20:1-8",
+          "sop_raw": "COL 272-275b; DA 593c-594d",
+          "bible_ref": "Matt 21:23-31; Mark 11:27-33; Luke 20:1-8",
+          "sop_ref": "COL 272-275b; DA 593c-594d",
+          "issues": []
+        },
+        {
+          "day": 202,
+          "bible_raw": "Matt 21:32",
+          "sop_raw": "COL 275c-278c; DA 594e-596a",
+          "bible_ref": "Matt 21:32",
+          "sop_ref": "COL 275c-278c; DA 594e-596a",
+          "issues": []
+        },
+        {
+          "day": 203,
+          "bible_raw": "",
+          "sop_raw": "COL 278d-283",
+          "bible_ref": "",
+          "sop_ref": "COL 278d-283",
+          "issues": []
+        },
+        {
+          "day": 204,
+          "bible_raw": "Matt 21:33; Mark 12:1; Luke 20:9",
+          "sop_raw": "COL 284-289b",
+          "bible_ref": "Matt 21:33; Mark 12:1; Luke 20:9",
+          "sop_ref": "COL 284-289b",
+          "issues": []
+        },
+        {
+          "day": 205,
+          "bible_raw": "Matt 21:34-36; Mark 12:2-5; Luke 20:10-12",
+          "sop_raw": "COL 289c-293b",
+          "bible_ref": "Matt 21:34-36; Mark 12:2-5; Luke 20:10-12",
+          "sop_ref": "COL 289c-293b",
+          "issues": []
+        },
+        {
+          "day": 206,
+          "bible_raw": "Matt 21:37-41; Mark 12:6-9; Luke 20:13-16",
+          "sop_raw": "COL 293c-295b; DA 596b-597a",
+          "bible_ref": "Matt 21:37-41; Mark 12:6-9; Luke 20:13-16",
+          "sop_ref": "COL 293c-295b; DA 596b-597a",
+          "issues": []
+        },
+        {
+          "day": 207,
+          "bible_raw": "Matt 21:42-46; Mark 12:10-12; Luke 20:17-19",
+          "sop_raw": "COL 295c-296b; DA 597b-600",
+          "bible_ref": "Matt 21:42-46; Mark 12:10-12; Luke 20:17-19",
+          "sop_ref": "COL 295c-296b; DA 597b-600",
+          "issues": []
+        },
+        {
+          "day": 208,
+          "bible_raw": "",
+          "sop_raw": "COL 296c-301c",
+          "bible_ref": "",
+          "sop_ref": "COL 296c-301c",
+          "issues": []
+        },
+        {
+          "day": 209,
+          "bible_raw": "",
+          "sop_raw": "COL 301d-306",
+          "bible_ref": "",
+          "sop_ref": "COL 301d-306",
+          "issues": []
+        },
+        {
+          "day": 210,
+          "bible_raw": "Matt 22:1-14",
+          "sop_raw": "COL 307-312b",
+          "bible_ref": "Matt 22:1-14",
+          "sop_ref": "COL 307-312b",
+          "issues": []
+        },
+        {
+          "day": 211,
+          "bible_raw": "",
+          "sop_raw": "COL 312c-319",
+          "bible_ref": "",
+          "sop_ref": "COL 312c-319",
+          "issues": []
+        },
+        {
+          "day": 212,
+          "bible_raw": "Matt 22:15-28; Mark 12:13-23; Luke 20:20-33",
+          "sop_raw": "DA 601-605a",
+          "bible_ref": "Matt 22:15-28; Mark 12:13-23; Luke 20:20-33",
+          "sop_ref": "DA 601-605a",
+          "issues": []
+        },
+        {
+          "day": 213,
+          "bible_raw": "Matt 22:29-46; Mark 12:24-37; Luke 20:34-44",
+          "sop_raw": "DA 605b-609",
+          "bible_ref": "Matt 22:29-46; Mark 12:24-37; Luke 20:34-44",
+          "sop_ref": "DA 605b-609",
+          "issues": []
+        },
+        {
+          "day": 214,
+          "bible_raw": "Matt 23:1-15; Mark 12:38-40; Luke 20:45-47",
+          "sop_raw": "DA 610-614c",
+          "bible_ref": "Matt 23:1-15; Mark 12:38-40; Luke 20:45-47",
+          "sop_ref": "DA 610-614c",
+          "issues": []
+        },
+        {
+          "day": 215,
+          "bible_raw": "Matt 23:16-26; Mark 12:41-44; Luke 21:1-4",
+          "sop_raw": "DA 614d-617c",
+          "bible_ref": "Matt 23:16-26; Mark 12:41-44; Luke 21:1-4",
+          "sop_ref": "DA 614d-617c",
+          "issues": []
+        },
+        {
+          "day": 216,
+          "bible_raw": "Matt 23:27-39; Luke 13:34-35",
+          "sop_raw": "DA 617d-620",
+          "bible_ref": "Matt 23:27-39; Luke 13:34-35",
+          "sop_ref": "DA 617d-620",
+          "issues": []
+        },
+        {
+          "day": 217,
+          "bible_raw": "John 12:20-50",
+          "sop_raw": "DA 621-626",
+          "bible_ref": "John 12:20-50",
+          "sop_ref": "DA 621-626",
+          "issues": []
+        },
+        {
+          "day": 218,
+          "bible_raw": "Matt 24:1-20; Mark 13:1-18; Luke 17:31-32; 21:5-24",
+          "sop_raw": "DA 627-630d",
+          "bible_ref": "Matt 24:1-20; Mark 13:1-18; Luke 17:31-32; 21:5-24",
+          "sop_ref": "DA 627-630d",
+          "issues": []
+        },
+        {
+          "day": 219,
+          "bible_raw": "Matt 24:21-39; Mark 13:19-32; Luke 17:23-30; 21:25-33",
+          "sop_raw": "DA 630e-634b",
+          "bible_ref": "Matt 24:21-39; Mark 13:19-32; Luke 17:23-30; 21:25-33",
+          "sop_ref": "DA 630e-634b",
+          "issues": []
+        },
+        {
+          "day": 220,
+          "bible_raw": "Matt 24:40-51; Mark 13:33-37; Luke 12:35-48; 17:33-37; 21:34-38",
+          "sop_raw": "DA 634c-636",
+          "bible_ref": "Matt 24:40-51; Mark 13:33-37; Luke 12:35-48; 17:33-37; 21:34-38",
+          "sop_ref": "DA 634c-636",
+          "issues": []
+        },
+        {
+          "day": 221,
+          "bible_raw": "Matt 25:1-13",
+          "sop_raw": "COL 405-414c",
+          "bible_ref": "Matt 25:1-13",
+          "sop_ref": "COL 405-414c",
+          "issues": []
+        },
+        {
+          "day": 222,
+          "bible_raw": "",
+          "sop_raw": "COL 414d-421",
+          "bible_ref": "",
+          "sop_ref": "COL 414d-421",
+          "issues": []
+        },
+        {
+          "day": 223,
+          "bible_raw": "Matt 25:31-46",
+          "sop_raw": "DA 637-641",
+          "bible_ref": "Matt 25:31-46",
+          "sop_ref": "DA 637-641",
+          "issues": []
+        },
+        {
+          "day": 224,
+          "bible_raw": "Matt 26:1-5, 14-19; Mark 14:1-2, 10-16; Luke 22:1-13, 24; John 13:1-5",
+          "sop_raw": "DA 642-645b",
+          "bible_ref": "Matt 26:1-5, 14-19; Mark 14:1-2, 10-16; Luke 22:1-13, 24; John 13:1-5",
+          "sop_ref": "DA 642-645b",
+          "issues": []
+        },
+        {
+          "day": 225,
+          "bible_raw": "John 13:6-17",
+          "sop_raw": "DA 645c-651",
+          "bible_ref": "John 13:6-17",
+          "sop_ref": "DA 645c-651",
+          "issues": []
+        },
+        {
+          "day": 226,
+          "bible_raw": "Matt 26:20-29; Mark 14:17-25; Luke 22:14-23; John 13:18-30",
+          "sop_raw": "DA 652-655a",
+          "bible_ref": "Matt 26:20-29; Mark 14:17-25; Luke 22:14-23; John 13:18-30",
+          "sop_ref": "DA 652-655a",
+          "issues": []
+        },
+        {
+          "day": 227,
+          "bible_raw": "Luke 22:24-30",
+          "sop_raw": "DA 655b-661",
+          "bible_ref": "Luke 22:24-30",
+          "sop_ref": "DA 655b-661",
+          "issues": []
+        },
+        {
+          "day": 228,
+          "bible_raw": "John 13:31-14:14",
+          "sop_raw": "DA 662-668a",
+          "bible_ref": "John 13:31-14:14",
+          "sop_ref": "DA 662-668a",
+          "issues": []
+        },
+        {
+          "day": 229,
+          "bible_raw": "John 14:15-31",
+          "sop_raw": "DA 668b-672",
+          "bible_ref": "John 14:15-31",
+          "sop_ref": "DA 668b-672",
+          "issues": []
+        },
+        {
+          "day": 230,
+          "bible_raw": "Matt 26:30-35; Mark 14:26-31; Luke 22:31-38; John 13:36-38; 15:1-11",
+          "sop_raw": "DA 673-677b",
+          "bible_ref": "Matt 26:30-35; Mark 14:26-31; Luke 22:31-38; John 13:36-38; 15:1-11",
+          "sop_ref": "DA 673-677b",
+          "issues": []
+        },
+        {
+          "day": 231,
+          "bible_raw": "John 15:12-17:26",
+          "sop_raw": "DA 677c-680",
+          "bible_ref": "John 15:12-17:26",
+          "sop_ref": "DA 677c-680",
+          "issues": []
+        },
+        {
+          "day": 232,
+          "bible_raw": "Matt 26:36-41; Mark 14:32-38; Luke 22:39-46",
+          "sop_raw": "DA 685-689c",
+          "bible_ref": "Matt 26:36-41; Mark 14:32-38; Luke 22:39-46",
+          "sop_ref": "DA 685-689c",
+          "issues": []
+        },
+        {
+          "day": 233,
+          "bible_raw": "Matt 26:42-46; Mark 14:39-42",
+          "sop_raw": "DA 689d-694e",
+          "bible_ref": "Matt 26:42-46; Mark 14:39-42",
+          "sop_ref": "DA 689d-694e",
+          "issues": []
+        },
+        {
+          "day": 234,
+          "bible_raw": "Matt 26:47-56; Mark 14:43-52; Luke 22:47-53; John 18:1-12",
+          "sop_raw": "DA 694f-697",
+          "bible_ref": "Matt 26:47-56; Mark 14:43-52; Luke 22:47-53; John 18:1-12",
+          "sop_ref": "DA 694f-697",
+          "issues": []
+        },
+        {
+          "day": 235,
+          "bible_raw": "Matt 26:57-59; Mark 14:53-56; John 18:13-14, 19-23",
+          "sop_raw": "DA 698-705c",
+          "bible_ref": "Matt 26:57-59; Mark 14:53-56; John 18:13-14, 19-23",
+          "sop_ref": "DA 698-705c",
+          "issues": []
+        },
+        {
+          "day": 236,
+          "bible_raw": "Matt 26:60-68; Mark 14:57-65",
+          "sop_raw": "DA 705d-710a",
+          "bible_ref": "Matt 26:60-68; Mark 14:57-65",
+          "sop_ref": "DA 705d-710a",
+          "issues": []
+        },
+        {
+          "day": 237,
+          "bible_raw": "Matt 26:69-27:1; Mark 14:66-15:1; Luke 22:54-71; John 18:15-18, 24-27",
+          "sop_raw": "DA 710b-715",
+          "bible_ref": "Matt 26:69-27:1; Mark 14:66-15:1; Luke 22:54-71; John 18:15-18, 24-27",
+          "sop_ref": "DA 710b-715",
+          "issues": []
+        },
+        {
+          "day": 238,
+          "bible_raw": "Matt 27:3-10",
+          "sop_raw": "DA 716-722",
+          "bible_ref": "Matt 27:3-10",
+          "sop_ref": "DA 716-722",
+          "issues": []
+        },
+        {
+          "day": 239,
+          "bible_raw": "Matt 27:2, 11-14; Mark 15:2-5; Luke 23:1-4; John 18:28-38",
+          "sop_raw": "DA 723-727e",
+          "bible_ref": "Matt 27:2, 11-14; Mark 15:2-5; Luke 23:1-4; John 18:28-38",
+          "sop_ref": "DA 723-727e",
+          "issues": []
+        },
+        {
+          "day": 240,
+          "bible_raw": "Luke 23:5-12",
+          "sop_raw": "DA 727f-731e",
+          "bible_ref": "Luke 23:5-12",
+          "sop_ref": "DA 727f-731e",
+          "issues": []
+        },
+        {
+          "day": 241,
+          "bible_raw": "Matt 27:15-23, 27-31; Mark 15:6-13, 16-20; Luke 23:13-22; John 18:39-19:5",
+          "sop_raw": "DA 731f-736a",
+          "bible_ref": "Matt 27:15-23, 27-31; Mark 15:6-13, 16-20; Luke 23:13-22; John 18:39-19:5",
+          "sop_ref": "DA 731f-736a",
+          "issues": []
+        },
+        {
+          "day": 242,
+          "bible_raw": "Matt 27:24-26; Mark 15:14-15; Luke 23:23-25; John 19:6-16",
+          "sop_raw": "DA 736b-740",
+          "bible_ref": "Matt 27:24-26; Mark 15:14-15; Luke 23:23-25; John 19:6-16",
+          "sop_ref": "DA 736b-740",
+          "issues": []
+        },
+        {
+          "day": 243,
+          "bible_raw": "Matt 27:32-33; Mark 15:21-22; Luke 23:26-31; John 19:17",
+          "sop_raw": "DA 741-744a",
+          "bible_ref": "Matt 27:32-33; Mark 15:21-22; Luke 23:26-31; John 19:17",
+          "sop_ref": "DA 741-744a",
+          "issues": []
+        },
+        {
+          "day": 244,
+          "bible_raw": "Matt 27:34-44; Mark 15:23-32; Luke 23:32-38; John 19:18-24",
+          "sop_raw": "DA 744b-749c",
+          "bible_ref": "Matt 27:34-44; Mark 15:23-32; Luke 23:32-38; John 19:18-24",
+          "sop_ref": "DA 744b-749c",
+          "issues": []
+        },
+        {
+          "day": 245,
+          "bible_raw": "Matt 27:45; Mark 15:33; Luke 23:39-44; John 19:25-27",
+          "sop_raw": "DA 749d-754c",
+          "bible_ref": "Matt 27:45; Mark 15:33; Luke 23:39-44; John 19:25-27",
+          "sop_ref": "DA 749d-754c",
+          "issues": []
+        },
+        {
+          "day": 246,
+          "bible_raw": "Matt 27:46-53; Mark 15:34-38; Luke 23:45-46; John 19:28-30",
+          "sop_raw": "DA 754d-757",
+          "bible_ref": "Matt 27:46-53; Mark 15:34-38; Luke 23:45-46; John 19:28-30",
+          "sop_ref": "DA 754d-757",
+          "issues": []
+        },
+        {
+          "day": 247,
+          "bible_raw": "",
+          "sop_raw": "DA 758-764",
+          "bible_ref": "",
+          "sop_ref": "DA 758-764",
+          "issues": []
+        },
+        {
+          "day": 248,
+          "bible_raw": "Matt 27:54-61; Mark 15:39-47; Luke 23:47-56; John 19:31-42",
+          "sop_raw": "DA 769-774b",
+          "bible_ref": "Matt 27:54-61; Mark 15:39-47; Luke 23:47-56; John 19:31-42",
+          "sop_ref": "DA 769-774b",
+          "issues": []
+        },
+        {
+          "day": 249,
+          "bible_raw": "Matt 20:17-19; 27:62-66",
+          "sop_raw": "DA 774c-778",
+          "bible_ref": "Matt 20:17-19; 27:62-66",
+          "sop_ref": "DA 774c-778",
+          "issues": []
+        },
+        {
+          "day": 250,
+          "bible_raw": "Matt 28:2-4, 11-15",
+          "sop_raw": "DA 779-787",
+          "bible_ref": "Matt 28:2-4, 11-15",
+          "sop_ref": "DA 779-787",
+          "issues": []
+        },
+        {
+          "day": 251,
+          "bible_raw": "Matt 28:1, 5-8; Mark 16:1-11; Luke 24:1-12; John 20: 1-18",
+          "sop_raw": "DA 788-790c",
+          "bible_ref": "Matt 28:1, 5-8; Mark 16:1-11; Luke 24:1-12; John 20: 1-18",
+          "sop_ref": "DA 788-790c",
+          "issues": []
+        },
+        {
+          "day": 252,
+          "bible_raw": "Matt 28:9-10",
+          "sop_raw": "DA 790d-794",
+          "bible_ref": "Matt 28:9-10",
+          "sop_ref": "DA 790d-794",
+          "issues": []
+        },
+        {
+          "day": 253,
+          "bible_raw": "Mark 16:12-13; Luke 24:13-33",
+          "sop_raw": "DA 795-801",
+          "bible_ref": "Mark 16:12-13; Luke 24:13-33",
+          "sop_ref": "DA 795-801",
+          "issues": []
+        },
+        {
+          "day": 254,
+          "bible_raw": "Mark 16:14; Luke 24:34-48; John 20:19-21",
+          "sop_raw": "DA 802-805b",
+          "bible_ref": "Mark 16:14; Luke 24:34-48; John 20:19-21",
+          "sop_ref": "DA 802-805b",
+          "issues": []
+        },
+        {
+          "day": 255,
+          "bible_raw": "Luke 24:49; John 20:22-31",
+          "sop_raw": "DA 805c-808",
+          "bible_ref": "Luke 24:49; John 20:22-31",
+          "sop_ref": "DA 805c-808",
+          "issues": []
+        },
+        {
+          "day": 256,
+          "bible_raw": "John 21:1-14",
+          "sop_raw": "DA 809-811a",
+          "bible_ref": "John 21:1-14",
+          "sop_ref": "DA 809-811a",
+          "issues": []
+        },
+        {
+          "day": 257,
+          "bible_raw": "John 21:15-25",
+          "sop_raw": "DA 811b-817",
+          "bible_ref": "John 21:15-25",
+          "sop_ref": "DA 811b-817",
+          "issues": []
+        },
+        {
+          "day": 258,
+          "bible_raw": "Matt 28:16-20; Mark 16:15-18",
+          "sop_raw": "DA 818-822c",
+          "bible_ref": "Matt 28:16-20; Mark 16:15-18",
+          "sop_ref": "DA 818-822c",
+          "issues": []
+        },
+        {
+          "day": 259,
+          "bible_raw": "",
+          "sop_raw": "DA 822d-828",
+          "bible_ref": "",
+          "sop_ref": "DA 822d-828",
+          "issues": []
+        },
+        {
+          "day": 260,
+          "bible_raw": "Mark 16:19-20; Luke 24:50-53; Acts 1:1-12",
+          "sop_raw": "DA 829-835",
+          "bible_ref": "Mark 16:19-20; Luke 24:50-53; Acts 1:1-12",
+          "sop_ref": "DA 829-835",
+          "issues": []
+        }
+      ]
+    }
+  ]
+}
