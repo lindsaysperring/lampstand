@@ -42,5 +42,6 @@
     "build:plan": "node scripts/build-plan.mjs",
     "gen:migrations": "node scripts/gen-migrations.mjs"
   },
-  "private": true
+  "private": true,
+  "license": "AGPL-3.0-or-later"
 }
