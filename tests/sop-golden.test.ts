@@ -6,9 +6,10 @@ import { parseEpubPackage, type EpubIndex } from '../src/parsers/epubParser';
 import { buildSopLookup, resolveSopRef, type ResolvedSopSpan } from '../src/parsers/sopResolver';
 import type { SopBookIndex } from '../src/parsers/sopResolver';
 import type { PlanData, PlanDay } from '../src/domain/types';
+import { FIXTURES_DIR } from './helpers/fixtureDir';
 
 const ROOT = join(__dirname, '..');
-const EPUB_DIR = '/home/ubuntu/.hermes/webui/attachments/bc631f0ae413';
+const EPUB_DIR = FIXTURES_DIR;
 const CODES = ['PP', 'PK', 'SC', 'DA', 'MB', 'COL'] as const;
 
 function readEpub(code: string): Uint8Array {

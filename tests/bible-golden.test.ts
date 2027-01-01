@@ -9,8 +9,9 @@ import { parseBibleRef } from '../src/parsers/bibleRefParser';
 import { buildBibleQaReport } from '../src/import/bibleQa';
 import type { BibleQaReport, BibleSectionQa } from '../src/import/bibleQa';
 import type { PlanData } from '../src/domain/types';
+import { fixturePath } from './helpers/fixtureDir';
 
-const GOLDEN_PATH = '/home/ubuntu/.hermes/webui/attachments/bc631f0ae413/NIV_11_1_.SQLite3';
+const GOLDEN_PATH = fixturePath('NIV_11_1_.SQLite3');
 if (!existsSync(GOLDEN_PATH)) {
   throw new Error(
     'Golden Bible module not found at ' +

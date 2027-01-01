@@ -28,8 +28,9 @@ import {
   listActiveSopBooks,
   listSopRanges,
 } from '../src/repositories/sopRepository';
+import { FIXTURES_DIR } from './helpers/fixtureDir';
 
-const REAL_DIR = '/home/ubuntu/.hermes/webui/attachments/bc631f0ae413';
+const REAL_DIR = FIXTURES_DIR;
 const ROOT = join(__dirname, '..');
 const CODES = ['PP', 'PK', 'SC', 'DA', 'MB', 'COL'] as const;
 
