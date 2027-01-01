@@ -160,30 +160,35 @@ Dependency versions: `react-native-reanimated@4.7.1` and `react-native-worklets@
 
 ## Branching model (gitflow)
 
-Two long-lived branches, both protected by the `main` repository ruleset (PR required, strict `Typecheck, plan data, tests` check, linear history → **squash merges only**, no force pushes/deletions, no bypass):
+Two long-lived branches, each with its own repository ruleset (PR required, `Typecheck, plan data, tests` must pass, linear history, no force pushes/deletions, no bypass):
 
-- `main` — released code only. Updated by squash-merging a release PR from `develop` (or a `hotfix/*` branch). Each release is a `vX.Y.Z` tag on a `main` commit; pushing the tag runs the release workflow.
-- `develop` — integration branch. Feature and fix work lands here via PR.
+- `develop` — integration branch. Feature and fix PRs are **squash-merged** here, and the PR branch must be up to date with `develop`.
+- `main` — released code only. Updated by **rebase-merging** a release PR from a `release/X.Y.Z` branch cut from `develop`. Every release is a `vX.Y.Z` tag on a `main` commit; pushing the tag runs the release workflow.
 
 ```bash
-# feature work (branches off develop, PRs target develop)
+# feature work: branch off develop, PR into develop, squash merge once CI is green
 git switch develop && git pull
 git switch -c feature/<short-name>
 # ... commit, push ...
 gh pr create --base develop --fill
-gh pr merge --squash --delete-branch     # once the CI check is green
+gh pr merge --squash --delete-branch
 
-# release: develop -> main, tag, push the tag (do NOT delete these branch heads)
-gh pr create --base main --head develop --title "Release vX.Y.Z"
-gh pr merge --squash
+# release: cut release/X.Y.Z from develop, PR into main, rebase merge, tag
+git switch develop && git pull
+git switch -c release/X.Y.Z
+# (optional: bump expo.version + versionCode in app.json, package.json version)
+git push -u origin release/X.Y.Z
+gh pr create --base main --head release/X.Y.Z --title "Release vX.Y.Z"
+gh pr merge --rebase                   # keeps the individual commits, linear history
 git switch main && git pull
 git tag vX.Y.Z && git push origin vX.Y.Z   # release workflow builds + publishes
+git push origin --delete release/X.Y.Z
 
-# hotfix: branch from main, PR into main, tag a patch, then sync main -> develop
+# hotfix: branch from main, PR into main (rebase merge), tag a patch
 git switch main && git pull && git switch -c hotfix/<short-name>
 ```
 
-Notes: squash-only merging means `main` and `develop` keep separate commit histories — never merge `main` back into `develop` with a merge commit (linear history is required); if a hotfix lands on `main`, sync it to `develop` with a squash merge PR (`--head main --base develop`, only offered when the trees differ). Release and sync PRs use the long-lived branch as the head, so don't pass `--delete-branch` for those.
+Notes: never merge `main` back into `develop` with a merge commit (both branches require linear history). If the release branch carries commits that are not on `develop` (version bump, release fixes), open a PR `release/X.Y.Z` → `develop` and squash-merge it before deleting the branch. After a hotfix lands on `main`, bring the same change to `develop` the same way (a PR that cherry-picks or applies the fix, squash-merged).
 
 ## GitHub Actions — build + release
 
