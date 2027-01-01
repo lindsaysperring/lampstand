@@ -158,6 +158,32 @@ What is reproducible from the repo (no manual edits to `android/`):
 
 Dependency versions: `react-native-reanimated@4.7.1` and `react-native-worklets@0.13.3` are pinned to the Expo SDK 58 bundled versions (their native C++ must match `expo-modules-core`); `fflate@0.8.4` and `fast-xml-parser@5.12.2` are exact pins. The remaining Expo packages keep the `~` ranges that `npx expo install` writes and are locked by `package-lock.json` (`expo-doctor` 20/20).
 
+## Branching model (GitHub Flow)
+
+`main` is the only long-lived branch and is always releasable. Work happens on short-lived branches that PR into `main`; releases are tags on `main` (the long-lived `develop` branch was retired).
+
+- Branch names: `feat/<name>`, `fix/<name>`, `chore/<name>`, `docs/<name>`; keep them short-lived and delete them after merge.
+- `main` is protected by a repository ruleset: PR required (0 approvals, thread resolution), `Typecheck, plan data, tests` must pass on an up-to-date branch, linear history (**squash merges only**), no force pushes/deletions, no bypass — direct pushes to `main` are rejected.
+- Every PR is **squash-merged**, so `main` history is one commit per PR.
+- **Release** = push a `vX.Y.Z` tag on `main`: `.github/workflows/release.yml` builds the signed APK and creates the GitHub Release. Bump `expo.version` + `expo.android.versionCode` in `app.json` (and `"version"` in `package.json`) in a PR first.
+- **Patching a shipped release** (rare): cut a branch from the release tag, fix it, and bring the fix to `main` with a PR (squash); tag the patch release on `main`.
+
+```bash
+# everyday change
+git switch main && git pull
+git switch -c feat/<short-name>
+# ... commit, push ...
+gh pr create --fill                        # base: main
+gh pr merge --squash --delete-branch       # once the CI check is green
+
+# release: version-bump PR merged first, then tag main
+git switch main && git pull
+git tag vX.Y.Z && git push origin vX.Y.Z   # release workflow builds + publishes
+
+# patch an older release (rare)
+git switch -c release/X.Y.Z vX.Y.Z
+```
+
 ## GitHub Actions — build + release
 
 - `.github/workflows/ci.yml` runs on **pull requests** and pushes to `main`: `npm ci`, typecheck, `check:plan`, the fixture-independent vitest suites (`--exclude` list in the workflow — the 5 golden-fixture suites need the NIV/EPUB files), and an `expo prebuild` sanity check.
