@@ -43,8 +43,9 @@ import {
   listSopRanges,
 } from '../src/repositories/sopRepository';
 import { getProgress, listEvents } from '../src/repositories/progressRepository';
+import { FIXTURES_DIR } from './helpers/fixtureDir';
 
-const REAL_DIR = '/home/ubuntu/.hermes/webui/attachments/bc631f0ae413';
+const REAL_DIR = FIXTURES_DIR;
 const ROOT = join(__dirname, '..');
 
 let tempDir: string;

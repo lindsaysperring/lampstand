@@ -1,8 +1,17 @@
 name: CI
 
 # Runs on every pull request and on pushes to main: typecheck, bundled plan
-# data validation, the fixture-independent unit suites, and an Android prebuild
-# sanity check. The signed release build lives in release.yml (tag pushes).
+# data validation, unit tests and an Android prebuild sanity check.
+#
+# Golden fixtures (the NIV MyBible module + six EGW EPUBs) are copyrighted and
+# not stored in plain text in the repo: tests/fixtures/lampstand-fixtures.tar.gz.age
+# is the tar.gz of those files encrypted with `age` to the recipient whose
+# private key lives in the LAMPSTAND_FIXTURES_AGE_KEY repository secret. When
+# the secret is available (same-repo PRs, pushes to main) the step below
+# decrypts the archive and the full 315-test suite runs; without the secret
+# (fork PRs) only the fixture-independent suites run.
+#
+# The signed release build lives in release.yml (tag pushes).
 
 on:
   pull_request:
@@ -42,10 +51,33 @@ jobs:
       - name: Validate bundled plan data
         run: npm run check:plan
 
-      - name: Unit tests (fixture-independent suites)
-        # These five suites read the golden fixtures — the NIV MyBible module and
-        # the six EGW EPUBs — which are copyrighted and not stored in the repo.
-        # They still run on any machine that has the fixture files locally.
+      - name: Decrypt golden test fixtures (age)
+        id: fixtures
+        env:
+          FIXTURES_AGE_KEY: ${{ secrets.LAMPSTAND_FIXTURES_AGE_KEY }}
+        run: |
+          if [ -z "$FIXTURES_AGE_KEY" ]; then
+            echo "::notice::LAMPSTAND_FIXTURES_AGE_KEY not available (fork PR?) — fixture-independent suites only"
+            echo "golden=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          command -v age >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq age; }
+          install -d -m 700 "$RUNNER_TEMP/fixtures"
+          printf '%s\n' "$FIXTURES_AGE_KEY" > "$RUNNER_TEMP/age.key"
+          chmod 600 "$RUNNER_TEMP/age.key"
+          age -d -i "$RUNNER_TEMP/age.key" -o "$RUNNER_TEMP/fixtures.tar.gz" tests/fixtures/lampstand-fixtures.tar.gz.age
+          tar -xzf "$RUNNER_TEMP/fixtures.tar.gz" -C "$RUNNER_TEMP/fixtures"
+          rm -f "$RUNNER_TEMP/age.key" "$RUNNER_TEMP/fixtures.tar.gz"
+          ls -l "$RUNNER_TEMP/fixtures"
+          echo "LAMPSTAND_FIXTURES_DIR=$RUNNER_TEMP/fixtures" >> "$GITHUB_ENV"
+          echo "golden=true" >> "$GITHUB_OUTPUT"
+
+      - name: Unit tests — all suites incl. golden fixtures
+        if: steps.fixtures.outputs.golden == 'true'
+        run: npm test
+
+      - name: Unit tests — fixture-independent suites
+        if: steps.fixtures.outputs.golden != 'true'
         run: >-
           npx vitest run
           --exclude "tests/{bible-golden,sop-golden,sop-db-golden,sop-import,epub-zip}.test.ts"

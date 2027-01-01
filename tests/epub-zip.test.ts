@@ -17,8 +17,9 @@ import {
   setZipEntryFlags,
   xhtmlDoc,
 } from './helpers/epubFixture';
+import { fixturePath } from './helpers/fixtureDir';
 
-const REAL_PP = '/home/ubuntu/.hermes/webui/attachments/bc631f0ae413/en_PP.epub';
+const REAL_PP = fixturePath('en_PP.epub');
 
 function realPp(): Uint8Array {
   return new Uint8Array(readFileSync(REAL_PP));
