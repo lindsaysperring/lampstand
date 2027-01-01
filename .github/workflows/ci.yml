@@ -1,13 +1,13 @@
 name: CI
 
-# Runs on every pull request and on pushes to main: typecheck, bundled plan
-# data validation, the fixture-independent unit suites, and an Android prebuild
-# sanity check. The signed release build lives in release.yml (tag pushes).
+# Runs on every pull request and on pushes to main + develop: typecheck, bundled
+# plan data validation, the fixture-independent unit suites, and an Android
+# prebuild sanity check. The signed release build lives in release.yml (tag pushes).
 
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, develop]
   workflow_dispatch:
 
 permissions:
