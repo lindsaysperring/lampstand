@@ -158,9 +158,36 @@ What is reproducible from the repo (no manual edits to `android/`):
 
 Dependency versions: `react-native-reanimated@4.7.1` and `react-native-worklets@0.13.3` are pinned to the Expo SDK 58 bundled versions (their native C++ must match `expo-modules-core`); `fflate@0.8.4` and `fast-xml-parser@5.12.2` are exact pins. The remaining Expo packages keep the `~` ranges that `npx expo install` writes and are locked by `package-lock.json` (`expo-doctor` 20/20).
 
+## Branching model (gitflow)
+
+Two long-lived branches, both protected by the `main` repository ruleset (PR required, strict `Typecheck, plan data, tests` check, linear history → **squash merges only**, no force pushes/deletions, no bypass):
+
+- `main` — released code only. Updated by squash-merging a release PR from `develop` (or a `hotfix/*` branch). Each release is a `vX.Y.Z` tag on a `main` commit; pushing the tag runs the release workflow.
+- `develop` — integration branch. Feature and fix work lands here via PR.
+
+```bash
+# feature work (branches off develop, PRs target develop)
+git switch develop && git pull
+git switch -c feature/<short-name>
+# ... commit, push ...
+gh pr create --base develop --fill
+gh pr merge --squash --delete-branch     # once the CI check is green
+
+# release: develop -> main, tag, push the tag (do NOT delete these branch heads)
+gh pr create --base main --head develop --title "Release vX.Y.Z"
+gh pr merge --squash
+git switch main && git pull
+git tag vX.Y.Z && git push origin vX.Y.Z   # release workflow builds + publishes
+
+# hotfix: branch from main, PR into main, tag a patch, then sync main -> develop
+git switch main && git pull && git switch -c hotfix/<short-name>
+```
+
+Notes: squash-only merging means `main` and `develop` keep separate commit histories — never merge `main` back into `develop` with a merge commit (linear history is required); if a hotfix lands on `main`, sync it to `develop` with a squash merge PR (`--head main --base develop`, only offered when the trees differ). Release and sync PRs use the long-lived branch as the head, so don't pass `--delete-branch` for those.
+
 ## GitHub Actions — build + release
 
-- `.github/workflows/ci.yml` runs on **pull requests** and pushes to `main`: `npm ci`, typecheck, `check:plan`, the fixture-independent vitest suites (`--exclude` list in the workflow — the 5 golden-fixture suites need the NIV/EPUB files), and an `expo prebuild` sanity check.
+- `.github/workflows/ci.yml` runs on **pull requests** and pushes to `main` / `develop`: `npm ci`, typecheck, `check:plan`, the fixture-independent vitest suites (`--exclude` list in the workflow — the 5 golden-fixture suites need the NIV/EPUB files), and an `expo prebuild` sanity check.
 
 `.github/workflows/release.yml` builds the signed release APK on GitHub's runners:
 
