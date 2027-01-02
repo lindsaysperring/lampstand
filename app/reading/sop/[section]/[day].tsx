@@ -15,6 +15,7 @@ import {
 } from '../../../../src/import/sopReader';
 import { useAppStore } from '../../../../src/state/appStore';
 import { useDb } from '../../../../src/state/dbProvider';
+import { countWords, formatReadingTime } from '../../../../src/domain/readingTime';
 import { colors, radius, spacing } from '../../../../src/theme';
 
 function errorMessage(err: unknown): string {
@@ -97,6 +98,16 @@ export default function SopReaderScreen() {
     );
   }
 
+  const totalWords = (dayData?.spans ?? []).reduce(
+    (sum, span) =>
+      sum +
+      (span.status === 'ok'
+        ? span.paragraphs.reduce((inner, paragraph) => inner + countWords(paragraph.text), 0)
+        : 0),
+    0,
+  );
+  const readingTime = formatReadingTime(totalWords);
+
   const header = (
     <View style={styles.header}>
       <Stack.Screen options={{ title: `SOP · Day ${day}` }} />
@@ -107,6 +118,7 @@ export default function SopReaderScreen() {
       {dayData && dayData.raw.trim() !== '' && dayData.raw.trim() !== dayData.ref && (
         <Text style={styles.rawRef}>Plan text: {dayData.raw}</Text>
       )}
+      {readingTime !== null && <Text style={styles.readingTime}>{readingTime}</Text>}
     </View>
   );
 
@@ -162,6 +174,11 @@ export default function SopReaderScreen() {
 
 function SpanView({ span, onImport }: { span: SopReaderSpan; onImport: () => void }) {
   const spanTitle = daySpanTitle(span);
+  const spanWords =
+    span.status === 'ok'
+      ? span.paragraphs.reduce((sum, paragraph) => sum + countWords(paragraph.text), 0)
+      : 0;
+  const spanReadingTime = formatReadingTime(spanWords);
 
   if (span.status === 'missing_book') {
     return (
@@ -233,6 +250,7 @@ function SpanView({ span, onImport }: { span: SopReaderSpan; onImport: () => voi
           {span.paragraphs.length > 0
             ? ` · ${span.paragraphs.length} paragraph${span.paragraphs.length === 1 ? '' : 's'}`
             : ''}
+          {spanReadingTime !== null ? ` · ${spanReadingTime}` : ''}
         </Text>
       )}
 
@@ -304,6 +322,12 @@ const styles = StyleSheet.create({
     lineHeight: 20,
     color: colors.text,
     fontWeight: '600',
+  },
+  readingTime: {
+    marginTop: spacing.xs,
+    fontSize: 13,
+    fontWeight: '600',
+    color: colors.muted,
   },
   card: {
     backgroundColor: colors.surface,

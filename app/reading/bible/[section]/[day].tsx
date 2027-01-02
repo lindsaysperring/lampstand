@@ -21,6 +21,7 @@ import {
   type RangeCheckIssue,
 } from '../../../../src/parsers/bibleValidate';
 import { stripMyBibleText } from '../../../../src/parsers/myBibleText';
+import { countWords, formatReadingTime } from '../../../../src/domain/readingTime';
 import {
   getActiveBible,
   getVersesForRange,
@@ -191,6 +192,13 @@ export default function BibleReaderScreen() {
     );
   }
 
+  const totalWords = resolved.reduce(
+    (sum, item) =>
+      sum + item.verses.reduce((inner, verse) => inner + countWords(stripMyBibleText(verse.text)), 0),
+    0,
+  );
+  const readingTime = formatReadingTime(totalWords);
+
   const header = (
     <View style={styles.header}>
       <Stack.Screen options={{ title: `Bible · Day ${day}` }} />
@@ -203,6 +211,7 @@ export default function BibleReaderScreen() {
           Reading from {active.translation ?? active.file_name}
         </Text>
       )}
+      {readingTime !== null && <Text style={styles.readingTime}>{readingTime}</Text>}
     </View>
   );
 
@@ -294,9 +303,19 @@ export default function BibleReaderScreen() {
 
       {resolved.map((item, index) => {
         const singleChapter = item.range.startChapter === item.range.endChapter;
+        const rangeWords = item.verses.reduce(
+          (sum, verse) => sum + countWords(stripMyBibleText(verse.text)),
+          0,
+        );
+        const rangeReadingTime = formatReadingTime(rangeWords);
         return (
           <View key={`resolved-${index}`} style={styles.card}>
-            <Text style={styles.rangeHeading}>{item.heading}</Text>
+            <View style={styles.rangeHeaderRow}>
+              <Text style={styles.rangeHeading}>{item.heading}</Text>
+              {rangeReadingTime !== null && (
+                <Text style={styles.rangeReadingTime}>{rangeReadingTime}</Text>
+              )}
+            </View>
             {item.notes.map((note, noteIndex) => (
               <Text key={`note-${noteIndex}`} style={styles.noteText}>
                 {note}
@@ -372,6 +391,12 @@ const styles = StyleSheet.create({
     fontWeight: '600',
     color: colors.accent,
   },
+  readingTime: {
+    marginTop: spacing.xs,
+    fontSize: 13,
+    fontWeight: '600',
+    color: colors.muted,
+  },
   card: {
     backgroundColor: colors.surface,
     borderRadius: radius.lg,
@@ -403,7 +428,18 @@ const styles = StyleSheet.create({
     fontSize: 18,
     fontWeight: '700',
     color: colors.text,
+  },
+  rangeHeaderRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'baseline',
+    columnGap: spacing.sm,
     marginBottom: spacing.sm,
+  },
+  rangeReadingTime: {
+    fontSize: 12,
+    fontWeight: '600',
+    color: colors.muted,
   },
   noteText: {
     marginBottom: spacing.sm,

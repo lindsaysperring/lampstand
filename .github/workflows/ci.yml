@@ -8,7 +8,7 @@ name: CI
 # is the tar.gz of those files encrypted with `age` to the recipient whose
 # private key lives in the LAMPSTAND_FIXTURES_AGE_KEY repository secret. When
 # the secret is available (same-repo PRs, pushes to main) the step below
-# decrypts the archive and the full 315-test suite runs; without the secret
+# decrypts the archive and the full 324-test suite runs; without the secret
 # (fork PRs) only the fixture-independent suites run.
 #
 # The signed release build lives in release.yml (tag pushes).

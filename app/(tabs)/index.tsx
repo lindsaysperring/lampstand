@@ -18,11 +18,17 @@ import {
 } from '../../src/repositories/planRepository';
 import { setMeta } from '../../src/repositories/metaRepository';
 import type { DayWithStatus, SectionCounts } from '../../src/domain/types';
+import { formatReadingTime } from '../../src/domain/readingTime';
+import {
+  countDayReadingWords,
+  type DayReadingWords,
+} from '../../src/import/dayReadingTime';
 import { colors, radius, spacing } from '../../src/theme';
 
 interface TodayData {
   counts: SectionCounts;
   next: DayWithStatus | null;
+  readingTimes: DayReadingWords;
 }
 
 function errorMessage(err: unknown): string {
@@ -48,12 +54,15 @@ export default function TodayScreen() {
         getCompletionCounts(db, section),
         getNextIncompleteDay(db, section),
       ]);
-      setData({ counts, next });
+      const readingTimes: DayReadingWords = next
+        ? await countDayReadingWords(db, plan, section, next.day)
+        : { bible: null, sop: null };
+      setData({ counts, next, readingTimes });
       setError(null);
     } catch (err) {
       setError(errorMessage(err));
     }
-  }, [db, section]);
+  }, [db, plan, section]);
 
   useFocusEffect(
     useCallback(() => {
@@ -128,13 +137,27 @@ export default function TodayScreen() {
                 {data.next.bible_raw.trim() !== '' && (
                   <View style={styles.readingRow}>
                     <Text style={styles.readingLabel}>Bible</Text>
-                    <Text style={styles.readingValue}>{data.next.bible_raw}</Text>
+                    <View style={styles.readingValueWrap}>
+                      <Text style={styles.readingValue}>{data.next.bible_raw}</Text>
+                      {data.readingTimes.bible !== null && (
+                        <Text style={styles.readingTime}>
+                          {formatReadingTime(data.readingTimes.bible)}
+                        </Text>
+                      )}
+                    </View>
                   </View>
                 )}
                 {data.next.sop_raw.trim() !== '' && (
                   <View style={styles.readingRow}>
                     <Text style={styles.readingLabel}>SOP</Text>
-                    <Text style={styles.readingValue}>{data.next.sop_raw}</Text>
+                    <View style={styles.readingValueWrap}>
+                      <Text style={styles.readingValue}>{data.next.sop_raw}</Text>
+                      {data.readingTimes.sop !== null && (
+                        <Text style={styles.readingTime}>
+                          {formatReadingTime(data.readingTimes.sop)}
+                        </Text>
+                      )}
+                    </View>
                   </View>
                 )}
 
@@ -243,10 +266,18 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
   },
   readingValue: {
-    flex: 1,
     fontSize: 16,
     lineHeight: 22,
     color: colors.text,
+  },
+  readingValueWrap: {
+    flex: 1,
+  },
+  readingTime: {
+    marginTop: 2,
+    fontSize: 12,
+    fontWeight: '600',
+    color: colors.muted,
   },
   button: {
     marginTop: spacing.lg,
