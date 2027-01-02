@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   Pressable,
@@ -13,6 +13,7 @@ import { formatLocalDateTime } from '../../../src/domain/dates';
 import {
   dayStatus,
   EMPTY_PROGRESS_STATE,
+  planCategoryToggle,
   presenceFromDay,
 } from '../../../src/domain/progress';
 import type {
@@ -143,53 +144,95 @@ export default function DayDetailScreen() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState<Category | null>(null);
+  // Latest progress row for the toggle handler (state can lag a fast tap), and
+  // a synchronous lock so a double tap cannot start a second write.
+  const progressRef = useRef<ProgressRow | null>(null);
+  const writeRef = useRef(false);
 
-  const load = useCallback(async () => {
+  const loadDay = useCallback(async () => {
     if (!valid) {
       setLoading(false);
       return;
     }
     try {
-      const [planDay, progress, history, words] = await Promise.all([
+      const [planDay, progress, history] = await Promise.all([
         getDay(db, section, day),
         getProgress(db, section, day),
         listEvents(db, section, day),
-        countDayReadingWords(db, plan, section, day),
       ]);
       setDayRow(planDay);
+      progressRef.current = progress;
       setProgressRow(progress);
       setEvents(history);
-      setReadingWords(words);
       setError(planDay ? null : `Day ${day} was not found in section ${section}.`);
     } catch (err) {
       setError(errorMessage(err));
     } finally {
       setLoading(false);
     }
+  }, [db, section, day, valid]);
+
+  // Reading-time estimates depend on the imported module/EPUB, not on progress;
+  // load them separately so opening the day (and every check-off) stays snappy.
+  const loadReadingWords = useCallback(async () => {
+    if (!valid) return;
+    try {
+      setReadingWords(await countDayReadingWords(db, plan, section, day));
+    } catch {
+      // Estimates are best-effort; leave the previous values in place.
+    }
   }, [db, plan, section, day, valid]);
 
   useFocusEffect(
     useCallback(() => {
-      void load();
-    }, [load]),
+      void loadDay();
+      void loadReadingWords();
+    }, [loadDay, loadReadingWords]),
   );
 
   const toggle = useCallback(
-    async (category: Category, nextChecked: boolean) => {
-      if (!valid || busy !== null) return;
+    async (category: Category) => {
+      if (!valid || writeRef.current || dayRow === null) return;
+
+      // Decide the target from the latest state, then flip the checkbox
+      // immediately (optimistic) so the tap has instant visible feedback.
+      const previousRow = progressRef.current;
+      const atIso = new Date().toISOString();
+      const { checked: nextChecked, row: optimisticRow } = planCategoryToggle(
+        section,
+        day,
+        presenceFromDay(dayRow),
+        previousRow,
+        category,
+        atIso,
+      );
+
+      progressRef.current = optimisticRow;
+      setProgressRow(optimisticRow);
       setBusy(category);
+      writeRef.current = true;
+
+      let savedRow: ProgressRow | null = null;
       try {
-        await setCategory(db, section, day, category, nextChecked);
+        savedRow = await setCategory(db, section, day, category, nextChecked, new Date(atIso));
+        progressRef.current = savedRow;
+        setProgressRow(savedRow);
         bumpProgressRevision();
-        await load();
         setError(null);
+        setEvents(await listEvents(db, section, day));
       } catch (err) {
         setError(errorMessage(err));
       } finally {
+        if (savedRow === null) {
+          // The write never landed: roll the optimistic flip back.
+          progressRef.current = previousRow;
+          setProgressRow(previousRow);
+        }
+        writeRef.current = false;
         setBusy(null);
       }
     },
-    [busy, bumpProgressRevision, day, db, load, section, valid],
+    [bumpProgressRevision, day, dayRow, db, section, valid],
   );
 
   if (!valid) {
@@ -265,7 +308,7 @@ export default function DayDetailScreen() {
           checked={bibleChecked}
           doneAt={state.bible_done_at}
           busy={busy !== null}
-          onToggle={() => void toggle('bible', !bibleChecked)}
+          onToggle={() => void toggle('bible')}
           onOpen={() => router.push(`/reading/bible/${section}/${day}`)}
         />
       )}
@@ -280,7 +323,7 @@ export default function DayDetailScreen() {
           checked={sopChecked}
           doneAt={state.sop_done_at}
           busy={busy !== null}
-          onToggle={() => void toggle('sop', !sopChecked)}
+          onToggle={() => void toggle('sop')}
           onOpen={() => router.push(`/reading/sop/${section}/${day}`)}
         />
       )}

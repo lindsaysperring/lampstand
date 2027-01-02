@@ -6,12 +6,13 @@ import {
   computeDayCompletedAt,
   dayStatus,
   laterTimestamp,
+  planCategoryToggle,
   presenceFromDay,
   requiredCategories,
   sortEventsNewestFirst,
   type CategoryPresence,
 } from '../src/domain/progress';
-import type { ProgressEvent, ProgressState } from '../src/domain/types';
+import type { ProgressEvent, ProgressRow, ProgressState } from '../src/domain/types';
 
 const BOTH: CategoryPresence = { hasBible: true, hasSop: true };
 const BIBLE_ONLY: CategoryPresence = { hasBible: true, hasSop: false };
@@ -177,5 +178,65 @@ describe('append-only event log helper', () => {
     ];
     expect(sortEventsNewestFirst(events).map((e) => e.id)).toEqual([3, 2, 1]);
     expect(events.map((e) => e.id)).toEqual([1, 2, 3]); // input not mutated
+  });
+});
+
+describe('planCategoryToggle (optimistic check-off)', () => {
+  it('checks an unchecked category immediately and derives the row', () => {
+    const plan = planCategoryToggle(2, 12, BOTH, null, 'bible', T1);
+    expect(plan.checked).toBe(true);
+    expect(plan.row).toEqual({
+      section: 2,
+      day: 12,
+      bible_done_at: T1,
+      sop_done_at: null,
+      day_completed_at: null,
+      updated_at: T1,
+    });
+  });
+
+  it('flips a checked category back to unchecked from the latest row', () => {
+    const prev: ProgressRow = {
+      section: 2,
+      day: 12,
+      bible_done_at: T1,
+      sop_done_at: null,
+      day_completed_at: null,
+      updated_at: T1,
+    };
+    const plan = planCategoryToggle(2, 12, BOTH, prev, 'bible', T2);
+    expect(plan.checked).toBe(false);
+    expect(plan.row).toEqual({
+      section: 2,
+      day: 12,
+      bible_done_at: null,
+      sop_done_at: null,
+      day_completed_at: null,
+      updated_at: T2,
+    });
+    expect(prev.bible_done_at).toBe(T1); // input row not mutated
+  });
+
+  it('completes the day when the second category is checked and keeps the first timestamp', () => {
+    const prev: ProgressRow = {
+      section: 1,
+      day: 1,
+      bible_done_at: T1,
+      sop_done_at: null,
+      day_completed_at: null,
+      updated_at: T1,
+    };
+    const plan = planCategoryToggle(1, 1, BOTH, prev, 'sop', T2);
+    expect(plan.checked).toBe(true);
+    expect(plan.row.bible_done_at).toBe(T1);
+    expect(plan.row.sop_done_at).toBe(T2);
+    expect(plan.row.day_completed_at).toBe(T2);
+  });
+
+  it('completes a single-category day on the first check', () => {
+    const plan = planCategoryToggle(3, 260, BIBLE_ONLY, null, 'bible', T1);
+    expect(plan.checked).toBe(true);
+    expect(plan.row.day_completed_at).toBe(T1);
+    expect(plan.row.sop_done_at).toBeNull();
   });
 });
