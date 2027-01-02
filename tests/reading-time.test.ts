@@ -185,7 +185,7 @@ describe('Bible reading word estimates', () => {
     expect(await countBibleReadingWords(appDb, plan, 1, 1, nodeOpener)).toBeNull();
   });
 
-  it('counts the stripped verse text the reader shows, matching range validation', async () => {
+  it('counts the stripped verse text for each parsed range (empty ranges add nothing)', async () => {
     await activateBibleFixture();
 
     // Gen 1:1-3 = 9 + 7 + 7 words after stripping <pb/>, <J>, <f> and &amp;.

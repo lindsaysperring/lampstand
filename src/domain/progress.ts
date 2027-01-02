@@ -9,7 +9,7 @@
 //   category is checked both timestamps are null.
 // - Status is one of none | partial | complete.
 
-import type { Category, DayStatus, ProgressState } from './types';
+import type { Category, DayStatus, ProgressRow, ProgressState } from './types';
 
 export interface CategoryPresence {
   hasBible: boolean;
@@ -105,6 +105,45 @@ export function applyCategoryToggle(
     state: next,
     day_completed_at: computeDayCompletedAt(present, next),
     updated_at: atIso,
+  };
+}
+
+export interface CategoryTogglePlan {
+  /** Target state for the tapped category (the inverse of the latest row). */
+  checked: boolean;
+  /** Progress row to show immediately, before the database write resolves. */
+  row: ProgressRow;
+}
+
+/**
+ * Optimistic result of tapping a category's check-off. The target is derived
+ * from the latest progress row (not from a render snapshot), and the row is
+ * computed with the same pure toggle the repository writes, so the UI can
+ * show the new state immediately and reconcile with the saved row after.
+ */
+export function planCategoryToggle(
+  section: number,
+  day: number,
+  present: CategoryPresence,
+  prevRow: ProgressRow | null,
+  category: Category,
+  atIso: string,
+): CategoryTogglePlan {
+  const prev: ProgressState = prevRow
+    ? { bible_done_at: prevRow.bible_done_at, sop_done_at: prevRow.sop_done_at }
+    : EMPTY_PROGRESS_STATE;
+  const checked = getCategoryTimestamp(prev, category) === null;
+  const result = applyCategoryToggle(present, prev, category, checked, atIso);
+  return {
+    checked,
+    row: {
+      section,
+      day,
+      bible_done_at: result.state.bible_done_at,
+      sop_done_at: result.state.sop_done_at,
+      day_completed_at: result.day_completed_at,
+      updated_at: result.updated_at,
+    },
   };
 }
 

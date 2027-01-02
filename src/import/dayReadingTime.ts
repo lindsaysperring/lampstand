@@ -10,7 +10,6 @@ import type { OpenedBibleModule } from '../db/moduleDb';
 import { openBibleModuleDb } from '../db/moduleDb';
 import { countWords } from '../domain/readingTime';
 import { parseBibleRef } from '../parsers/bibleRefParser';
-import { loadVerseIndex, validateRangeAgainstIndex } from '../parsers/bibleValidate';
 import { stripMyBibleText } from '../parsers/myBibleText';
 import { getActiveBible, getVersesForRange } from '../repositories/bibleRepository';
 import { loadSopReaderDay } from './sopReader';
@@ -27,10 +26,12 @@ function planDayFor(plan: PlanData, section: number, day: number): PlanDay | und
 }
 
 /**
- * Word count of the verses the Bible reader will show for this day, using the
- * same range validation as the reader (unresolved ranges contribute nothing).
- * Returns null when the day has no Bible reading, no module is imported, or
- * no verse text could be read.
+ * Word count of the verse text resolved for this day's Bible ranges (MyBible
+ * markup stripped the same way the reader strips it). Only the day's verses
+ * are queried — no full-module index — so the estimate is cheap enough to
+ * recompute on screen focus; ranges with no verses (missing book/chapter, no
+ * imported module) contribute nothing. Returns null when the day has no Bible
+ * reading or no verse text could be read.
  */
 export async function countBibleReadingWords(
   db: SqlDb,
@@ -51,10 +52,8 @@ export async function countBibleReadingWords(
 
     const handle = await openModule(active.stored_path);
     try {
-      const index = await loadVerseIndex(handle.db);
       let words = 0;
       for (const range of parsed.ranges) {
-        if (!validateRangeAgainstIndex(index, range).ok) continue;
         const verses = await getVersesForRange(handle.db, range);
         for (const verse of verses) {
           words += countWords(stripMyBibleText(verse.text));
