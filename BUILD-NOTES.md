@@ -1780,3 +1780,69 @@ User request: "In lampstand add estimated reading time to the readings."
   `dist/lampstand-v0.2.0-release.apk` (+ `.sha256`, `SHA256SUMS.txt` now four lines).
 - Device: not installed/run on a phone this turn (static checks only); no new Android
   permissions or native changes.
+
+---
+
+# Lampstand v0.2.1 — instant check-offs (mark-as-read latency fix)
+
+Date: 2027-01-02 · Repo: `/home/ubuntu/workspace/lampstand` · Merge: `222e3c3` (PR #8) · Tag: `v0.2.1`
+
+User report (on device, v0.2.0): "There is also a bit of a delay when I click the button to
+mark as read. Then I click it again because I think nothing has happened and then it is
+marked read and then unmarked."
+
+## Cause
+
+`app/day/[section]/[day].tsx` awaited `setCategory(...)` and then a full `load()` (which in
+v0.2.0 also recomputed the reading-time estimates) before updating `progressRow`, and the
+handler took `nextChecked` from render state. So there was no feedback until the reload
+finished, and a second tap after the UI caught up toggled the reading straight back off.
+
+## What changed
+
+- `src/domain/progress.ts`: new pure `planCategoryToggle(section, day, present, prevRow,
+  category, atIso)` → `{ checked, row }` — target state is the inverse of the latest
+  progress row, row derived with the same `applyCategoryToggle` the repository writes.
+- `app/day/[section]/[day].tsx`:
+  - Toggle is optimistic: the checkbox/label/day status flip immediately from
+    `planCategoryToggle` using a `progressRef` (latest row, not a render snapshot);
+    `writeRef` is a synchronous lock so a second tap during the write is ignored; on a
+    failed write the optimistic row rolls back to the previous row.
+  - A toggle no longer calls `load()`: it saves (`setCategory` with the optimistic
+    timestamp), reconciles from the returned row, bumps progress revision and refreshes
+    only the day's event list.
+  - `load()` split into `loadDay()` (plan day, progress, events) and `loadReadingWords()`
+    (estimates); focus starts both, so opening a day never waits on estimates.
+- `src/import/dayReadingTime.ts`: `countBibleReadingWords` now queries only the day's
+  parsed ranges via `getVersesForRange` instead of loading the full verse index and
+  validating against it. Local measurement: ~36–45 ms → ~1–5 ms per estimate. (Range
+  errors in a partial module now just contribute whatever verses resolve; all plan refs
+  resolve in the supplied NIV.)
+- Tests: `tests/progress.test.ts` gains a `planCategoryToggle` describe block (4 tests:
+  check from null, uncheck from checked row + no input mutation, completing a two-category
+  day keeps the first timestamp, single-category day completes on first check).
+- Version bump: `app.json` `0.2.1` / versionCode 5, `package.json` `0.2.1`, Settings About
+  `v0.2.1`; README/CI counts → 328 tests (fallback 18 files / 287 tests).
+
+## Verification
+
+- `npm run typecheck` — clean.
+- `npm test` — **23 files / 328 passed** (was 324).
+- `npm run check:plan` — exit 0; fingerprint unchanged
+  `2e0acfc2d377e152d72fe7a7b881c2aa67ad911e129ff7e86b189dcafda14953`.
+- `npx expo export --platform android --output-dir dist-verify` — exported; cleaned up.
+- Perf probe (temp test, deleted): real NIV module — before: S2 D1 45.3 ms / S3 D70 36.3 ms
+  (loadVerseIndex 27.4 ms); after: S2 D1 4.9 ms / S3 D70 1.0 ms.
+- PR #8 CI run `53277303858` — pass (23 files / 328 tests with decrypted fixtures).
+- Release run `53277399293` (tag `v0.2.1`) — success; GitHub Release `v0.2.1` published
+  with `lampstand-v0.2.1-release.apk` (31,669,890 B) + `.sha256`.
+- APK checks: `com.lindsaysperring.lampstand`, versionCode 5, versionName 0.2.1, minSdk 24,
+  targetSdk 36, arm64-v8a; only VIBRATE + DYNAMIC_RECEIVER_NOT_EXPORTED; `allowBackup=false`;
+  apksigner Verifies v2, cert SHA-256
+  `1e5563757fd49185433944d083dcb4faf3d6ad986417582453629b3e4110f325`; Hermes HBC bundle
+  2.8 MB; no `.sqlite`/`.epub` entries.
+- SHA-256 `c1b7902922a958f6806898609e900f4da25e0b879ea08df7886e5ac525bb429a`; copied to
+  `dist/lampstand-v0.2.1-release.apk` (+ `.sha256`; `SHA256SUMS.txt` now five lines).
+- Device: not installed/run on a phone this turn — the fix is verified by typecheck, the
+  full suite, bundle export and the APK checks; the user should confirm the tap now
+  responds immediately.
