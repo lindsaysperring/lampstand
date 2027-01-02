@@ -186,7 +186,7 @@ git switch -c release/X.Y.Z vX.Y.Z
 
 ## GitHub Actions — build + release
 
-- `.github/workflows/ci.yml` runs on **pull requests** and pushes to `main`: `npm ci`, typecheck, `check:plan`, unit tests and an `expo prebuild` sanity check. The golden-fixture suites (all 315 tests) run when the repo secret `LAMPSTAND_FIXTURES_AGE_KEY` is present: CI decrypts `tests/fixtures/lampstand-fixtures.tar.gz.age` — an **age**-encrypted tar.gz of the NIV MyBible module + the six EGW EPUBs, with the public key `age1vxv43u0fjwxf5uf4hgn8chhuhswwnd2cecqlhyvj0pd2wujddvxse850tp` — into `$RUNNER_TEMP/fixtures` and sets `LAMPSTAND_FIXTURES_DIR`. Fork PRs have no secrets, so they run the 17 fixture-independent suites (274 tests) only. Locally the tests read the fixtures from `LAMPSTAND_FIXTURES_DIR` or the build-host default path.
+- `.github/workflows/ci.yml` runs on **pull requests** and pushes to `main`: `npm ci`, typecheck, `check:plan`, unit tests and an `expo prebuild` sanity check. The golden-fixture suites (all 324 tests) run when the repo secret `LAMPSTAND_FIXTURES_AGE_KEY` is present: CI decrypts `tests/fixtures/lampstand-fixtures.tar.gz.age` — an **age**-encrypted tar.gz of the NIV MyBible module + the six EGW EPUBs, with the public key `age1vxv43u0fjwxf5uf4hgn8chhuhswwnd2cecqlhyvj0pd2wujddvxse850tp` — into `$RUNNER_TEMP/fixtures` and sets `LAMPSTAND_FIXTURES_DIR`. Fork PRs have no secrets, so they run the 18 fixture-independent suites (283 tests) only. Locally the tests read the fixtures from `LAMPSTAND_FIXTURES_DIR` or the build-host default path.
 
 `.github/workflows/release.yml` builds the signed release APK on GitHub's runners:
 

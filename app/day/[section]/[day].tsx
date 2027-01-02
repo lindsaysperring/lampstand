@@ -29,6 +29,11 @@ import {
   listEvents,
   setCategory,
 } from '../../../src/repositories/progressRepository';
+import { formatReadingTime } from '../../../src/domain/readingTime';
+import {
+  countDayReadingWords,
+  type DayReadingWords,
+} from '../../../src/import/dayReadingTime';
 import { colors, radius, spacing } from '../../../src/theme';
 
 function errorMessage(err: unknown): string {
@@ -39,6 +44,7 @@ interface CategoryCardProps {
   title: string;
   shortName: string;
   refText: string;
+  readingTime: string | null;
   hint: string;
   checked: boolean;
   doneAt: string | null;
@@ -51,6 +57,7 @@ function CategoryCard({
   title,
   shortName,
   refText,
+  readingTime,
   hint,
   checked,
   doneAt,
@@ -74,12 +81,14 @@ function CategoryCard({
           style={({ pressed }) => [styles.readerLink, pressed && styles.readerLinkPressed]}
         >
           <Text style={styles.refText}>{refText}</Text>
+          {readingTime !== null && <Text style={styles.readingTime}>{readingTime}</Text>}
           <Text style={styles.readerHint}>{hint}</Text>
           <Text style={styles.openReader}>Open reader ›</Text>
         </Pressable>
       ) : (
         <>
           <Text style={styles.refText}>{refText}</Text>
+          {readingTime !== null && <Text style={styles.readingTime}>{readingTime}</Text>}
           <Text style={styles.readerHint}>{hint}</Text>
         </>
       )}
@@ -120,13 +129,17 @@ export default function DayDetailScreen() {
     day >= 1 &&
     day <= 260;
 
-  const { db } = useDb();
+  const { db, plan } = useDb();
   const router = useRouter();
   const bumpProgressRevision = useAppStore((s) => s.bumpProgressRevision);
 
   const [dayRow, setDayRow] = useState<PlanDayRow | null>(null);
   const [progressRow, setProgressRow] = useState<ProgressRow | null>(null);
   const [events, setEvents] = useState<ProgressEvent[]>([]);
+  const [readingWords, setReadingWords] = useState<DayReadingWords>({
+    bible: null,
+    sop: null,
+  });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState<Category | null>(null);
@@ -137,21 +150,23 @@ export default function DayDetailScreen() {
       return;
     }
     try {
-      const [planDay, progress, history] = await Promise.all([
+      const [planDay, progress, history, words] = await Promise.all([
         getDay(db, section, day),
         getProgress(db, section, day),
         listEvents(db, section, day),
+        countDayReadingWords(db, plan, section, day),
       ]);
       setDayRow(planDay);
       setProgressRow(progress);
       setEvents(history);
+      setReadingWords(words);
       setError(planDay ? null : `Day ${day} was not found in section ${section}.`);
     } catch (err) {
       setError(errorMessage(err));
     } finally {
       setLoading(false);
     }
-  }, [db, section, day, valid]);
+  }, [db, plan, section, day, valid]);
 
   useFocusEffect(
     useCallback(() => {
@@ -245,6 +260,7 @@ export default function DayDetailScreen() {
           title="Bible reading"
           shortName="Bible"
           refText={dayRow.bible_raw}
+          readingTime={readingWords.bible !== null ? formatReadingTime(readingWords.bible) : null}
           hint="Tap to read the verses in your imported Bible."
           checked={bibleChecked}
           doneAt={state.bible_done_at}
@@ -259,6 +275,7 @@ export default function DayDetailScreen() {
           title="Spirit of Prophecy reading"
           shortName="SOP"
           refText={dayRow.sop_raw}
+          readingTime={readingWords.sop !== null ? formatReadingTime(readingWords.sop) : null}
           hint="Tap to read the paragraphs in your imported EPUB."
           checked={sopChecked}
           doneAt={state.sop_done_at}
@@ -403,6 +420,12 @@ const styles = StyleSheet.create({
     marginTop: spacing.sm,
     fontSize: 12,
     lineHeight: 17,
+    color: colors.muted,
+  },
+  readingTime: {
+    marginTop: spacing.xs,
+    fontSize: 13,
+    fontWeight: '600',
     color: colors.muted,
   },
   readerLink: {

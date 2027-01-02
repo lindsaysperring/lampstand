@@ -1,6 +1,6 @@
 {
   "name": "lampstand",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "main": "expo-router/entry",
   "dependencies": {
     "expo": "~58.1.5",

@@ -142,7 +142,7 @@ export default function SettingsScreen() {
       <View style={styles.card}>
         <Text style={styles.kicker}>About</Text>
         <Text style={styles.title}>Lampstand</Text>
-        <Text style={styles.version}>Spirit of Prophecy &amp; Bible reading plan · v0.1.2</Text>
+        <Text style={styles.version}>Spirit of Prophecy &amp; Bible reading plan · v0.2.0</Text>
         <Text style={styles.body}>
           Three independent 260-day tracks: Section 1 (Patriarchs and Prophets), Section 2
           (Prophets and Kings) and Section 3 (Steps to Christ, The Desire of Ages, Thoughts from
