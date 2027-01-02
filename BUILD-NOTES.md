@@ -1724,3 +1724,59 @@ Changed in the repo (source files; `android/` & `dist/` git-ignored):
 
 Generated, git-ignored: `android/` (clean prebuild + `build-release-012.log` + APK),
 `dist/lampstand-v0.1.2-release.apk`, `dist/SHA256SUMS.txt` (now three lines).
+
+---
+
+# Lampstand v0.2.0 — estimated reading time on the readings
+
+Date: 2027-01-02 · Repo: `/home/ubuntu/workspace/lampstand` · Merge: `ed41759` (PR #6) · Tag: `v0.2.0`
+
+User request: "In lampstand add estimated reading time to the readings."
+
+## What changed
+
+- `src/domain/readingTime.ts` (new, pure): `countWords` (runs of letters/digits; apostrophes
+  stay inside a word, punctuation/dashes separate words), `countWordsInTexts`,
+  `estimateReadingMinutes` (200 words/min, rounded, min 1 minute, null for no text),
+  `formatReadingTime` / `formatReadingMinutes` → `≈ N min read` (or `≈ H hr M min read`).
+- `src/import/dayReadingTime.ts` (new): `countBibleReadingWords` (active module, same parsed
+  ranges + `validateRangeAgainstIndex` as the reader, `stripMyBibleText` before counting),
+  `countSopReadingWords` (active edition via `loadSopReaderDay`), `countDayReadingWords`
+  (both in parallel). Best-effort: missing import / unresolved ref / unreadable module →
+  null for that category, never an error. The Bible module opener is injectable for
+  headless tests (default `openBibleModuleDb`).
+- UI: Day detail cards show the per-reading estimate under the reference; Today "Next up"
+  rows show it under each ref; Bible reader header shows the day total + per-range estimate
+  in the range heading row; SOP reader header shows the day total + per-span estimate in the
+  page-meta line. Nothing is shown when no text is measurable.
+- Version bump: `app.json` `0.2.0` / versionCode 4, `package.json` `0.2.0`,
+  Settings About string `v0.2.0`.
+- Tests: `tests/reading-time.test.ts` (9 tests) — word counting/formatting, Bible estimates
+  against a fixture module (multi-range, unresolved range, whole chapter, unreadable
+  module), SOP estimates before/after EPUB import, combined day estimate.
+- Docs: README v0.2.0 artifact table/SHA/install/verify rows + reading-time note in First
+  run; CI fallback and full-suite counts updated to 324 tests (fallback 18 files / 283).
+
+## Verification
+
+- `npm run typecheck` — clean.
+- `npm test` — **23 files / 324 passed** (was 22/315).
+- `npm run check:plan` — exit 0; fingerprint unchanged
+  `2e0acfc2d377e152d72fe7a7b881c2aa67ad911e129ff7e86b189dcafda14953`.
+- `npx expo export --platform android --output-dir dist-verify` — exported Hermes bundle
+  (3.4 MB); `dist-verify` deleted.
+- Real-data sanity (temp DB, NIV module + six real EPUBs, not committed): S1 D1 SOP 1750
+  words ≈ 9 min; S2 D1 Bible 2936 words ≈ 15 min; S3 D70 SOP 2396 words ≈ 12 min;
+  days with no reading in a category return null.
+- PR #6 CI run `53270668330` — pass (23 files / 324 tests with decrypted fixtures).
+- Release run `53270795094` (tag `v0.2.0`, workflow `Release APK`) — success; GitHub Release
+  `v0.2.0` published with `lampstand-v0.2.0-release.apk` (31,668,430 B) + `.sha256`.
+- APK checks on the downloaded release asset: `package: name='com.lindsaysperring.lampstand'
+  versionCode='4' versionName='0.2.0'`, minSdk 24, targetSdk 36, arm64-v8a; permissions only
+  VIBRATE + DYNAMIC_RECEIVER_NOT_EXPORTED (no INTERNET); `allowBackup=false`, no debuggable;
+  apksigner Verifies (v2), cert SHA-256 `1e5563757fd49185433944d083dcb4faf3d6ad986417582453629b3e4110f325`;
+  bundle is Hermes HBC, no `.sqlite`/`.epub` entries.
+- SHA-256 `92fdb265b1a0c900ea6efe70c5d4657aaf15767bd21d2a16963d4f730b74eec5`; copied to
+  `dist/lampstand-v0.2.0-release.apk` (+ `.sha256`, `SHA256SUMS.txt` now four lines).
+- Device: not installed/run on a phone this turn (static checks only); no new Android
+  permissions or native changes.

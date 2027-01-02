@@ -14,12 +14,12 @@ Each section is an independent, free-paced 260-day track (no start date, no acco
 
 | | |
 |---|---|
-| APK | `dist/lampstand-v0.1.2-release.apk` (31,660,018 bytes / 30.19 MiB) |
-| SHA-256 | `538db1fef9ac55348fa1580f8e1102b757df5f7516768761231fec0b0727d0b6` |
-| Checksum file | `dist/SHA256SUMS.txt` (`sha256sum -c SHA256SUMS.txt` from `dist/`; lists 0.1.2 and the retained 0.1.1 / 0.1.0 APKs) |
+| APK | `dist/lampstand-v0.2.0-release.apk` (31,668,430 bytes / 30.20 MiB) — also attached to the GitHub Release `v0.2.0` |
+| SHA-256 | `92fdb265b1a0c900ea6efe70c5d4657aaf15767bd21d2a16963d4f730b74eec5` |
+| Checksum file | `dist/SHA256SUMS.txt` (`sha256sum -c SHA256SUMS.txt` from `dist/`; lists 0.2.0 and the retained 0.1.2 / 0.1.1 / 0.1.0 APKs) |
 | Package | `com.lindsaysperring.lampstand` |
-| Version | `0.1.2` (versionCode 3) |
-| Previous releases | `dist/lampstand-v0.1.1-release.apk` (31,659,998 bytes; SHA-256 `626daf5d7a52042b070beeb0c305a0d1308b088b126d28796ec8bf0756ca90ad`); `dist/lampstand-v0.1.0-release.apk` (31,658,646 bytes; SHA-256 `8e8c474d81aa0793c058ed3f9c35a3efc7c4b27cb980d4ed2e80af435260cf69`) |
+| Version | `0.2.0` (versionCode 4) |
+| Previous releases | `dist/lampstand-v0.1.2-release.apk` (31,660,018 bytes; SHA-256 `538db1fef9ac55348fa1580f8e1102b757df5f7516768761231fec0b0727d0b6`); `dist/lampstand-v0.1.1-release.apk` (31,659,998 bytes; SHA-256 `626daf5d7a52042b070beeb0c305a0d1308b088b126d28796ec8bf0756ca90ad`); `dist/lampstand-v0.1.0-release.apk` (31,658,646 bytes; SHA-256 `8e8c474d81aa0793c058ed3f9c35a3efc7c4b27cb980d4ed2e80af435260cf69`) |
 
 > **New app identity on Android (v0.1.2):** the application ID changed from `com.lampstand.app` to
 > `com.lindsaysperring.lampstand`, so this release installs as a **separate app**, not as an update over
@@ -34,22 +34,22 @@ Each section is an independent, free-paced 260-day track (no start date, no acco
 `dist/` is git-ignored: the APK is a build output, not a source file. The SHA-256 above is the provenance check for this sideloaded build — verify it after copying the file to your device/computer:
 
 ```bash
-sha256sum lampstand-v0.1.2-release.apk
-# 538db1fef9ac55348fa1580f8e1102b757df5f7516768761231fec0b0727d0b6  lampstand-v0.1.2-release.apk
+sha256sum lampstand-v0.2.0-release.apk
+# 92fdb265b1a0c900ea6efe70c5d4657aaf15767bd21d2a16963d4f730b74eec5  lampstand-v0.2.0-release.apk
 ```
 
 ## Install
 
 ### Option A — copy the APK to the phone
 
-1. Transfer `lampstand-v0.1.2-release.apk` to the phone (USB/MTP, cloud drive, etc.) and verify its SHA-256 if you can.
+1. Transfer `lampstand-v0.2.0-release.apk` to the phone (USB/MTP, cloud drive, etc.) and verify its SHA-256 if you can.
 2. Open it with the phone's Files app. Android will ask to allow installs from this source ("Allow from this source" / "Unknown sources") — enable it for the Files app and continue.
 3. Tap **Install**, then **Open**.
 
 ### Option B — adb (USB debugging enabled)
 
 ```bash
-adb install -r dist/lampstand-v0.1.2-release.apk
+adb install -r dist/lampstand-v0.2.0-release.apk
 adb shell monkey -p com.lindsaysperring.lampstand -c android.intent.category.LAUNCHER 1
 ```
 
@@ -60,7 +60,7 @@ The APK is signed with the Lampstand release key (APK Signature Scheme v2), so f
 1. **Today** opens on Section 1. The three section tabs (Section 1 / 2 / 3) are independent; switch any time — your choice is remembered.
 2. **Import your Bible module** (optional for checking off, needed to read verses): **Settings → Bible → Import Bible modules**, pick your MyBible-format `.SQLite3` file (e.g. `NIV_11_1_.SQLite3`). The file is copied into app-private storage, validated (integrity check, schema allowlist, read-only open), hashed, and registered. Import several translations if you like and pick the active one with the radio button. **Bible QA** shows every day's references resolved against the active module.
 3. **Import your SOP EPUBs**: **Settings → Spirit of Prophecy → Import SOP EPUBs**, and import your EPUBs for **PP, PK, SC, DA, MB, COL** (the app infers the book code from the file name/title and asks you to pick it if it cannot). Archive structure, size limits, encryption, entities and paths are validated before anything is extracted; paragraphs and page labels are stored in the local database. **SOP QA** shows every day's spans, clamp notes and unresolved refs (if you only imported some books, days from the others show as awaiting that book).
-4. **Read and check off**: open **Plan** for a section's 260-day list — the section tabs and summary stay pinned at the top, and the list opens at your next incomplete day (it re-centres on that day when you change section); tap a day, tap the Bible card or the SOP card to open the reader (verses / paragraphs for the day's reference), and tick the checkboxes on the day screen. Readers are plain RN text — no WebView, no HTML.
+4. **Read and check off**: open **Plan** for a section's 260-day list — the section tabs and summary stay pinned at the top, and the list opens at your next incomplete day (it re-centres on that day when you change section); tap a day, tap the Bible card or the SOP card to open the reader (verses / paragraphs for the day's reference), and tick the checkboxes on the day screen. Readers are plain RN text — no WebView, no HTML. The day screen cards, the Today next-up card and both reader headers show an estimated reading time (`≈ N min read`, 200 words/min) measured from the text your imported Bible module / SOP edition actually displays — no estimate appears until that file is imported.
 5. **Calendar** shows a Monday-first month view with completed days shaded (1 / 2 / 3+ days completed per local date); tap a date for the completed days and every check/uncheck event on that date. **History** (Settings or Calendar) lists the full event log newest-first.
 6. **Backup & restore** (**Settings → Backup & history → Backup & restore**): *Export* writes a progress-only JSON file and opens the Android share sheet; *Import* validates a backup strictly and offers **Merge** (newer timestamp wins per reading) or **Replace** (asks for confirmation and first writes a safety copy of current progress to app-private storage, keeping the last 3). Backups contain progress, the check/uncheck event log, settings and source metadata (file names and hashes) — never Bible verses, SOP paragraphs or file paths.
 
@@ -91,7 +91,7 @@ The APK is signed with the Lampstand release key (APK Signature Scheme v2), so f
 
 The release APK was built and statically verified on the build host (see `BUILD-NOTES.md`), but it could not be smoke-tested on an emulator (the APK is arm64-v8a only; no ARM emulator image/emulator package was feasible on the constrained host). Please run this on a real arm64 Android 7.0+ device:
 
-1. `adb install -r dist/lampstand-v0.1.2-release.apk` (or copy + install) → app icon labelled **Lampstand**, warm paper background with lamp/flame glyph.
+1. `adb install -r dist/lampstand-v0.2.0-release.apk` (or copy + install) → app icon labelled **Lampstand**, warm paper background with lamp/flame glyph.
 2. **Airplane mode on** (and Wi-Fi off): launch the app → **Today** shows Section 1 with "0 / 260 complete" and the next incomplete day with its Bible/SOP refs; no network prompt, no spinner hang.
 3. Open a day → tick Bible (if present) and SOP → status shows complete, timestamps appear, **Calendar** shades today's date, **History** lists both events.
 4. **Settings → Import Bible modules** → pick a MyBible `.SQLite3` → import succeeds; open a day's Bible reader → verses render; **Bible QA** → 0 unresolved.
@@ -136,8 +136,8 @@ cd android
 
 # 5. Collect the artifact + checksum (keep previous release APKs; list all in SHA256SUMS.txt)
 cd ..
-cp android/app/build/outputs/apk/release/app-release.apk dist/lampstand-v0.1.2-release.apk
-cd dist && sha256sum lampstand-v0.1.2-release.apk lampstand-v0.1.1-release.apk lampstand-v0.1.0-release.apk > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt
+cp android/app/build/outputs/apk/release/app-release.apk dist/lampstand-v0.2.0-release.apk
+cd dist && sha256sum lampstand-v0.2.0-release.apk lampstand-v0.1.2-release.apk lampstand-v0.1.1-release.apk lampstand-v0.1.0-release.apk > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt
 ```
 
 To create a **new** keystore (only if you do not already have the release keystore — losing it means future builds cannot update an installed app):
@@ -214,13 +214,13 @@ The workflow installs `platforms;android-37.0`, `build-tools;37.0.0`, `ndk;27.1.
 ## Verification commands (for the built APK)
 
 ```bash
-$ANDROID_HOME/build-tools/36.0.0/aapt2 dump badging dist/lampstand-v0.1.2-release.apk | grep -E "package:|minSdkVersion|targetSdkVersion|native-code"
-$ANDROID_HOME/build-tools/36.0.0/aapt2 dump permissions dist/lampstand-v0.1.2-release.apk
-$ANDROID_HOME/build-tools/36.0.0/aapt2 dump xmltree dist/lampstand-v0.1.2-release.apk --file AndroidManifest.xml | grep -E "allowBackup|debuggable"
-$ANDROID_HOME/build-tools/36.0.0/apksigner verify --verbose --print-certs dist/lampstand-v0.1.2-release.apk
+$ANDROID_HOME/build-tools/36.0.0/aapt2 dump badging dist/lampstand-v0.2.0-release.apk | grep -E "package:|minSdkVersion|targetSdkVersion|native-code"
+$ANDROID_HOME/build-tools/36.0.0/aapt2 dump permissions dist/lampstand-v0.2.0-release.apk
+$ANDROID_HOME/build-tools/36.0.0/aapt2 dump xmltree dist/lampstand-v0.2.0-release.apk --file AndroidManifest.xml | grep -E "allowBackup|debuggable"
+$ANDROID_HOME/build-tools/36.0.0/apksigner verify --verbose --print-certs dist/lampstand-v0.2.0-release.apk
 ```
 
-Expected: `package: name='com.lindsaysperring.lampstand' versionCode='3' versionName='0.1.2'`, `minSdkVersion:'24'`, `targetSdkVersion:'36'`, `native-code: 'arm64-v8a'`; permissions list has no `android.permission.INTERNET`; manifest has `android:allowBackup=false` and no `debuggable`; `apksigner` reports **Verifies** (APK Signature Scheme v2), signer `CN=Lampstand, OU=Personal, O=Lampstand, L=Adelaide, ST=SA, C=AU`, certificate SHA-256 `1e5563757fd49185433944d083dcb4faf3d6ad986417582453629b3e4110f325` (same release key as prior builds). Note: 0.1.2 uses the new application ID `com.lindsaysperring.lampstand`, so it is a separate app from `com.lampstand.app` (0.1.0/0.1.1) and does not install over it.
+Expected: `package: name='com.lindsaysperring.lampstand' versionCode='4' versionName='0.2.0'`, `minSdkVersion:'24'`, `targetSdkVersion:'36'`, `native-code: 'arm64-v8a'`; permissions list has no `android.permission.INTERNET`; manifest has `android:allowBackup=false` and no `debuggable`; `apksigner` reports **Verifies** (APK Signature Scheme v2), signer `CN=Lampstand, OU=Personal, O=Lampstand, L=Adelaide, ST=SA, C=AU`, certificate SHA-256 `1e5563757fd49185433944d083dcb4faf3d6ad986417582453629b3e4110f325` (same release key as prior builds). Note: the application ID changed in 0.1.2 to `com.lindsaysperring.lampstand`; builds from 0.1.2 onward are a separate app from `com.lampstand.app` (0.1.0/0.1.1) and do not install over it.
 
 ## Project layout
 
